@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-11-28T06:00:00+01:00",
-  "ausgabe": "Morgenausgabe 2026-11-28",
-  "gruss": "Guten Morgen! Heute ist der große Finaltag: In Heidelberg turnen die besten Männer- und Frauenteams um die Deutsche Meisterschaft, in Berlin die Gymnastinnen. Für Nick Klessing ist es sogar der allerletzte Wettkampf seiner Karriere – die Ergebnisse gibt es morgen früh.",
-  "quizId": "2026-11-28",
+  "aktualisiert": "2026-11-29T06:00:00+01:00",
+  "ausgabe": "Morgenausgabe 2026-11-29",
+  "gruss": "Guten Morgen! Die Meister 2026 stehen fest: Straubenhardt holt bei den Männern den vierten Titel in Folge, Stuttgart gewinnt bei den Frauen und Schmiden in der RSG. Und heute turnt Berlins Nachwuchs beim Jahrgangsbesten-Wettkampf – viel Erfolg allen, die mitmachen!",
+  "quizId": "2026-11-29",
   "zahlDesTages": {
-    "zahl": "53",
-    "text": "Jahre ist es her, dass ein Männerteam viermal hintereinander Deutscher Mannschaftsmeister wurde – das schaffte nur Leverkusen von 1970 bis 1973. Heute kann die KTV Straubenhardt diese Serie einstellen."
+    "zahl": "0,95",
+    "text": "Punkte Vorsprung hatte das Turnteam Nord am Ende im Finale der Nachwuchsbundesliga – nach fünf Geräten lag es noch 2,70 Punkte hinten. Die Wende kam am Boden."
   },
   "turnerDerWoche": {
     "name": "Darja Varfolomeev",
@@ -78,92 +78,103 @@
   },
   "news": [
     {
-      "id": "2026-11-28-klessing-letzter-wettkampf",
+      "id": "2026-11-28-straubenhardt-vierter-titel",
       "rubrik": "DTL",
-      "motiv": "team",
+      "motiv": "medaille",
       "datum": "2026-11-28",
-      "titel": "Klessings letzter Wettkampf: Straubenhardt jagt einen 53 Jahre alten Rekord",
-      "teaser": "Im Männerfinale treffen heute Abend zwei alte Rivalen aufeinander – und für einen Turner ist es der Abschied.",
+      "titel": "Vier Titel in Folge: Straubenhardt bleibt Deutscher Meister",
+      "teaser": "Die KTV Straubenhardt besiegt im Finale den SC Cottbus klar mit 42:24 Scorepunkten.",
       "text": [
-        "Heute Abend geht es in Heidelberg um den Meistertitel der Männer: Titelverteidiger KTV Straubenhardt turnt gegen den SC Cottbus. Für Nick Klessing aus Straubenhardt ist es der letzte Wettkampf seiner Karriere. Er turnt schon seit 2005 für den Verein – in diesem Jahr wurde Straubenhardt zum ersten Mal Meister.",
-        "Straubenhardt hat die letzten drei Titel gewonnen. Mit einem vierten Sieg in Folge würde das Team etwas schaffen, das seit Einführung der Bundesliga nur Leverkusen von 1970 bis 1973 gelungen ist. Ein besonderer Helfer steht am Rand: Lukas Dauser, Barren-Weltmeister von 2023, ist jetzt Teammanager und entscheidet mit, wer an welchem Gerät turnt.",
-        "Cottbus will das verhindern. Die Lausitzer waren zuletzt 2010 Meister – damals ausgerechnet gegen Straubenhardt. Beide Teams haben in der Saison sechs von sieben Duellen gewonnen. Bester Punktesammler der ganzen Saison war der Cottbuser Radomyr Stelmakh. Sein Teamkollege Lucas Kochan sagt kurz und knapp: „Ey, wir sind noch da.“",
-        "Vorher turnen die TG Saar und Aufsteiger KTV Koblenz um Bronze. Saar hat dreimal hintereinander Bronze gewonnen. Koblenz turnte vor einem Jahr noch in der 2. Bundesliga und steht zum ersten Mal überhaupt im Finale."
+        "Die KTV Straubenhardt ist wieder Deutscher Mannschaftsmeister der Männer. Im Finale in Heidelberg gewann das Team gegen den SC Cottbus mit 42:24 Scorepunkten und 8:4 Gerätepunkten. Es war der vierte Titel hintereinander und der elfte insgesamt. Vier Titel in Folge hatte vorher nur Leverkusen von 1970 bis 1973 geschafft.",
+        "Schon am Boden ging Straubenhardt mit 6:1 in Führung. Dort turnte auch Nick Klessing seine allerletzte Übung – er bekam 13,35 Punkte und holte drei Scorepunkte. An den Ringen fiel dann die Vorentscheidung: 13:3 für Straubenhardt. Nach dem Sprung stand es schon 31:9.",
+        "Cottbus gab nicht auf und gewann am Ende noch Barren (9:6) und Reck (6:5). Das reichte aber nicht mehr. Bester Punktesammler des Finales war der Kanadier Félix Dolci aus Straubenhardt mit zwölf Scorepunkten. Für Cottbus holte der Türke Adem Asil die meisten, nämlich zehn."
       ],
       "quelle": "deutsche-turnliga.de"
     },
     {
-      "id": "2026-11-28-frauen-finale-mannheim-stuttgart",
+      "id": "2026-11-28-koblenz-bronze",
+      "rubrik": "DTL",
+      "motiv": "reck",
+      "datum": "2026-11-28",
+      "titel": "Reck-Feuerwerk: Aufsteiger Koblenz holt Bronze",
+      "teaser": "Bei seinem allerersten Finale gewinnt die KTV Koblenz das Duell um Platz drei gegen die TG Saar.",
+      "text": [
+        "Vor einem Jahr turnte die KTV Koblenz noch in der 2. Bundesliga – jetzt hat sie eine Medaille bei der Deutschen Meisterschaft. Im Kleinen Finale gewann Koblenz gegen die TG Saar mit 40:27 Scorepunkten. Die Gerätepunkte standen 6:6, deshalb entschieden die Scorepunkte.",
+        "Der Schlüssel war das Reck: Dort gewann Koblenz unglaubliche 15:0 Scorepunkte. Saar kam am Boden mit 8:0 noch einmal heran, doch am Pauschenpferd zog Koblenz mit 9:2 wieder davon.",
+        "Bester Turner war Aaron Wagner aus Koblenz mit acht Scorepunkten, fünf davon am Reck. Für die TG Saar, die zuvor dreimal hintereinander Bronze geholt hatte, bleibt diesmal Platz vier."
+      ],
+      "quelle": "deutsche-turnliga.de"
+    },
+    {
+      "id": "2026-11-28-stuttgart-meisterinnen",
       "rubrik": "DTL",
       "motiv": "balken",
       "datum": "2026-11-28",
-      "titel": "Frauenfinale: Mannheim träumt vom ersten Titel, Stuttgart will zurück auf den Thron",
-      "teaser": "Die TG Mannheim und der MTV Stuttgart turnen heute in Heidelberg um die Deutsche Meisterschaft.",
+      "titel": "Stuttgart dreht das Finale am Schwebebalken",
+      "teaser": "Die Turnerinnen des MTV Stuttgart holen sich den Meistertitel gegen Mannheim zurück.",
       "text": [
-        "Die TG Mannheim war nach der Saison Tabellenerster. Heute steht das Team zum ersten Mal im großen Finale um den Titel. Gewinnt Mannheim, wäre es die erste Meisterschaft der Vereinsgeschichte. Die Deutsche Mehrkampfmeisterin Silja Stöhr fällt allerdings verletzt aus und feuert ihr Team von außen an.",
-        "Der Gegner ist der MTV Stuttgart – der Rekordmeister. Stuttgart gewann von 2012 bis 2024 dreizehnmal hintereinander den Titel. Im letzten Jahr reichte es nur zu Silber, jetzt will das Team wieder ganz nach oben. Mit dabei ist auch Helen Kevric, die bei der WM Silber am Stufenbarren gewann.",
-        "Kurz vor dem Finale haben sich beide Teams verstärkt: Mannheim holte eine Turnerin aus Frankreich, Stuttgart eine schottische Nationalturnerin. Die beiden standen sich schon im September bei einem Länderkampf in England gegenüber.",
-        "Es wird eng: In der ganzen Saison lagen die beiden Teams nur 3,90 Punkte auseinander. Mannheim war am Stufenbarren stärker, Stuttgart am Schwebebalken. Silja Stöhr weiß: „Am Balken kann immer recht viel passieren.“"
+        "Bei den Frauen ist der MTV Stuttgart wieder Deutscher Meister. Im Finale besiegte das Team die TG Mannheim, den Sieger der Saison, mit 35:26 Scorepunkten. Vor einem Jahr hatte Stuttgart das Finale noch verloren.",
+        "Einfach war es nicht: Nach dem Sprung führte Stuttgart, dann musste eine Turnerin am Stufenbarren ihre Übung verletzt abbrechen. Mannheim gewann das Gerät und ging in Führung. Doch am Schwebebalken schlug Stuttgart mit 12:5 zurück und gewann danach auch noch den Boden.",
+        "Helen Kevric zeigte am Stufenbarren mit 14,550 Punkten die höchste Wertung des ganzen Finales. „Letztes Jahr haben wir es nicht geschafft. Umso schöner ist es, dass wir jetzt wieder den Pokal haben“, sagte sie.",
+        "Bronze ging an den TuS Chemnitz-Altendorf. Er gewann im Kleinen Finale alle vier Geräte und schlug die TG Karlsruhe-Söllingen klar mit 37:9."
       ],
       "quelle": "deutsche-turnliga.de"
     },
     {
-      "id": "2026-11-28-rsg-finale-schmiden-leverkusen",
+      "id": "2026-11-28-schmiden-fuenfter-titel",
       "rubrik": "RSG",
       "motiv": "rsg",
       "datum": "2026-11-28",
-      "titel": "RSG-Finale in Berlin: Schmiden will den fünften Titel, Leverkusen die Revanche",
-      "teaser": "Zum vierten Mal hintereinander treffen Schmiden und Leverkusen heute im Finale der RSG-Bundesliga aufeinander.",
+      "titel": "Musik kaputt – Varfolomeev tanzt trotzdem",
+      "teaser": "Der TSV Schmiden gewinnt zum fünften Mal hintereinander die RSG-Bundesliga, mit einer besonderen Szene.",
       "text": [
-        "Heute ist das DTL-Finale der Rhythmischen Sportgymnastik zum ersten Mal in Berlin, im Horst-Korber-Sportzentrum. Um den Titel turnen der TSV Schmiden und Bayer 04 Leverkusen. Schmiden hat seit 2022 jedes Jahr gewonnen und will jetzt den fünften Titel in Folge. Leverkusen hat dreimal hintereinander im Finale gegen Schmiden verloren.",
-        "Leverkusen war 2021 der allererste Meister der RSG-Bundesliga. In dieser Saison gewann das Team beide Vorrunden-Wettkämpfe und holte die höchstmögliche Zahl an Rangpunkten. Schmiden verlor dagegen gleich den ersten Wettkampf knapp gegen Aufsteiger Nürnberg.",
-        "Zwei Weltstars werden erwartet: Für Schmiden turnt Olympiasiegerin Darja Varfolomeev. Bei der WM in Frankfurt gewann sie Gold im Mehrkampf, mit dem Ball und mit dem Band – sie hat jetzt 14 WM-Titel. Für Leverkusen kommt die Italienerin Sofia Raffaeli, die bei der WM Silber mit dem Reifen holte.",
-        "Im kleinen Finale kämpft das Team Berlin gegen den TSV Nürnberg um Platz drei – vor heimischem Publikum."
+        "Beim RSG-Finale in Berlin passierte etwas Ungewöhnliches: Bei der Ballübung von Olympiasiegerin Darja Varfolomeev startete die Musik nicht. Sie turnte einfach spontan zur Musik ihrer Keulenübung weiter – und das Publikum feierte sie dafür.",
+        "Der TSV Schmiden gewann das Finale gegen den TSV Bayer 04 Leverkusen deutlich mit 27:3 Scorepunkten und holte alle vier Handgeräte. Es ist der fünfte Meistertitel hintereinander – seit 2022 hat Schmiden jedes Finale gewonnen.",
+        "Varfolomeev bekam an den Keulen 31,200 Punkte, die höchste Wertung des Abends. Über ihre vielen Medaillen sagte sie mit einem Augenzwinkern: „Ich habe einen Schrank gekauft, die Olympiamedaille liegt ganz oben, darunter die WM-Medaillen usw. Aber ganz ehrlich, ich muss bald einen neuen Schrank kaufen.“"
       ],
       "quelle": "deutsche-turnliga.de"
     },
     {
-      "id": "2026-11-27-frauen-kleines-finale",
-      "rubrik": "DTL",
-      "motiv": "stufenbarren",
+      "id": "2026-11-28-team-berlin-rsg-bronze",
+      "rubrik": "BER",
+      "motiv": "rsg",
       "datum": "2026-11-28",
-      "titel": "Kleines Finale: Chemnitz und Karlsruhe turnen um Bronze",
-      "teaser": "Am Samstag treffen in Heidelberg zwei Mannschaften aufeinander, die eng miteinander verbunden sind.",
+      "titel": "Heimspiel mit Medaille: Team Berlin holt RSG-Bronze",
+      "teaser": "In seiner allerersten Saison gewinnt das Team Berlin vor eigenem Publikum Bronze – mit 26:0.",
       "text": [
-        "Beim DTL-Finale der Frauen geht es nicht nur um Gold. Im kleinen Finale kämpfen die TuS Chemnitz-Altendorf und die TG Karlsruhe-Söllingen um die Bronzemedaille. Chemnitz hat im letzten Jahr noch den Titel gewonnen. Jetzt muss das Team den Meisterpokal zurückgeben.",
-        "Das Besondere: Chemnitz hatte in der ganzen Saison die meisten Punkte aller Teams. Weil die Mannschaft am Anfang aber nicht in Bestbesetzung antreten konnte, reichte es in der Tabelle nur für Platz drei. Und nur die zwei besten Teams turnen um den Titel.",
-        "Die beiden Gegner kennen sich gut. Einige Karlsruher Turnerinnen trainieren am Bundesstützpunkt in Chemnitz. Die Chemnitzer Trainer wollen ihnen beim Finale sogar Hilfestellung geben. Kurz vor dem Finale hat Chemnitz außerdem eine 17-jährige Turnerin aus den Niederlanden geholt, die vorher zum Karlsruher Kader gehörte.",
-        "Im Finale wird anders gewertet als in der Saison: Es gibt direkte Duelle. An jedem Gerät tritt eine Turnerin gegen eine Gegnerin an, und die Siegerin holt Scorepunkte für ihr Team."
+        "Seit dieser Saison turnen der Berliner TSC und Fortuna Berlin zusammen als Team Berlin. Und gleich im ersten Jahr gibt es eine Medaille: Im Kleinen Finale im Horst-Korber-Sportzentrum schlug Berlin den TSV Nürnberg mit 26:0 Scorepunkten. Alle vier Handgeräte gingen an die Berlinerinnen.",
+        "Beste Gymnastin war Emilia Heichel mit sieben Scorepunkten. An den Keulen bekam sie 28,050 Punkte. „Ein Start vor heimischem Publikum ist eher ruhiger für mich. Es hilft mir, nicht so nervös zu sein“, sagte ihre Teamkollegin Eva Prokopenko.",
+        "Auch der Berliner Nachwuchs war dabei: Beim neuen RSG-Nachwuchspokal für die Altersklassen 11 und 12 kam das Nachwuchsteam Berlin bis ins Finale. Dort gewann das Team Schwaben alle drei Duelle – Berlin freut sich über Platz zwei."
       ],
       "quelle": "deutsche-turnliga.de"
     },
     {
-      "id": "2026-11-27-wevers-abschied",
-      "rubrik": "INT",
-      "motiv": "balken",
-      "datum": "2026-10-19",
-      "titel": "Olympiasiegerin Sanne Wevers sagt Tschüss",
-      "teaser": "Zehn Jahre nach ihrem Olympiasieg am Schwebebalken hat die Niederländerin ihre Karriere beendet.",
+      "id": "2026-11-28-nachwuchsbundesliga-finale",
+      "rubrik": "NW",
+      "motiv": "boden",
+      "datum": "2026-11-28",
+      "titel": "Krimi im Nachwuchs-Finale: Nord dreht es am Boden",
+      "teaser": "Das Turnteam Nord gewinnt die Nachwuchsbundesliga mit 0,95 Punkten Vorsprung – und Berlin-Halle wird Vierter.",
       "text": [
-        "Der Welt-Turnverband hat auf das Jahr 2026 zurückgeblickt und einige Stars verabschiedet, die aufgehört haben. Die bekannteste ist Sanne Wevers aus den Niederlanden.",
-        "Wevers wurde 2016 in Rio de Janeiro Olympiasiegerin am Schwebebalken. Ihre letzte große Bühne war die Weltmeisterschaft im Oktober in Rotterdam – also in ihrem eigenen Land.",
-        "Ins Finale schaffte sie es dort nicht mehr. Danach kündigte sie ihren Abschied an. Für viele Fans in Rotterdam war es ein bewegender Moment."
+        "Am Morgen vor den großen Finals turnten in Heidelberg die sechs besten Teams der Nachwuchsbundesliga um den Titel. Nach fünf Geräten lag das Turn Team Bayern noch 2,70 Punkte vorne. Doch das Turnteam Nord turnte am Boden die beste Bodenwertung aller Teams und gewann am Ende mit 211,50 zu 210,55 Punkten.",
+        "Für Nord ist es schon der vierte Titel. Damit ist das Team jetzt alleiniger Rekordmeister der Nachwuchsbundesliga, vor dem SC Cottbus mit drei Titeln. Bronze holte der SV Halle mit 206,55 Punkten.",
+        "Auch Berliner Turner waren dabei: Das Turnteam Berlin-Halle wurde Vierter mit 202,55 Punkten. Am Pauschenpferd schaffte es sogar die beste Wertung aller Teams. Spannend: Beide Spitzenteams bekamen fünf Bonuspunkte, weil sie in beiden Altersklassen komplette Mehrkämpfe geturnt hatten."
       ],
-      "quelle": "gymnastics.sport, NOS"
+      "quelle": "deutsche-turnliga.de"
     },
     {
-      "id": "2026-11-26-dtl-finale-zeitplan",
-      "rubrik": "DTL",
+      "id": "2026-11-22-jahrgangsbeste-berlin",
+      "rubrik": "BER",
       "motiv": "kalender",
-      "datum": "2026-11-28",
-      "titel": "DTL-Finale: So läuft der große Turn-Samstag",
-      "teaser": "Von morgens um 9 bis abends um halb zehn wird am Samstag in Heidelberg geturnt – und in Berlin zeigen die Gymnastinnen ihr Können.",
+      "datum": "2026-11-29",
+      "titel": "Berlins Nachwuchs turnt um die Jahrgangsbesten-Titel",
+      "teaser": "Heute treffen sich die jungen Berliner Gerätturner zum Jahrgangsbesten-Wettkampf.",
       "text": [
-        "Am Samstag, 28. November, steigt der wichtigste Tag der Bundesliga-Saison. Im SNP dome in Heidelberg geht es schon früh los: Von 9 bis 11:30 Uhr ist die Nachwuchsbundesliga dran.",
-        "Um 14 Uhr beginnt das Finale der Frauen. Die TG Mannheim, der MTV Stuttgart, die TuS Chemnitz-Altendorf und die TG Karlsruhe-Söllingen turnen um den Titel. Um 18 Uhr kommen die Männer: Im Titelendkampf trifft die KTV Straubenhardt auf den SC Cottbus, die TG Saar und die KTV Koblenz kämpfen um Bronze. Schluss ist gegen 21:30 Uhr.",
-        "Zur gleichen Zeit ist in Berlin RSG-Tag im Horst-Korber-Sportzentrum. Um 12:50 Uhr startet der Nachwuchspokal, um 17:30 Uhr das DTL-Finale der Rhythmischen Sportgymnastik. Alle Ergebnisse gibt es in der Morgenausgabe am Sonntag."
+        "Heute, am Sonntag, 29. November, ist in Berlin der Jahrgangsbesten-Wettkampf der Gerätturner. Veranstalter ist der Berliner Turn- und Freizeitsport-Bund (BTFB).",
+        "Geturnt wird nach den P-Stufen und im LK-Programm. Jeder Turner zeigt Übungen an vier von sechs Geräten. Wer in seinem Jahrgang am besten turnt, darf sich Jahrgangsbester nennen.",
+        "Nur zwei Wochen später, am 11. und 12. Dezember, folgt in Hohenschönhausen schon der nächste wichtige Termin: der Landeskadernominierungstest mit Technischen Grundlagen und Athletischen Tests."
       ],
-      "quelle": "deutsche-turnliga.de"
+      "quelle": "btfb.de"
     },
     {
       "id": "2026-11-24-u16-silber-troyes",
@@ -192,35 +203,6 @@
         "Mit dabei waren die Turn-Talentschulen Berlin, Hohenschönhausen und Salto. Zum ersten Mal kam auch der TSV Falkensee aus Brandenburg dazu – darüber freute sich der Berliner Verband besonders.",
         "Geturnt wurde nicht an allen Geräten wie bei den Großen. Alle machten einen Motorik-Test: Dabei wird geschaut, wie schnell, kräftig und geschickt ein Kind ist. Die AK 5 und 6 zeigten außerdem ihre Technischen Grundlagen. Die Siege teilten sich die Talentschulen Hohenschönhausen, Salto und Berlin.",
         "Der BTFB schreibt: Es ging nicht nur um Plätze, sondern darum, wie sich jedes Kind entwickelt. Für viele war es der allererste Wettkampf."
-      ],
-      "quelle": "btfb.de"
-    },
-    {
-      "id": "2026-11-22-maenner-finaltag",
-      "rubrik": "DTL",
-      "motiv": "ringe",
-      "datum": "2026-11-21",
-      "titel": "Koblenz schnappt sich das letzte Finalticket",
-      "teaser": "Am letzten Wettkampftag der 1. Bundesliga Männer fielen alle Entscheidungen – Straubenhardt bleibt Tabellenerster.",
-      "text": [
-        "Am Samstag war der siebte und letzte Wettkampftag der 1. Bundesliga Männer. Alle vier Begegnungen begannen gleichzeitig um 18 Uhr – und am Ende stand fest, wer beim DTL-Finale in Heidelberg dabei ist.",
-        "Im Spitzenduell in Dillingen gewann Titelverteidiger KTV Straubenhardt bei der TG Saar mit 45:26 Scorepunkten. Der SC Cottbus siegte in Kreuztal deutlich mit 46:24 gegen die Siegerländer KV. Damit haben Straubenhardt und Cottbus beide 12 Punkte. Straubenhardt ist wegen der besseren Gerätepunkte Erster.",
-        "Weil Siegerland verlor, hat die KTV Koblenz noch den vierten Platz erreicht. Gegen Singen ging es ganz eng zu: Die Gerätepunkte standen 6:6, aber Koblenz hatte mit 40:29 mehr Scorepunkte. Der Aufsteiger ist damit im Finale – Siegerland muss zuschauen.",
-        "Bester Topscorer des Tages war Radomyr Stelmakh vom SC Cottbus mit 14 Scorepunkten. Wetzgau gewann zum Abschluss in Hannover mit 41:25 gegen Vinnhorst. Für Aufsteiger Singen reichte es nicht zum Klassenerhalt: Die Mannschaft beendet die Saison auf dem letzten Platz."
-      ],
-      "quelle": "deutsche-turnliga.de"
-    },
-    {
-      "id": "2026-11-22-jahrgangsbeste-berlin",
-      "rubrik": "BER",
-      "motiv": "kalender",
-      "datum": "2026-11-29",
-      "titel": "Berlins Nachwuchs turnt um die Jahrgangsbesten-Titel",
-      "teaser": "Am nächsten Sonntag treffen sich die jungen Berliner Gerätturner zum Jahrgangsbesten-Wettkampf.",
-      "text": [
-        "Am Sonntag, 29. November, ist in Berlin der Jahrgangsbesten-Wettkampf der Gerätturner. Veranstalter ist der Berliner Turn- und Freizeitsport-Bund (BTFB).",
-        "Geturnt wird nach den P-Stufen und im LK-Programm. Jeder Turner zeigt Übungen an vier von sechs Geräten. Wer in seinem Jahrgang am besten turnt, darf sich Jahrgangsbester nennen.",
-        "Nur zwei Wochen später, am 11. und 12. Dezember, folgt in Hohenschönhausen schon der nächste wichtige Termin: der Landeskadernominierungstest mit Technischen Grundlagen und Athletischen Tests."
       ],
       "quelle": "btfb.de"
     },
@@ -255,31 +237,133 @@
   ],
   "wettkaempfe": [
     {
-      "id": "dtl2026-frauen-rl-quali",
-      "name": "Aufstiegswettkampf Regionalliga Frauen",
-      "ort": "Neuried",
-      "von": "2026-11-22",
+      "id": "dtl2026-finale-maenner",
+      "name": "DTL-Finale Männer – Deutsche Mannschaftsmeisterschaft",
+      "ort": "Heidelberg, SNP dome",
+      "von": "2026-11-28",
       "rubrik": "DTL",
-      "sparte": "Turnen Frauen",
-      "bericht": "Gastgeber TV Ichenheim gewann vor dem TSV Pfuhl – beide steigen in die Regionalliga auf. Sieben Mannschaften waren am Start.",
+      "sparte": "Turnen Männer",
+      "bericht": "Straubenhardt schlug Cottbus mit 42:24 Scorepunkten (8:4 Gerätepunkte) und holte den vierten Titel in Folge. Koblenz gewann Bronze mit 40:27 gegen die TG Saar.",
       "entscheidungen": [
         {
           "titel": "Mannschaft",
           "podium": [
             {
               "platz": 1,
-              "name": "TV Ichenheim",
-              "note": 166.9
+              "name": "KTV Straubenhardt"
             },
             {
               "platz": 2,
-              "name": "TSV Pfuhl",
-              "note": 165.2
+              "name": "SC Cottbus"
             },
             {
               "platz": 3,
-              "name": "KTG Saar",
-              "note": 159.2
+              "name": "KTV Koblenz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dtl2026-finale-frauen",
+      "name": "DTL-Finale Frauen – Deutsche Mannschaftsmeisterschaft",
+      "ort": "Heidelberg, SNP dome",
+      "von": "2026-11-28",
+      "rubrik": "DTL",
+      "sparte": "Turnen Frauen",
+      "bericht": "Stuttgart gewann gegen Mannheim mit 35:26 Scorepunkten, die Wende kam am Schwebebalken (12:5). Chemnitz-Altendorf holte Bronze mit 37:9 gegen Karlsruhe-Söllingen.",
+      "entscheidungen": [
+        {
+          "titel": "Mannschaft",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "MTV Stuttgart"
+            },
+            {
+              "platz": 2,
+              "name": "TG Mannheim"
+            },
+            {
+              "platz": 3,
+              "name": "TuS Chemnitz-Altendorf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dtl2026-finale-rsg",
+      "name": "DTL-Finale Rhythmische Sportgymnastik",
+      "ort": "Berlin, Horst-Korber-Sportzentrum",
+      "von": "2026-11-28",
+      "rubrik": "RSG",
+      "sparte": "RSG",
+      "bericht": "Schmiden gewann mit 27:3 gegen Leverkusen den fünften Titel in Folge, Team Berlin holte Bronze mit 26:0 gegen Nürnberg. Den neuen Nachwuchspokal (AK 11/12) gewann das Team Schwaben im Finale mit 3:0 gegen das Nachwuchsteam Berlin.",
+      "entscheidungen": [
+        {
+          "titel": "Mannschaft",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "TSV Schmiden"
+            },
+            {
+              "platz": 2,
+              "name": "TSV Bayer 04 Leverkusen"
+            },
+            {
+              "platz": 3,
+              "name": "Team Berlin"
+            }
+          ]
+        },
+        {
+          "titel": "Nachwuchspokal AK 11/12",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "Team Schwaben"
+            },
+            {
+              "platz": 2,
+              "name": "Nachwuchsteam Berlin"
+            },
+            {
+              "platz": 3,
+              "name": "TSV Nürnberg",
+              "note": 155.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nbl2026-finale",
+      "name": "Finale Nachwuchsbundesliga",
+      "ort": "Heidelberg, SNP dome",
+      "von": "2026-11-28",
+      "rubrik": "NW",
+      "sparte": "Turnen Männer",
+      "bericht": "Das Turnteam Nord holte am letzten Gerät noch 2,70 Punkte Rückstand auf und gewann mit 0,95 Punkten Vorsprung. Das Turnteam Berlin-Halle wurde Vierter (202,55).",
+      "entscheidungen": [
+        {
+          "titel": "Mannschaft",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "Turnteam Nord",
+              "note": 211.5
+            },
+            {
+              "platz": 2,
+              "name": "Turn Team Bayern",
+              "note": 210.55
+            },
+            {
+              "platz": 3,
+              "name": "SV Halle",
+              "note": 206.55
             }
           ]
         }
@@ -316,206 +400,81 @@
           ]
         }
       ]
-    },
-    {
-      "id": "dtl2026-maenner-wt7",
-      "name": "1. Bundesliga Männer – 7. Wettkampftag",
-      "ort": "Dillingen, Kreuztal, Koblenz, Hannover",
-      "von": "2026-11-21",
-      "rubrik": "DTL",
-      "sparte": "Turnen Männer",
-      "bericht": "Straubenhardt gewann das Spitzenduell bei der TG Saar und bleibt vor Cottbus Erster. Koblenz rutschte dank der Siegerländer Niederlage noch auf Platz vier ins DTL-Finale.",
-      "entscheidungen": [
-        {
-          "titel": "Endstand nach 7 Wettkämpfen",
-          "podium": [
-            {
-              "platz": 1,
-              "name": "KTV Straubenhardt",
-              "note": "12 Punkte"
-            },
-            {
-              "platz": 2,
-              "name": "SC Cottbus",
-              "note": "12 Punkte"
-            },
-            {
-              "platz": 3,
-              "name": "TG Saar",
-              "note": "10 Punkte"
-            }
-          ]
-        },
-        {
-          "titel": "Topscorer des Tages",
-          "podium": [
-            {
-              "platz": 1,
-              "name": "Radomyr Stelmakh",
-              "verein": "SC Cottbus",
-              "note": "14 Scorepunkte"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dtl2026-2bl-wt7",
-      "name": "2. Bundesliga Männer – letzter Wettkampftag",
-      "ort": "Nord- und Südstaffel",
-      "von": "2026-11-21",
-      "rubrik": "DTL",
-      "sparte": "Turnen Männer",
-      "bericht": "Ludwigsburg wurde ungeschlagen Meister im Norden. Im Süden gewann Exquisa Oberbayern bei Punktgleichheit mit Monheim und Pfuhl dank der meisten Gerätepunkte.",
-      "entscheidungen": [
-        {
-          "titel": "Nordstaffel",
-          "podium": [
-            {
-              "platz": 1,
-              "name": "MTV Ludwigsburg",
-              "note": "14 Punkte"
-            },
-            {
-              "platz": 2,
-              "name": "TSG Grünstadt",
-              "note": "12 Punkte"
-            },
-            {
-              "platz": 3,
-              "name": "TG Saar II",
-              "note": "8 Punkte"
-            }
-          ]
-        },
-        {
-          "titel": "Südstaffel",
-          "podium": [
-            {
-              "platz": 1,
-              "name": "Exquisa Oberbayern",
-              "note": "12 Punkte"
-            },
-            {
-              "platz": 2,
-              "name": "TSV Monheim",
-              "note": "12 Punkte"
-            },
-            {
-              "platz": 3,
-              "name": "TSV Pfuhl",
-              "note": "12 Punkte"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dtl2026-frauen-wt4",
-      "name": "1. und 2. Bundesliga Frauen – letzter Wettkampftag",
-      "ort": "Esslingen am Neckar",
-      "von": "2026-11-14",
-      "rubrik": "DTL",
-      "sparte": "Turnen Frauen",
-      "bericht": "Chemnitz gewann den Tag, Mannheim die Saison der 1. Bundesliga. Berlin Steglitz steigt ab. In der 2. Bundesliga wurde Berkheim Meister und steigt auf.",
-      "entscheidungen": [
-        {
-          "titel": "Tageswertung Mannschaft",
-          "podium": [
-            {
-              "platz": 1,
-              "name": "TuS Chemnitz-Altendorf",
-              "note": 200.9
-            },
-            {
-              "platz": 2,
-              "name": "MTV Stuttgart",
-              "note": 190.2
-            },
-            {
-              "platz": 3,
-              "name": "TG Mannheim",
-              "note": 188.25
-            }
-          ]
-        },
-        {
-          "titel": "2. Bundesliga – Tageswertung",
-          "podium": [
-            {
-              "platz": 1,
-              "name": "TSV Berkheim",
-              "note": 178.85
-            },
-            {
-              "platz": 2,
-              "name": "TS NeckarGym Nürtingen",
-              "note": 175.25
-            },
-            {
-              "platz": 3,
-              "name": "TSV Unterföhring",
-              "note": 168.9
-            }
-          ]
-        }
-      ]
     }
   ],
   "liga": {
-    "titel": "Deutsche Turnliga 2026",
-    "info": "Stand 28. November – die Saison ist vorbei, heute ist das DTL-Finale in Heidelberg (Turnen) und Berlin (RSG). Die Ergebnisse folgen in der nächsten Ausgabe.",
+    "titel": "Deutsche Turnliga 2026 – die Meister",
+    "info": "Die Saison ist zu Ende. Deutsche Mannschaftsmeister 2026: KTV Straubenhardt (Männer), MTV Stuttgart (Frauen) und TSV Schmiden (RSG). Unten die Duelle vom DTL-Finale am 28. November und die Endstände der Bundesliga.",
     "duelle": [
       {
-        "liga": "1. BL Männer",
-        "datum": "2026-11-21",
-        "ort": "Hannover",
-        "heim": "TuS Vinnhorst",
-        "gast": "TV Schwäbisch Gmünd-Wetzgau",
-        "heimScore": 25,
-        "gastScore": 41,
-        "heimPkt": 4,
-        "gastPkt": 8
+        "liga": "Finale Männer",
+        "datum": "2026-11-28",
+        "ort": "Heidelberg",
+        "heim": "KTV Straubenhardt",
+        "gast": "SC Cottbus",
+        "heimScore": 42,
+        "gastScore": 24,
+        "heimPkt": 8,
+        "gastPkt": 4,
+        "info": "Straubenhardt ist zum vierten Mal in Folge Meister"
       },
       {
-        "liga": "1. BL Männer",
-        "datum": "2026-11-21",
-        "ort": "Dillingen/Saar",
-        "heim": "TG Saar",
-        "gast": "KTV Straubenhardt",
-        "heimScore": 26,
-        "gastScore": 45,
-        "heimPkt": 5,
-        "gastPkt": 7
-      },
-      {
-        "liga": "1. BL Männer",
-        "datum": "2026-11-21",
-        "ort": "Koblenz",
+        "liga": "Kleines Finale Männer",
+        "datum": "2026-11-28",
+        "ort": "Heidelberg",
         "heim": "KTV Koblenz",
-        "gast": "StTV Singen",
+        "gast": "TG Saar",
         "heimScore": 40,
-        "gastScore": 29,
+        "gastScore": 27,
         "heimPkt": 6,
         "gastPkt": 6,
-        "info": "Gerätepunkte gleich – Koblenz gewinnt durch mehr Scorepunkte und zieht ins DTL-Finale ein"
+        "info": "Gerätepunkte gleich – Koblenz holt durch mehr Scorepunkte Bronze"
       },
       {
-        "liga": "1. BL Männer",
-        "datum": "2026-11-21",
-        "ort": "Kreuztal",
-        "heim": "Siegerländer KV",
-        "gast": "SC Cottbus",
-        "heimScore": 24,
-        "gastScore": 46,
-        "heimPkt": 2,
-        "gastPkt": 10
+        "liga": "Finale Frauen",
+        "datum": "2026-11-28",
+        "ort": "Heidelberg",
+        "heim": "MTV Stuttgart",
+        "gast": "TG Mannheim",
+        "heimScore": 35,
+        "gastScore": 26,
+        "info": "Stuttgart ist Deutscher Meister"
+      },
+      {
+        "liga": "Kleines Finale Frauen",
+        "datum": "2026-11-28",
+        "ort": "Heidelberg",
+        "heim": "TuS Chemnitz-Altendorf",
+        "gast": "TG Karlsruhe-Söllingen",
+        "heimScore": 37,
+        "gastScore": 9,
+        "info": "Chemnitz gewinnt alle vier Geräte und holt Bronze"
+      },
+      {
+        "liga": "Finale RSG",
+        "datum": "2026-11-28",
+        "ort": "Berlin",
+        "heim": "TSV Schmiden",
+        "gast": "TSV Bayer 04 Leverkusen",
+        "heimScore": 27,
+        "gastScore": 3,
+        "info": "Fünfter Titel in Folge für Schmiden"
+      },
+      {
+        "liga": "Kleines Finale RSG",
+        "datum": "2026-11-28",
+        "ort": "Berlin",
+        "heim": "Team Berlin",
+        "gast": "TSV Nürnberg",
+        "heimScore": 26,
+        "gastScore": 0,
+        "info": "Bronze für Berlin im ersten gemeinsamen Jahr"
       }
     ],
     "tabellen": [
       {
         "titel": "1. Bundesliga Männer",
-        "stand": "Endstand nach 7 Wettkämpfen. Punkte = Siege × 2, Score = Gerätepunkte. Straubenhardt und Cottbus turnen im DTL-Finale um den Titel, Saar und Koblenz um Bronze.",
+        "stand": "Endstand der Saison nach 7 Wettkämpfen. Punkte = Siege × 2, Score = Gerätepunkte. Im DTL-Finale wurde Straubenhardt Meister vor Cottbus, Koblenz und Saar.",
         "zeilen": [
           {
             "platz": 1,
@@ -569,7 +528,7 @@
       },
       {
         "titel": "1. Bundesliga Frauen",
-        "stand": "Endstand nach vier Wettkampftagen. Score = Gesamtpunkte aller Geräte. Die ersten vier turnen im DTL-Finale, Berlin Steglitz steigt ab.",
+        "stand": "Endstand der Saison nach vier Wettkampftagen. Score = Gesamtpunkte aller Geräte. Im DTL-Finale wurde Stuttgart Meister vor Mannheim, Chemnitz und Karlsruhe-Söllingen. Berlin Steglitz steigt ab.",
         "zeilen": [
           {
             "platz": 1,
@@ -624,23 +583,6 @@
     ]
   },
   "termine": [
-    {
-      "name": "DTL-Finale Rhythmische Sportgymnastik",
-      "ort": "Berlin, Horst-Korber-Sportzentrum",
-      "von": "2026-11-28",
-      "ebene": "berlin",
-      "sparte": "RSG",
-      "info": "Schmiden (mit Olympiasiegerin Darja Varfolomeev) gegen Leverkusen um den Titel, Berlin gegen Nürnberg um Platz drei. Davor: neuer DTL-Nachwuchspokal und EM-Qualifikation der Juniorinnen-Gruppen."
-    },
-    {
-      "name": "DTL-Finale Turnen",
-      "ort": "Heidelberg, SNP dome",
-      "von": "2026-11-28",
-      "ebene": "national",
-      "sparte": "Turnen",
-      "info": "Männer: Titelendkampf Straubenhardt gegen Cottbus, um Bronze TG Saar gegen Koblenz. Frauen: Mannheim, Stuttgart, Chemnitz und Karlsruhe-Söllingen.",
-      "highlight": true
-    },
     {
       "name": "Jahrgangsbesten-Wettkampf Gerätturnen männlich",
       "ort": "Berlin",
@@ -754,137 +696,137 @@
   "quiz": [
     {
       "rubrik": "DTL",
-      "frage": "Was könnte die KTV Straubenhardt heute schaffen, was seit 53 Jahren kein Männerteam geschafft hat?",
+      "frage": "Mit welchem Ergebnis gewann die KTV Straubenhardt das Männerfinale gegen Cottbus?",
       "antworten": [
-        "Den ersten Titel überhaupt",
-        "Vier Meistertitel hintereinander",
-        "Alle Duelle 6:0 gewinnen",
-        "Zehn Topscorer in einem Team"
+        "30:30",
+        "42:24",
+        "24:42",
+        "45:26"
       ],
       "richtig": 1,
-      "erklaerung": "Straubenhardt hat die letzten drei Titel gewonnen. Vier in Folge schaffte bisher nur Leverkusen von 1970 bis 1973."
+      "erklaerung": "Straubenhardt gewann 42:24 Scorepunkte und holte damit den vierten Meistertitel hintereinander."
     },
     {
       "rubrik": "DTL",
-      "frage": "Welche Aufgabe hat der frühere Barren-Weltmeister Lukas Dauser heute bei Straubenhardt?",
+      "frage": "An welchem Gerät drehten die Stuttgarter Turnerinnen das Finale gegen Mannheim?",
       "antworten": [
-        "Er ist Kampfrichter",
-        "Er turnt am Barren",
-        "Er ist Teammanager",
-        "Er moderiert in der Halle"
+        "Sprung",
+        "Stufenbarren",
+        "Boden",
+        "Schwebebalken"
       ],
-      "richtig": 2,
-      "erklaerung": "Dauser hat letztes Jahr aufgehört zu turnen. Jetzt ist er Teammanager und plant mit, wer an welchem Gerät antritt."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Wie oft hintereinander wurde der MTV Stuttgart von 2012 bis 2024 Deutscher Meister der Frauen?",
-      "antworten": [
-        "Dreizehnmal",
-        "Fünfmal",
-        "Achtmal",
-        "Zwanzigmal"
-      ],
-      "richtig": 0,
-      "erklaerung": "Stuttgart gewann dreizehn Titel in Folge und ist Rekordmeister. Heute turnt das Team gegen Mannheim um den Titel."
+      "richtig": 3,
+      "erklaerung": "Am Schwebebalken holte Stuttgart 12:5 Scorepunkte und ging wieder in Führung. Am Ende stand es 35:26."
     },
     {
       "rubrik": "RSG",
-      "frage": "Wie oft hat Leverkusen das RSG-Finale schon gegen Schmiden verloren?",
+      "frage": "Was machte Darja Varfolomeev, als bei ihrer Ballübung die Musik nicht startete?",
       "antworten": [
-        "Noch nie",
-        "Einmal",
-        "Zweimal",
-        "Dreimal"
+        "Sie turnte zur Musik ihrer Keulenübung",
+        "Sie brach den Wettkampf ab",
+        "Sie turnte ganz ohne Ball",
+        "Sie wartete eine Stunde"
       ],
-      "richtig": 3,
-      "erklaerung": "2023, 2024 und 2025 gewann jeweils Schmiden. Heute nimmt Leverkusen in Berlin den vierten Anlauf."
+      "richtig": 0,
+      "erklaerung": "Sie improvisierte einfach zur Musik ihrer Keulenübung – das Publikum feierte sie dafür. Schmiden wurde zum fünften Mal in Folge Meister."
     },
     {
       "rubrik": "DTL",
-      "frage": "In welcher Liga turnte die KTV Koblenz vor einem Jahr noch?",
+      "frage": "An welchem Gerät gewann Aufsteiger Koblenz im Kampf um Bronze sensationell 15:0?",
       "antworten": [
-        "In der 1. Bundesliga",
-        "In der 2. Bundesliga",
-        "In der Regionalliga",
-        "In der RSG-Bundesliga"
-      ],
-      "richtig": 1,
-      "erklaerung": "Koblenz ist Aufsteiger. In seiner ersten Saison in der 1. Bundesliga erreichte das Team gleich das Finale und turnt heute um Bronze."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Welcher Verein wurde 2010 Deutscher Mannschaftsmeister der Männer – im Finale gegen Straubenhardt?",
-      "antworten": [
-        "TG Saar",
-        "KTV Koblenz",
-        "SC Cottbus",
-        "TuS Vinnhorst"
+        "Ringe",
+        "Barren",
+        "Reck",
+        "Pauschenpferd"
       ],
       "richtig": 2,
-      "erklaerung": "Cottbus gewann 2010 mit 36:23 gegen Straubenhardt. Seitdem stehen sich die beiden heute zum ersten Mal wieder im Endkampf gegenüber."
+      "erklaerung": "Am Reck holte Koblenz alle 15 Scorepunkte. Am Ende gewann das Team 40:27 gegen die TG Saar."
+    },
+    {
+      "rubrik": "Nachwuchs",
+      "frage": "Mit wie viel Vorsprung gewann das Turnteam Nord das Finale der Nachwuchsbundesliga?",
+      "antworten": [
+        "10 Punkte",
+        "0,95 Punkte",
+        "2,70 Punkte",
+        "0,05 Punkte"
+      ],
+      "richtig": 1,
+      "erklaerung": "211,50 zu 210,55 – nur 0,95 Punkte vor Bayern. Dabei lag Nord vor dem letzten Gerät noch 2,70 Punkte zurück."
     },
     {
       "rubrik": "Geschichte",
-      "frage": "In welchem Jahr wurde Eberhard Gienger Weltmeister am Reck?",
+      "frage": "Wer wurde 1896 bei den ersten Olympischen Spielen der Neuzeit Olympiasieger am Barren?",
       "antworten": [
-        "1974",
-        "1996",
-        "2007",
-        "1936"
+        "Alfred Flatow",
+        "Eberhard Gienger",
+        "Fabian Hambüchen",
+        "Andreas Wecker"
       ],
       "richtig": 0,
-      "erklaerung": "Eberhard Gienger wurde 1974 Reck-Weltmeister. Nach ihm ist sogar ein Element benannt: der Gienger-Salto."
+      "erklaerung": "Alfred Flatow aus Deutschland gewann 1896 in Athen Gold am Barren. Die anderen drei turnten viel später."
     },
     {
-      "rubrik": "Regeln",
-      "frage": "Was ist der „Code de Pointage“?",
+      "rubrik": "Geschichte",
+      "frage": "An welchem Gerät wurde der Rumäne Marius Urzică 2000 in Sydney Olympiasieger?",
       "antworten": [
-        "Ein Trainingsplan",
-        "Das internationale Wertungsbuch",
-        "Ein Turngerät aus Frankreich",
-        "Der Name einer Weltcup-Serie"
-      ],
-      "richtig": 1,
-      "erklaerung": "Im Code de Pointage steht, wie viel jedes Element wert ist und was die Kampfrichter abziehen. Er gilt jeweils für vier Jahre, gerade von 2025 bis 2028."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Wovon hängt im DTL-Finale ab, wie viele Scorepunkte ein Turner holt?",
-      "antworten": [
-        "Nur von seiner D-Note",
-        "Davon, wie viele Zuschauer klatschen",
-        "Vom Abstand seiner Wertung zu der des direkten Gegners",
-        "Von seinem Alter"
+        "Reck",
+        "Ringe",
+        "Pauschenpferd",
+        "Boden"
       ],
       "richtig": 2,
-      "erklaerung": "Im Duell turnen zwei Gegner am selben Gerät. Je größer der Abstand zwischen den Wertungen, desto mehr Scorepunkte bekommt der Bessere. Die schwierigste Übung bringt also nicht immer am meisten."
+      "erklaerung": "Marius Urzică war ein Spezialist am Pauschenpferd und gewann dort 2000 in Sydney die Goldmedaille."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Wie lang ist ein Schwebebalken bei internationalen Wettkämpfen?",
+      "antworten": [
+        "2 Meter",
+        "10 Meter",
+        "3 Meter",
+        "5 Meter"
+      ],
+      "richtig": 3,
+      "erklaerung": "Der Schwebebalken ist 5 Meter lang – aber nur 10 Zentimeter breit."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was entscheidet in der normalen Saison der Frauen-Bundesliga über die Platzierung – anders als im Finale?",
+      "antworten": [
+        "Die Zahl der Zuschauer",
+        "Die zusammengezählten Wertungen aller Geräte",
+        "Ein Elfmeterschießen",
+        "Nur der Sprung"
+      ],
+      "richtig": 1,
+      "erklaerung": "In der Saison werden bei den Frauen die Gerätewertungen addiert. Im DTL-Finale gibt es dagegen direkte Duelle mit Scorepunkten."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Wie viel ist das ½ Unterkreisen in Teil 1 der Pferd-Pflicht AK 11/12 wert?",
+      "frage": "Was turnst du in Teil 7 der Barren-Pflicht AK 11/12 nach dem Vorschwung?",
       "antworten": [
-        "0,2 Punkte",
-        "0,5 Punkte",
-        "1,5 Punkte",
-        "1,0 Punkte"
+        "Einen Salto vorwärts",
+        "Eine Kreis-Flanke",
+        "Einen Rückschwung mit ½ Drehung vorwärts in den Handstand (Schwungdrehung)",
+        "Eine Riesenfelge"
       ],
-      "richtig": 3,
-      "erklaerung": "Laut DTB-Pflicht bringt das ½ Unterkreisen 1,0 Punkte, das Vorspreizen davor 0,5 Punkte. Achtung: Das Pferd berühren beim Unterkreisen ist ein Fehler."
+      "richtig": 2,
+      "erklaerung": "Teil 7: Vorschwung, Rückschwung mit ½ Drehung vorwärts (Schwungdrehung) in den Handstand. Die Schwungdrehung ist 1,0 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Arme an den Seilen beim Schweizer",
-    "situation": "Ein Turner der AK 12 zeigt an den Ringen das Bonusteil 3b: Er hebt mit gestreckten Armen und gegrätschten Beinen in den Handstand (Schweizer) und hält ihn 2 Sekunden. Dabei drückt er die Arme an die Ringeseile, um sich zu stabilisieren.",
-    "frage": "Was passiert mit dem Bonusteil?",
+    "titel": "Zwei Sprünge – eine Note",
+    "situation": "Ein Turner der AK 11 zeigt am Sprung seine zwei Pflichtsprünge. Für den Handstütz-Sprungüberschlag bekommt er 9,0 Punkte, für den Rondatsprung 8,0 Punkte.",
+    "frage": "Welche Sprungnote kommt in seinen Mehrkampf?",
     "antworten": [
-      "Nichts – der Handstand wurde ja gehalten",
-      "Nur 0,1 Punkte Abzug, das Bonusteil zählt voll (2,5)",
-      "0,5 Punkte Abzug, und das Bonusteil ist nur noch 2,0 statt 2,5 Punkte wert",
-      "Das ganze Element zählt null Punkte"
+      "17,0 Punkte",
+      "9,0 Punkte – der bessere zählt",
+      "8,5 Punkte",
+      "8,0 Punkte – der schlechtere zählt"
     ],
     "richtig": 2,
-    "erklaerung": "Beim Schweizer ist das Anlegen der Arme an die Ringeschlaufen oder -seile ein großer Fehler (0,5). Ein Bonusteil zählt nur voll, wenn kein großer Fehler abgezogen wird – sonst ist es 0,5 Punkte weniger wert, also 2,0 wie der normale Drücker."
+    "erklaerung": "In der DTB-Pflicht AK 11/12 zählt jeder Sprung nur halb: Beide Noten werden zusammengezählt und durch 2 geteilt – (9,0 + 8,0) : 2 = 8,5. Genauso wird es bei Pauschenpferd und Pilz gemacht."
   },
   "lexikon": [
     {
@@ -1078,9 +1020,31 @@
     {
       "begriff": "Teammanager",
       "erklaerung": "Er plant für eine Mannschaft, wer an welchem Gerät turnt, und kümmert sich um alles rund um den Wettkampf. Selbst turnt er nicht mit."
+    },
+    {
+      "begriff": "Nachwuchsbundesliga",
+      "erklaerung": "Eine Bundesliga für junge Turner. Die Teams turnen in zwei Altersklassen, und wer komplette Mehrkämpfe zeigt, bekommt Bonuspunkte. Das Finale ist jedes Jahr beim DTL-Finale."
+    },
+    {
+      "begriff": "Vizemeister",
+      "erklaerung": "So heißt der Zweitplatzierte einer Meisterschaft – also das Team oder der Sportler mit der Silbermedaille."
+    },
+    {
+      "begriff": "Nachwuchspokal",
+      "erklaerung": "Ein Wettbewerb für junge Sportlerinnen und Sportler im Rahmen der Bundesliga. In der RSG gab es ihn 2026 zum ersten Mal, für die Altersklassen 11 und 12."
     }
   ],
   "quizGestellt": [
+    "Straubenhardt 42:24 Cottbus Finale",
+    "Stuttgart Balken 12:5 Finale",
+    "Varfolomeev Musikpanne Keulenmusik",
+    "Koblenz Reck 15:0 Bronze",
+    "Nachwuchsbundesliga Nord 0,95 Vorsprung",
+    "Flatow Barren 1896",
+    "Urzică Pauschenpferd 2000",
+    "Schwebebalken 5 m lang",
+    "Frauen-Bundesliga Saison Summe Finale Duelle",
+    "Barren Teil 7 Schwungdrehung AK 11/12",
     "Straubenhardt vier Titel in Folge 53 Jahre",
     "Dauser Teammanager Straubenhardt",
     "Stuttgart 13 Titel in Folge 2012-2024",
@@ -1313,6 +1277,7 @@
     "Anzahl Geräte Männer-Mehrkampf"
   ],
   "kampfrichterGestellt": [
+    "Sprung zwei Sprünge Mittelwert 8,5 AK 11/12",
     "Ringe Schweizer Arme an Seilen großer Fehler Bonus verloren AK 11/12",
     "Ringe Zugstemme Beinschlag großer Fehler 0,5 AK 11/12",
     "Kür Standbonus erst ab C-Abgang AK 12",
