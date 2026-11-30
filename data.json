@@ -1,77 +1,77 @@
 {
-  "aktualisiert": "2026-11-29T06:00:00+01:00",
-  "ausgabe": "Morgenausgabe 2026-11-29",
-  "gruss": "Guten Morgen! Die Meister 2026 stehen fest: Straubenhardt holt bei den Männern den vierten Titel in Folge, Stuttgart gewinnt bei den Frauen und Schmiden in der RSG. Und heute turnt Berlins Nachwuchs beim Jahrgangsbesten-Wettkampf – viel Erfolg allen, die mitmachen!",
-  "quizId": "2026-11-29",
+  "aktualisiert": "2026-11-30T06:00:00+01:00",
+  "ausgabe": "Morgenausgabe 2026-11-30",
+  "gruss": "Guten Morgen und einen guten Start in die Woche! Nach dem großen DTL-Finale schauen wir heute auf den Abschied von Ringe-Spezialist Nick Klessing und auf unseren neuen Turner der Woche: Félix Dolci, den besten Punktesammler des Finales. Am Samstag geht es schon weiter – in Oberhausen wird der letzte Platz in der 1. Bundesliga vergeben.",
+  "quizId": "2026-11-30",
   "zahlDesTages": {
-    "zahl": "0,95",
-    "text": "Punkte Vorsprung hatte das Turnteam Nord am Ende im Finale der Nachwuchsbundesliga – nach fünf Geräten lag es noch 2,70 Punkte hinten. Die Wende kam am Boden."
+    "zahl": "14",
+    "text": "Scorepunkte holte Karina Schönmaier im Kleinen Finale der Frauen für Chemnitz – obwohl sie nur an drei von vier Geräten geturnt hat."
   },
   "turnerDerWoche": {
-    "name": "Darja Varfolomeev",
-    "land": "Deutschland · TSV Schmiden",
-    "sparte": "Rhythmische Sportgymnastik",
-    "text": "Sie ist Olympiasiegerin und die erfolgreichste deutsche Gymnastin aller Zeiten. Am Samstag turnt sie mit dem TSV Schmiden in Berlin um die Deutsche Mannschaftsmeisterschaft.",
+    "name": "Félix Dolci",
+    "land": "Kanada · KTV Straubenhardt",
+    "sparte": "Gerätturnen",
+    "text": "Er war mit zwölf Scorepunkten der beste Punktesammler im DTL-Finale und hat Straubenhardt zum vierten Meistertitel in Folge geholfen. Im Sommer war er bei den Commonwealth Games in Glasgow der erfolgreichste Turner.",
     "profil": {
-      "geboren": "2006-11-04",
-      "geburtsort": "Barnaul (Russland)",
-      "nation": "Deutschland",
-      "verein": "TSV Schmiden",
-      "trainer": "Julija Raskina",
-      "sparte": "Rhythmische Sportgymnastik",
-      "paradegeraet": "Band",
+      "geboren": "2002-05-05",
+      "geburtsort": "Saint-Eustache (Québec, Kanada)",
+      "nation": "Kanada",
+      "verein": "KTV Straubenhardt (Bundesliga)",
+      "groesse": "1,66 m",
+      "sparte": "Gerätturnen",
+      "paradegeraet": "Ringe",
       "erfolge": [
-        "Olympiasiegerin im Mehrkampf 2024 in Paris – als erste Deutsche in der Rhythmischen Sportgymnastik",
-        "Fünfmal Weltmeisterin 2023 in Valencia (Mehrkampf, Reifen, Ball, Keulen, Band)",
-        "Fünfmal Weltmeisterin 2025 in Rio de Janeiro (Mehrkampf, Team, Ball, Keulen, Band)",
-        "Dreimal Weltmeisterin 2026 in Frankfurt am Main (Mehrkampf, Ball, Band), dazu Bronze mit dem Reifen",
-        "Dreimal Europameisterin 2026 in Warna (Mehrkampf, Ball, Band)"
+        "Junioren-Weltmeister an den Ringen 2019 in Győr (Ungarn)",
+        "Gold im Mehrkampf und am Boden bei den Panamerikanischen Spielen 2023 in Santiago (Chile)",
+        "Panamerika-Meister im Mehrkampf 2025 in Panama-Stadt",
+        "Gold am Reck bei der Universiade 2025 an Rhein und Ruhr",
+        "Sechs Medaillen bei den Commonwealth Games 2026 in Glasgow: Gold mit der Mannschaft, an den Ringen, am Sprung und am Reck, Silber im Mehrkampf, Bronze am Barren",
+        "Deutscher Mannschaftsmeister 2026 mit der KTV Straubenhardt"
       ],
       "fakten": [
-        "Mit drei Jahren nahm ihre Mutter sie zum ersten Mal mit in die Turnhalle.",
-        "Mit zwölf Jahren zog sie allein ins Internat am Bundesstützpunkt in Fellbach-Schmiden – damals sprach sie noch kein Deutsch.",
-        "Ihre Trainerin Julija Raskina hat selbst bei Olympia 2000 Silber im Mehrkampf gewonnen.",
-        "2022 holte sie mit den Keulen als erste deutsche Gymnastin seit 1975 einen WM-Titel.",
-        "Fünf WM-Titel bei einer einzigen WM im Einzel hatte vor ihr nur die Russin Jewgenija Kanajewa geschafft."
+        "Mit sechs Jahren fing er mit dem Turnen an. Vorher hatten es seine Eltern mit Eishockey und Fußball versucht.",
+        "Er spricht Französisch und Englisch.",
+        "2018 gewann er bei den Olympischen Jugendspielen in Buenos Aires Silber an den Ringen – als erster kanadischer Turner überhaupt holte er dort eine Medaille.",
+        "Sein Mehrkampf-Gold 2023 war das erste für einen kanadischen Turner bei den Panamerikanischen Spielen seit 1963.",
+        "Bei der allerersten Junioren-WM 2019 hatte er im Finale an den Ringen und am Boden die beste Ausführungsnote aller Turner."
       ],
       "stationen": [
         {
+          "zeit": "2008",
+          "text": "Erste Schritte im Verein Laval Excellence in Québec"
+        },
+        {
+          "zeit": "2017",
+          "text": "Aufnahme in die kanadische Nationalmannschaft"
+        },
+        {
           "zeit": "2018",
-          "text": "Umzug ins Internat am Bundesstützpunkt Fellbach-Schmiden"
+          "text": "Silber an den Ringen bei den Olympischen Jugendspielen in Buenos Aires"
         },
         {
           "zeit": "2019",
-          "text": "Erste internationale Starts bei der Junioren-WM in Moskau"
-        },
-        {
-          "zeit": "2022",
-          "text": "Erster Weltmeistertitel mit den Keulen in Sofia"
-        },
-        {
-          "zeit": "2023",
-          "text": "Fünfmal Gold bei der WM in Valencia"
+          "text": "Junioren-Weltmeister an den Ringen in Győr"
         },
         {
           "zeit": "2024",
-          "text": "Olympiasiegerin im Mehrkampf in Paris"
+          "text": "Olympische Spiele in Paris, Teilnahme am Mehrkampffinale"
         },
         {
           "zeit": "2026",
-          "text": "Weltmeisterin im Mehrkampf bei der Heim-WM in Frankfurt"
+          "text": "Sechs Medaillen in Glasgow und Deutscher Meister mit Straubenhardt"
         }
       ],
       "bild": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Darja_Varfolomeev_2025.jpg/500px-Darja_Varfolomeev_2025.jpg",
-        "seite": "https://commons.wikimedia.org/wiki/File:Darja_Varfolomeev_2025.jpg",
-        "autor": "Danielvg.96",
-        "lizenz": "CC BY 4.0",
-        "lizenzUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "hinweis": "Aufgenommen am 20. November 2025"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/2019-06-29_1st_FIG_Artistic_Gymnastics_JWCH_Men%27s_Apparatus_finals_Still_rings_Victory_ceremony_%28Martin_Rulsch%29_33.jpg/500px-2019-06-29_1st_FIG_Artistic_Gymnastics_JWCH_Men%27s_Apparatus_finals_Still_rings_Victory_ceremony_%28Martin_Rulsch%29_33.jpg",
+        "seite": "https://commons.wikimedia.org/wiki/File:2019-06-29_1st_FIG_Artistic_Gymnastics_JWCH_Men%27s_Apparatus_finals_Still_rings_Victory_ceremony_(Martin_Rulsch)_33.jpg",
+        "autor": "Martin Rulsch",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "hinweis": "Siegerehrung an den Ringen bei der Junioren-WM in Győr, 29. Juni 2019"
       },
       "quellen": [
-        "de.wikipedia.org",
+        "en.wikipedia.org",
         "commons.wikimedia.org",
-        "dtb.de",
         "deutsche-turnliga.de"
       ]
     }
@@ -90,6 +90,21 @@
         "Cottbus gab nicht auf und gewann am Ende noch Barren (9:6) und Reck (6:5). Das reichte aber nicht mehr. Bester Punktesammler des Finales war der Kanadier Félix Dolci aus Straubenhardt mit zwölf Scorepunkten. Für Cottbus holte der Türke Adem Asil die meisten, nämlich zehn."
       ],
       "quelle": "deutsche-turnliga.de"
+    },
+    {
+      "id": "2026-11-28-klessing-abschied",
+      "rubrik": "DE",
+      "motiv": "ringe",
+      "datum": "2026-11-28",
+      "titel": "Tschüss mit Pokal: Nick Klessing beendet seine Karriere",
+      "teaser": "Der Ringe-Spezialist turnte im DTL-Finale seine allerletzte Übung – und wurde danach Deutscher Meister.",
+      "text": [
+        "Für Nick Klessing war das DTL-Finale in Heidelberg ein ganz besonderer Tag. Der 28-Jährige hatte vorher angekündigt, dass es sein allerletzter Wettkampf wird. „Ich würde mich riesengroß freuen, wenn wir den Meistertitel nochmal holen, gerade auch, weil es mein allerletzter Wettkampf ist“, sagte er vor dem Finale.",
+        "Sein Wunsch ging in Erfüllung. Gleich am ersten Gerät, dem Boden, zeigte Klessing seine letzte Übung. Er bekam 13,35 Punkte und holte drei Scorepunkte für die KTV Straubenhardt. Am Ende gewann sein Team das Finale gegen Cottbus mit 42:24.",
+        "Bekannt wurde Klessing vor allem an den Ringen. 2016 wurde er in Bern Junioren-Europameister an diesem Gerät. Später turnte er für Deutschland bei den Weltmeisterschaften 2018 in Doha und 2019 in Stuttgart – dort kam er im Ringe-Finale auf Platz acht.",
+        "Straubenhardt will nach seinem Abschied vor allem auf junge Turner setzen. „Der Kern der Mannschaft bleibt zusammen“, sagte Clubchef Andreas Rapp. Neue Turner sollen am liebsten aus dem Nachwuchs kommen."
+      ],
+      "quelle": "deutsche-turnliga.de, en.wikipedia.org"
     },
     {
       "id": "2026-11-28-koblenz-bronze",
@@ -117,6 +132,21 @@
         "Einfach war es nicht: Nach dem Sprung führte Stuttgart, dann musste eine Turnerin am Stufenbarren ihre Übung verletzt abbrechen. Mannheim gewann das Gerät und ging in Führung. Doch am Schwebebalken schlug Stuttgart mit 12:5 zurück und gewann danach auch noch den Boden.",
         "Helen Kevric zeigte am Stufenbarren mit 14,550 Punkten die höchste Wertung des ganzen Finales. „Letztes Jahr haben wir es nicht geschafft. Umso schöner ist es, dass wir jetzt wieder den Pokal haben“, sagte sie.",
         "Bronze ging an den TuS Chemnitz-Altendorf. Er gewann im Kleinen Finale alle vier Geräte und schlug die TG Karlsruhe-Söllingen klar mit 37:9."
+      ],
+      "quelle": "deutsche-turnliga.de"
+    },
+    {
+      "id": "2026-11-28-chemnitz-bronze-schoenmaier",
+      "rubrik": "DTL",
+      "motiv": "sprung",
+      "datum": "2026-11-28",
+      "titel": "Clever geturnt: Schönmaier führt Chemnitz zu Bronze",
+      "teaser": "Karina Schönmaier holt 14 Scorepunkte, obwohl sie bewusst nicht an allen Geräten turnt.",
+      "text": [
+        "Der TuS Chemnitz-Altendorf hat im Kleinen Finale der Frauen alle vier Geräte gewonnen: Sprung 9:3, Stufenbarren 8:0, Schwebebalken 10:5 und Boden 10:1. Gegen die TG Karlsruhe-Söllingen hieß es am Ende 37:9 – Bronze für Chemnitz.",
+        "Beste Turnerin war Karina Schönmaier. Am Sprung bekam sie 14,200 Punkte, die höchste Wertung des ganzen Duells. Insgesamt sammelte sie 14 Scorepunkte, und das an nur drei Geräten. Am Schwebebalken ließ sie ihrer Teamkollegin Mara Dietz den Vortritt, damit auch sie im Finale turnen durfte. Dietz holte dort gleich fünf Scorepunkte.",
+        "Schönmaier hatte sogar schwierigere Übungen vorbereitet, zeigte aber lieber sichere. „Beim Finale ist es ja mit dem Scoresystem, und da muss man immer in einer kurzen Zeit gucken, was die beste Lösung ist“, erklärte sie. Bei Scorepunkten zählt nämlich nur, wer im direkten Duell besser ist – nicht, wie schwer die Übung war.",
+        "Bemerkenswert war auch Lea Marie Quaas: Sie hatte in der Woche vor dem Finale wegen ihres Dienstes kaum trainieren können und turnte trotzdem an allen vier Geräten. Dafür gab es neun Scorepunkte."
       ],
       "quelle": "deutsche-turnliga.de"
     },
@@ -163,48 +193,32 @@
       "quelle": "deutsche-turnliga.de"
     },
     {
-      "id": "2026-11-22-jahrgangsbeste-berlin",
-      "rubrik": "BER",
-      "motiv": "kalender",
-      "datum": "2026-11-29",
-      "titel": "Berlins Nachwuchs turnt um die Jahrgangsbesten-Titel",
-      "teaser": "Heute treffen sich die jungen Berliner Gerätturner zum Jahrgangsbesten-Wettkampf.",
+      "id": "2026-11-30-aufstiegsfinale-oberhausen",
+      "rubrik": "DTL",
+      "motiv": "team",
+      "datum": "2026-12-05",
+      "titel": "Ein Ticket für die 1. Bundesliga: Ludwigsburg gegen Oberbayern",
+      "teaser": "Am Samstag treffen in Oberhausen die beiden Meister der 2. Bundesliga aufeinander – nur der Sieger steigt auf.",
       "text": [
-        "Heute, am Sonntag, 29. November, ist in Berlin der Jahrgangsbesten-Wettkampf der Gerätturner. Veranstalter ist der Berliner Turn- und Freizeitsport-Bund (BTFB).",
-        "Geturnt wird nach den P-Stufen und im LK-Programm. Jeder Turner zeigt Übungen an vier von sechs Geräten. Wer in seinem Jahrgang am besten turnt, darf sich Jahrgangsbester nennen.",
-        "Nur zwei Wochen später, am 11. und 12. Dezember, folgt in Hohenschönhausen schon der nächste wichtige Termin: der Landeskadernominierungstest mit Technischen Grundlagen und Athletischen Tests."
+        "Die 1. Bundesliga hat ihren Meister, aber ein Platz für die nächste Saison ist noch offen. Den machen am 5. Dezember in Oberhausen die beiden Staffelsieger der 2. Bundesliga unter sich aus. Wer gewinnt, steigt in die 1. Bundesliga auf.",
+        "Aus der Nordstaffel kommt der MTV Ludwigsburg. Er hat alle sieben Wettkämpfe der Saison gewonnen und will direkt in die 1. Liga zurück, aus der er im letzten Jahr abgestiegen ist. Sein Italiener Diego Vazzola sammelte 114 Scorepunkte und war damit der beste Topscorer der Nordstaffel.",
+        "Aus dem Süden kommt Exquisa Oberbayern. Das Team hat sich den Titel erst am letzten Wettkampftag geschnappt: Am Ende hatten drei Mannschaften gleich viele Punkte, und Oberbayern hatte die beste Gerätpunkt-Differenz. Nach einer Niederlage zum Saisonstart gewann das Team alle sechs folgenden Wettkämpfe."
       ],
-      "quelle": "btfb.de"
+      "quelle": "deutsche-turnliga.de"
     },
     {
-      "id": "2026-11-24-u16-silber-troyes",
-      "rubrik": "NW",
-      "motiv": "team",
-      "datum": "2026-11-21",
-      "titel": "U16-Turner holen Silber in Frankreich",
-      "teaser": "Beim Fünf-Nationen-Länderkampf in Troyes fehlte der deutschen Mannschaft nur eine Winzigkeit zum Sieg.",
+      "id": "2026-11-27-dtb-adventskalender",
+      "rubrik": "DE",
+      "motiv": "kalender",
+      "datum": "2026-12-01",
+      "titel": "24 Türchen: Der Turner-Bund hat einen Adventskalender",
+      "teaser": "Ab Dezember gibt es beim DTB jeden Tag ein Türchen mit Bewegungstipps und kleinen Preisen.",
       "text": [
-        "Am Samstag haben die besten deutschen Nachwuchsturner der U16 in Troyes (Frankreich) einen Länderkampf geturnt. Gegner waren die Teams aus Frankreich, Großbritannien, Italien und der Schweiz. Am Ende stand ein starker zweiter Platz – nur 0,25 Punkte hinter den Briten. Bronze ging an die Gastgeber aus Frankreich.",
-        "Im Team waren sechs Turner aus ganz Deutschland, darunter auch James Zinzen vom SC Berlin. Bester Deutscher im Mehrkampf war Louis Kasper (VT Rinteln) auf Platz fünf.",
-        "Los ging es am Boden und am Pauschenpferd, und dort turnten die Deutschen sehr stark. Auch Ringe, Sprung und Barren liefen gut. Nur am Reck, dem letzten Gerät, ging es schief: Die beiden schwersten Übungen wurden verturnt.",
-        "Nachwuchs-Bundestrainer Robert Hirsch war trotzdem stolz: „Die Jungs haben einen super Wettkampf geturnt, der bis zur letzten Übung offen war.“"
+        "Pünktlich zur Adventszeit öffnet der Deutsche Turner-Bund wieder seinen Adventskalender. Hinter jedem der 24 Türchen stecken Tipps rund um Bewegung und Gesundheit – und jeden Tag etwas zu gewinnen, zum Beispiel Sportgeräte oder Fan-Pakete.",
+        "Die Türchen gibt es auf dem Instagram-Kanal des DTB. An den Adventssonntagen gibt es zusätzlich eine Gewinnchance auf der DTB-Internetseite. Dort kann man mit etwas Glück Karten für eines der großen Turn-Events im nächsten Jahr gewinnen.",
+        "Tipp: Fragt eure Eltern, ob ihr gemeinsam mitmachen dürft – Instagram ist erst ab 13 Jahren erlaubt."
       ],
       "quelle": "dtb.de"
-    },
-    {
-      "id": "2026-11-24-adventspokal-berlin",
-      "rubrik": "BER",
-      "motiv": "kalender",
-      "datum": "2026-11-14",
-      "titel": "Adventspokal: Berlins Jüngste zeigen, was sie können",
-      "teaser": "62 Nachwuchsturner aus Berlin und Falkensee waren beim Adventspokal in der Gretel-Bergmann-Sporthalle dabei.",
-      "text": [
-        "Beim Berliner Adventspokal ging es um die ganz jungen Turner: Kinder der Altersklassen 3 bis 6. Insgesamt waren 62 Jungen am Start, die meisten davon aus der AK 5 und AK 6.",
-        "Mit dabei waren die Turn-Talentschulen Berlin, Hohenschönhausen und Salto. Zum ersten Mal kam auch der TSV Falkensee aus Brandenburg dazu – darüber freute sich der Berliner Verband besonders.",
-        "Geturnt wurde nicht an allen Geräten wie bei den Großen. Alle machten einen Motorik-Test: Dabei wird geschaut, wie schnell, kräftig und geschickt ein Kind ist. Die AK 5 und 6 zeigten außerdem ihre Technischen Grundlagen. Die Siege teilten sich die Talentschulen Hohenschönhausen, Salto und Berlin.",
-        "Der BTFB schreibt: Es ging nicht nur um Plätze, sondern darum, wie sich jedes Kind entwickelt. Für viele war es der allererste Wettkampf."
-      ],
-      "quelle": "btfb.de"
     },
     {
       "id": "2026-11-22-online-club-cup",
@@ -584,20 +598,12 @@
   },
   "termine": [
     {
-      "name": "Jahrgangsbesten-Wettkampf Gerätturnen männlich",
-      "ort": "Berlin",
-      "von": "2026-11-29",
-      "ebene": "berlin",
-      "sparte": "Turnen",
-      "info": "P-Stufen und LK-Programm, 4 aus 6 Geräten. Der Ort steht beim BTFB unterschiedlich: im Kalender Sporthalle Hartmannsweilerweg, in der Beschreibung Leistikowhalle – bitte vorher in der Ausschreibung nachsehen."
-    },
-    {
       "name": "Aufstiegswettkämpfe Bundesliga Männer",
       "ort": "Oberhausen",
       "von": "2026-12-05",
       "ebene": "national",
       "sparte": "Turnen",
-      "info": "Die Meister der 2. Bundesliga Nord und Süd turnen um den Aufstieg in die 1. Bundesliga. Außerdem kämpfen die Besten der 3. Bundesliga um den Aufstieg in die 2. Liga – die TG Allgäu ist schon dabei."
+      "info": "Nordmeister MTV Ludwigsburg gegen Südmeister Exquisa Oberbayern – der Sieger steigt in die 1. Bundesliga auf. Außerdem kämpfen die Besten der 3. Bundesliga um den Aufstieg in die 2. Liga."
     },
     {
       "name": "Rendezvous der Besten – Bundesfinale Showgruppen",
@@ -696,137 +702,137 @@
   "quiz": [
     {
       "rubrik": "DTL",
-      "frage": "Mit welchem Ergebnis gewann die KTV Straubenhardt das Männerfinale gegen Cottbus?",
+      "frage": "Aus welchem Land kommt Félix Dolci, der beste Punktesammler im Männer-Finale?",
       "antworten": [
-        "30:30",
-        "42:24",
-        "24:42",
-        "45:26"
+        "Frankreich",
+        "Belgien",
+        "Kanada",
+        "Schweiz"
       ],
-      "richtig": 1,
-      "erklaerung": "Straubenhardt gewann 42:24 Scorepunkte und holte damit den vierten Meistertitel hintereinander."
+      "richtig": 2,
+      "erklaerung": "Félix Dolci ist Kanadier und turnt in der Bundesliga für Straubenhardt. Im Finale holte er zwölf Scorepunkte."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "An welchem Gerät zeigte Nick Klessing die letzte Übung seiner Karriere?",
+      "antworten": [
+        "Boden",
+        "Ringe",
+        "Reck",
+        "Barren"
+      ],
+      "richtig": 0,
+      "erklaerung": "Klessing turnte im Finale am Boden und bekam 13,35 Punkte. Eigentlich ist er vor allem für die Ringe bekannt."
     },
     {
       "rubrik": "DTL",
-      "frage": "An welchem Gerät drehten die Stuttgarter Turnerinnen das Finale gegen Mannheim?",
+      "frage": "Wie viele Scorepunkte holte Karina Schönmaier im Kleinen Finale – an nur drei Geräten?",
       "antworten": [
-        "Sprung",
-        "Stufenbarren",
-        "Boden",
-        "Schwebebalken"
+        "4",
+        "9",
+        "20",
+        "14"
       ],
       "richtig": 3,
-      "erklaerung": "Am Schwebebalken holte Stuttgart 12:5 Scorepunkte und ging wieder in Führung. Am Ende stand es 35:26."
+      "erklaerung": "14 Scorepunkte an Sprung, Stufenbarren und Boden. Am Balken turnte dafür ihre Teamkollegin Mara Dietz."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Wer war mit 114 Scorepunkten bester Topscorer der 2. Bundesliga Nord?",
+      "antworten": [
+        "Artur Davtyan",
+        "Diego Vazzola",
+        "Timo Eder",
+        "Koga Hiramatsu"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Italiener Diego Vazzola vom MTV Ludwigsburg. Ludwigsburg turnt am Samstag im Aufstiegsfinale gegen Oberbayern."
     },
     {
       "rubrik": "RSG",
-      "frage": "Was machte Darja Varfolomeev, als bei ihrer Ballübung die Musik nicht startete?",
+      "frage": "Mit welchem Ergebnis gewann das Team Berlin im RSG-Finale die Bronzemedaille?",
       "antworten": [
-        "Sie turnte zur Musik ihrer Keulenübung",
-        "Sie brach den Wettkampf ab",
-        "Sie turnte ganz ohne Ball",
-        "Sie wartete eine Stunde"
+        "26:0",
+        "14:12",
+        "15:15",
+        "3:27"
       ],
       "richtig": 0,
-      "erklaerung": "Sie improvisierte einfach zur Musik ihrer Keulenübung – das Publikum feierte sie dafür. Schmiden wurde zum fünften Mal in Folge Meister."
+      "erklaerung": "Team Berlin schlug den TSV Nürnberg mit 26:0 und gewann alle vier Handgeräte."
     },
     {
-      "rubrik": "DTL",
-      "frage": "An welchem Gerät gewann Aufsteiger Koblenz im Kampf um Bronze sensationell 15:0?",
+      "rubrik": "Geschichte",
+      "frage": "Wer wurde 1896 bei den ersten Olympischen Spielen der Neuzeit Olympiasieger am Reck?",
       "antworten": [
-        "Ringe",
-        "Barren",
-        "Reck",
-        "Pauschenpferd"
+        "Kōhei Uchimura",
+        "Andreas Wecker",
+        "Hermann Weingärtner",
+        "Fabian Hambüchen"
       ],
       "richtig": 2,
-      "erklaerung": "Am Reck holte Koblenz alle 15 Scorepunkte. Am Ende gewann das Team 40:27 gegen die TG Saar."
+      "erklaerung": "Hermann Weingärtner aus Deutschland gewann 1896 in Athen Gold am Reck. Hambüchen (2016) und Wecker (1996) wurden erst 100 Jahre später Reck-Olympiasieger."
     },
     {
-      "rubrik": "Nachwuchs",
-      "frage": "Mit wie viel Vorsprung gewann das Turnteam Nord das Finale der Nachwuchsbundesliga?",
+      "rubrik": "Geschichte",
+      "frage": "In welchem Land fand 2019 die allererste Junioren-WM im Gerätturnen statt?",
       "antworten": [
-        "10 Punkte",
-        "0,95 Punkte",
-        "2,70 Punkte",
-        "0,05 Punkte"
+        "Japan",
+        "Ungarn",
+        "Deutschland",
+        "Kanada"
       ],
       "richtig": 1,
-      "erklaerung": "211,50 zu 210,55 – nur 0,95 Punkte vor Bayern. Dabei lag Nord vor dem letzten Gerät noch 2,70 Punkte zurück."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Wer wurde 1896 bei den ersten Olympischen Spielen der Neuzeit Olympiasieger am Barren?",
-      "antworten": [
-        "Alfred Flatow",
-        "Eberhard Gienger",
-        "Fabian Hambüchen",
-        "Andreas Wecker"
-      ],
-      "richtig": 0,
-      "erklaerung": "Alfred Flatow aus Deutschland gewann 1896 in Athen Gold am Barren. Die anderen drei turnten viel später."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "An welchem Gerät wurde der Rumäne Marius Urzică 2000 in Sydney Olympiasieger?",
-      "antworten": [
-        "Reck",
-        "Ringe",
-        "Pauschenpferd",
-        "Boden"
-      ],
-      "richtig": 2,
-      "erklaerung": "Marius Urzică war ein Spezialist am Pauschenpferd und gewann dort 2000 in Sydney die Goldmedaille."
+      "erklaerung": "Die erste Junioren-WM war 2019 in Győr in Ungarn. Dort wurde Félix Dolci Junioren-Weltmeister an den Ringen."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Wie lang ist ein Schwebebalken bei internationalen Wettkämpfen?",
+      "frage": "Was ist bei der Bodenübung der Turnerinnen anders als bei den Turnern?",
       "antworten": [
-        "2 Meter",
-        "10 Meter",
-        "3 Meter",
-        "5 Meter"
+        "Sie turnen auf einer kleineren Fläche",
+        "Sie dürfen keine Saltos zeigen",
+        "Sie turnen ohne Matte",
+        "Sie turnen zu Musik"
       ],
       "richtig": 3,
-      "erklaerung": "Der Schwebebalken ist 5 Meter lang – aber nur 10 Zentimeter breit."
+      "erklaerung": "Turnerinnen zeigen ihre Bodenübung mit Musik, sie darf höchstens 90 Sekunden dauern. Die Männer turnen ohne Musik."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Was entscheidet in der normalen Saison der Frauen-Bundesliga über die Platzierung – anders als im Finale?",
+      "frage": "Welche Zusatzmatte ist in der Kür der AK 12 am Barren erlaubt?",
       "antworten": [
-        "Die Zahl der Zuschauer",
-        "Die zusammengezählten Wertungen aller Geräte",
-        "Ein Elfmeterschießen",
-        "Nur der Sprung"
+        "Eine 10-cm-Weichmatte für den Abgang",
+        "Ein Sprungbrett zwischen den Holmen",
+        "Gar keine",
+        "Eine Matte auf den Holmen"
       ],
-      "richtig": 1,
-      "erklaerung": "In der Saison werden bei den Frauen die Gerätewertungen addiert. Im DTL-Finale gibt es dagegen direkte Duelle mit Scorepunkten."
+      "richtig": 0,
+      "erklaerung": "Laut DTB-Küranforderungen darf am Barren eine 10 cm dicke Weichmatte für den Abgang dazugelegt werden."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Was turnst du in Teil 7 der Barren-Pflicht AK 11/12 nach dem Vorschwung?",
+      "frage": "Mit welchem Abgang endet die Ringe-Pflicht der AK 11/12?",
       "antworten": [
-        "Einen Salto vorwärts",
-        "Eine Kreis-Flanke",
-        "Einen Rückschwung mit ½ Drehung vorwärts in den Handstand (Schwungdrehung)",
-        "Eine Riesenfelge"
+        "Salto vorwärts gehockt",
+        "Abrollen nach hinten",
+        "Vorschwung, Salto rückwärts gestreckt in den Stand",
+        "Doppelsalto rückwärts"
       ],
       "richtig": 2,
-      "erklaerung": "Teil 7: Vorschwung, Rückschwung mit ½ Drehung vorwärts (Schwungdrehung) in den Handstand. Die Schwungdrehung ist 1,0 Punkte wert."
+      "erklaerung": "Teil 7 der Ringe-Pflicht: Vorschwung, Salto rückwärts gestreckt in den Stand. Der Abgang ist 1,0 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Zwei Sprünge – eine Note",
-    "situation": "Ein Turner der AK 11 zeigt am Sprung seine zwei Pflichtsprünge. Für den Handstütz-Sprungüberschlag bekommt er 9,0 Punkte, für den Rondatsprung 8,0 Punkte.",
-    "frage": "Welche Sprungnote kommt in seinen Mehrkampf?",
+    "titel": "Bonus-Abgang mit Sturz",
+    "situation": "Ein Turner der AK 12 zeigt am Reck als Abgang das Bonusteil 9b: zwei Riesenfelgen und einen Salto rückwärts gestreckt (sonst 1,5 Punkte wert). Bei der Landung setzt er sich auf die Matte – ein Sturz.",
+    "frage": "Was passiert mit seiner Note?",
     "antworten": [
-      "17,0 Punkte",
-      "9,0 Punkte – der bessere zählt",
-      "8,5 Punkte",
-      "8,0 Punkte – der schlechtere zählt"
+      "Nur der Sturz kostet 1,0 Punkte, der Salto zählt trotzdem 1,5",
+      "Der Salto zählt nur noch 1,0 Punkte – und für den Sturz gibt es zusätzlich 1,0 Punkte Abzug",
+      "Der Salto zählt gar nicht, sonst passiert nichts",
+      "Die ganze Übung wird mit 0 Punkten bewertet"
     ],
-    "richtig": 2,
-    "erklaerung": "In der DTB-Pflicht AK 11/12 zählt jeder Sprung nur halb: Beide Noten werden zusammengezählt und durch 2 geteilt – (9,0 + 8,0) : 2 = 8,5. Genauso wird es bei Pauschenpferd und Pilz gemacht."
+    "richtig": 1,
+    "erklaerung": "Ein Bonusteil zählt nur voll, wenn kein großer Fehler abgezogen wird und der Turner nicht stürzt – sonst ist es 0,5 Punkte weniger wert (hier 1,0 statt 1,5). Der Sturz selbst wird außerdem mit 1,0 Punkten abgezogen."
   },
   "lexikon": [
     {
@@ -1032,9 +1038,31 @@
     {
       "begriff": "Nachwuchspokal",
       "erklaerung": "Ein Wettbewerb für junge Sportlerinnen und Sportler im Rahmen der Bundesliga. In der RSG gab es ihn 2026 zum ersten Mal, für die Altersklassen 11 und 12."
+    },
+    {
+      "begriff": "Junioren-Weltmeisterschaft",
+      "erklaerung": "Die Weltmeisterschaft für die besten Nachwuchsturnerinnen und -turner der Welt. Die erste Junioren-WM im Gerätturnen fand 2019 in Győr (Ungarn) statt."
+    },
+    {
+      "begriff": "Commonwealth Games",
+      "erklaerung": "Ein großes Sportfest alle vier Jahre für Länder wie Kanada, England, Schottland oder Australien. Turnen gehört dazu, 2026 fand es in Glasgow statt."
+    },
+    {
+      "begriff": "Karriereende",
+      "erklaerung": "Wenn ein Sportler mit dem Leistungssport aufhört und keine Wettkämpfe mehr turnt."
     }
   ],
   "quizGestellt": [
+    "Dolci Kanada Topscorer Finale",
+    "Klessing letzte Übung Boden",
+    "Schönmaier 14 Scorepunkte drei Geräte",
+    "Vazzola Topscorer Nord 114",
+    "Team Berlin RSG Bronze 26:0",
+    "Weingärtner Reck 1896",
+    "Erste Junioren-WM 2019 Győr",
+    "Boden Frauen Musik 90 s",
+    "Kür Barren Weichmatte 10 cm Abgang AK 12",
+    "Ringe Abgang Salto rückwärts gestreckt AK 11/12",
     "Straubenhardt 42:24 Cottbus Finale",
     "Stuttgart Balken 12:5 Finale",
     "Varfolomeev Musikpanne Keulenmusik",
@@ -1277,6 +1305,7 @@
     "Anzahl Geräte Männer-Mehrkampf"
   ],
   "kampfrichterGestellt": [
+    "Reck Bonus-Abgang 9b Sturz Bonus verloren plus 1,0 AK 11/12",
     "Sprung zwei Sprünge Mittelwert 8,5 AK 11/12",
     "Ringe Schweizer Arme an Seilen großer Fehler Bonus verloren AK 11/12",
     "Ringe Zugstemme Beinschlag großer Fehler 0,5 AK 11/12",
