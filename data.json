@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-11-30T06:00:00+01:00",
-  "ausgabe": "Morgenausgabe 2026-11-30",
-  "gruss": "Guten Morgen und einen guten Start in die Woche! Nach dem großen DTL-Finale schauen wir heute auf den Abschied von Ringe-Spezialist Nick Klessing und auf unseren neuen Turner der Woche: Félix Dolci, den besten Punktesammler des Finales. Am Samstag geht es schon weiter – in Oberhausen wird der letzte Platz in der 1. Bundesliga vergeben.",
-  "quizId": "2026-11-30",
+  "aktualisiert": "2026-12-01T05:38:37+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-01",
+  "gruss": "Guten Morgen und willkommen im Dezember! Ab heute öffnet der Turner-Bund jeden Tag ein Türchen in seinem Adventskalender. Am Wochenende wird es spannend: Samstag geht es in Oberhausen um den letzten Platz in der 1. Bundesliga, und am Sonntag ist in Berlin das Pokalturnen der Gerätturner.",
+  "quizId": "2026-12-01",
   "zahlDesTages": {
-    "zahl": "14",
-    "text": "Scorepunkte holte Karina Schönmaier im Kleinen Finale der Frauen für Chemnitz – obwohl sie nur an drei von vier Geräten geturnt hat."
+    "zahl": "7",
+    "text": "Wettkampfklassen gibt es beim Berliner Pokalturnen am Sonntag – von den Jüngsten (Jahrgang 2017 und jünger) bis zu den Ältesten (Jahrgang 2009 und älter)."
   },
   "turnerDerWoche": {
     "name": "Félix Dolci",
@@ -77,6 +77,21 @@
     }
   },
   "news": [
+    {
+      "id": "2026-12-01-pokalturnen-berlin",
+      "rubrik": "BER",
+      "motiv": "pferd",
+      "datum": "2026-12-06",
+      "titel": "Pokale zum Nikolaus: Berliner Pokalturnen am Sonntag",
+      "teaser": "Am 6. Dezember turnen Berlins Gerätturner in der Gretel-Bergmann-Sporthalle um Pokale – vier aus sechs Geräten zählen.",
+      "text": [
+        "Am Nikolaustag, dem 6. Dezember, veranstaltet der Berliner Turn- und Freizeitsport-Bund (BTFB) das Pokalturnen der Gerätturner. Geturnt wird in der Gretel-Bergmann-Sporthalle in Berlin-Wilmersdorf. Mitmachen dürfen Turner aus allen Berliner Vereinen.",
+        "Es gibt sieben Wettkampfklassen, sortiert nach Jahrgängen. Die Jüngeren turnen Übungen aus den P-Stufen, die Älteren aus dem LK-Programm. Das Besondere: Jeder Turner zeigt sich an sechs Geräten, aber in die Wertung kommen nur seine vier besten. So kann man ein Gerät, das noch nicht so gut klappt, ausgleichen.",
+        "Die Kaderturner aus dem Berliner Landeskader dürfen diesmal nicht starten – das Pokalturnen ist für alle anderen Vereinsturner gedacht. Die besten drei jeder Wettkampfklasse bekommen einen Pokal, und jeder Turner erhält eine Urkunde.",
+        "Gewertet wird nach dem Code de Pointage und den Regeln des Deutschen Turner-Bundes. Den genauen Zeitplan bekommen die Vereine vorher vom Verband."
+      ],
+      "quelle": "btfb.de"
+    },
     {
       "id": "2026-11-28-straubenhardt-vierter-titel",
       "rubrik": "DTL",
@@ -219,20 +234,6 @@
         "Tipp: Fragt eure Eltern, ob ihr gemeinsam mitmachen dürft – Instagram ist erst ab 13 Jahren erlaubt."
       ],
       "quelle": "dtb.de"
-    },
-    {
-      "id": "2026-11-22-online-club-cup",
-      "rubrik": "INT",
-      "motiv": "team",
-      "datum": "2026-11-23",
-      "titel": "Europapokal per Video: Der Online Club Cup startet",
-      "teaser": "Ab Montag turnen bis zu 32 Männer-Vereine aus Europa gegeneinander – ohne zu verreisen.",
-      "text": [
-        "Der Europäische Turnverband startet am 23. November einen ganz neuen Wettkampf: den MAG Online European Club Cup. MAG steht für das Gerätturnen der Männer. Bis zu 32 Vereine aus ganz Europa machen in der ersten Saison mit.",
-        "Das Besondere: Niemand muss reisen. Die Trainer filmen die Übungen ihrer Turner in der eigenen Halle mit einer App. Kampfrichter schauen sich die Videos an und geben die Noten online ein.",
-        "Erst gibt es eine Gruppenphase, dann K.-o.-Runden und zum Schluss ein „Final 4“ mit den vier besten Vereinen. Geturnt wird an allen sechs Geräten der Männer."
-      ],
-      "quelle": "europeangymnastics.com"
     },
     {
       "id": "2026-11-26-gymnaestrada-berlin",
@@ -614,6 +615,14 @@
       "info": "34 Showgruppen kämpfen um den Titel „DTB-Showgruppe 2026“. Große Show ab 20 Uhr."
     },
     {
+      "name": "Berliner Pokalturnen Gerätturnen männlich",
+      "ort": "Berlin, Gretel-Bergmann-Sporthalle",
+      "von": "2026-12-06",
+      "ebene": "berlin",
+      "sparte": "Turnen",
+      "info": "Sieben Wettkampfklassen nach Jahrgängen, vier aus sechs Geräten kommen in die Wertung. Landeskaderturner sind nicht startberechtigt."
+    },
+    {
       "name": "Berliner Landeskadernominierungstest Gerätturnen männlich",
       "ort": "Berlin, Sportforum Hohenschönhausen",
       "von": "2026-12-11",
@@ -631,6 +640,14 @@
       "sparte": "Turnen",
       "info": "Weltcup an den einzelnen Geräten. Der Termin steht im Wettkampfkalender des Weltturnverbands.",
       "highlight": true
+    },
+    {
+      "name": "Deutsche Meisterschaften Doppel-Mini-Trampolin",
+      "von": "2027-03-05",
+      "bis": "2027-03-07",
+      "ebene": "national",
+      "sparte": "Trampolin",
+      "info": "Laut Terminkalender des DTB. Am 7. März folgt der Deutschland-Pokal im Tumbling und Doppel-Mini-Trampolin."
     },
     {
       "name": "Europameisterschaften Gerätturnen",
@@ -701,138 +718,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "DTL",
-      "frage": "Aus welchem Land kommt Félix Dolci, der beste Punktesammler im Männer-Finale?",
+      "rubrik": "BER",
+      "frage": "In welcher Halle findet am 6. Dezember das Berliner Pokalturnen der Gerätturner statt?",
       "antworten": [
-        "Frankreich",
-        "Belgien",
-        "Kanada",
-        "Schweiz"
-      ],
-      "richtig": 2,
-      "erklaerung": "Félix Dolci ist Kanadier und turnt in der Bundesliga für Straubenhardt. Im Finale holte er zwölf Scorepunkte."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "An welchem Gerät zeigte Nick Klessing die letzte Übung seiner Karriere?",
-      "antworten": [
-        "Boden",
-        "Ringe",
-        "Reck",
-        "Barren"
-      ],
-      "richtig": 0,
-      "erklaerung": "Klessing turnte im Finale am Boden und bekam 13,35 Punkte. Eigentlich ist er vor allem für die Ringe bekannt."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Wie viele Scorepunkte holte Karina Schönmaier im Kleinen Finale – an nur drei Geräten?",
-      "antworten": [
-        "4",
-        "9",
-        "20",
-        "14"
-      ],
-      "richtig": 3,
-      "erklaerung": "14 Scorepunkte an Sprung, Stufenbarren und Boden. Am Balken turnte dafür ihre Teamkollegin Mara Dietz."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Wer war mit 114 Scorepunkten bester Topscorer der 2. Bundesliga Nord?",
-      "antworten": [
-        "Artur Davtyan",
-        "Diego Vazzola",
-        "Timo Eder",
-        "Koga Hiramatsu"
+        "Horst-Korber-Sportzentrum",
+        "Gretel-Bergmann-Sporthalle",
+        "Max-Schmeling-Halle",
+        "Sportforum Hohenschönhausen"
       ],
       "richtig": 1,
-      "erklaerung": "Der Italiener Diego Vazzola vom MTV Ludwigsburg. Ludwigsburg turnt am Samstag im Aufstiegsfinale gegen Oberbayern."
+      "erklaerung": "Das Pokalturnen ist in der Gretel-Bergmann-Sporthalle in Berlin-Wilmersdorf. Veranstalter ist der Berliner Turn- und Freizeitsport-Bund."
+    },
+    {
+      "rubrik": "BER",
+      "frage": "Wie viele Geräte kommen beim Berliner Pokalturnen in die Wertung?",
+      "antworten": [
+        "Alle sechs",
+        "Nur zwei",
+        "Die besten vier von sechs",
+        "Die besten drei von fünf"
+      ],
+      "richtig": 2,
+      "erklaerung": "Geturnt wird „4 aus 6“: Nur die vier besten Geräte eines Turners zählen."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Gegen wen turnt der MTV Ludwigsburg am Samstag in Oberhausen um den Aufstieg in die 1. Bundesliga?",
+      "antworten": [
+        "TuS Vinnhorst",
+        "KTV Straubenhardt",
+        "SC Cottbus",
+        "Exquisa Oberbayern"
+      ],
+      "richtig": 3,
+      "erklaerung": "Nordmeister Ludwigsburg trifft auf Südmeister Exquisa Oberbayern. Nur der Sieger steigt auf."
     },
     {
       "rubrik": "RSG",
-      "frage": "Mit welchem Ergebnis gewann das Team Berlin im RSG-Finale die Bronzemedaille?",
+      "frage": "Der wievielte Meistertitel in Folge war es für die RSG-Gymnastinnen des TSV Schmiden?",
       "antworten": [
-        "26:0",
-        "14:12",
-        "15:15",
-        "3:27"
+        "Der fünfte",
+        "Der zweite",
+        "Der dritte",
+        "Der zehnte"
       ],
       "richtig": 0,
-      "erklaerung": "Team Berlin schlug den TSV Nürnberg mit 26:0 und gewann alle vier Handgeräte."
+      "erklaerung": "Schmiden gewann das Finale in Berlin gegen Leverkusen mit 27:3 und holte den fünften Titel in Folge."
     },
     {
-      "rubrik": "Geschichte",
-      "frage": "Wer wurde 1896 bei den ersten Olympischen Spielen der Neuzeit Olympiasieger am Reck?",
+      "rubrik": "DE",
+      "frage": "Wo wurde Nick Klessing 2016 Junioren-Europameister an den Ringen?",
       "antworten": [
-        "Kōhei Uchimura",
-        "Andreas Wecker",
-        "Hermann Weingärtner",
-        "Fabian Hambüchen"
+        "Stuttgart",
+        "Doha",
+        "Bern",
+        "Glasgow"
       ],
       "richtig": 2,
-      "erklaerung": "Hermann Weingärtner aus Deutschland gewann 1896 in Athen Gold am Reck. Hambüchen (2016) und Wecker (1996) wurden erst 100 Jahre später Reck-Olympiasieger."
+      "erklaerung": "Klessing gewann 2016 in Bern den Junioren-EM-Titel an den Ringen. Nach dem DTL-Finale hat er seine Karriere beendet."
     },
     {
-      "rubrik": "Geschichte",
-      "frage": "In welchem Land fand 2019 die allererste Junioren-WM im Gerätturnen statt?",
+      "rubrik": "INT",
+      "frage": "In welcher Stadt fanden 1896 die ersten Olympischen Spiele der Neuzeit statt – schon mit Turnen?",
       "antworten": [
-        "Japan",
-        "Ungarn",
-        "Deutschland",
-        "Kanada"
+        "Paris",
+        "Athen",
+        "London",
+        "Berlin"
       ],
       "richtig": 1,
-      "erklaerung": "Die erste Junioren-WM war 2019 in Győr in Ungarn. Dort wurde Félix Dolci Junioren-Weltmeister an den Ringen."
+      "erklaerung": "Die ersten modernen Olympischen Spiele waren 1896 in Athen. Turnen war von Anfang an dabei."
     },
     {
-      "rubrik": "Regeln",
-      "frage": "Was ist bei der Bodenübung der Turnerinnen anders als bei den Turnern?",
+      "rubrik": "INT",
+      "frage": "Die Endorolle ist nach einem Turner benannt. Aus welchem Land kam er?",
       "antworten": [
-        "Sie turnen auf einer kleineren Fläche",
-        "Sie dürfen keine Saltos zeigen",
-        "Sie turnen ohne Matte",
-        "Sie turnen zu Musik"
-      ],
-      "richtig": 3,
-      "erklaerung": "Turnerinnen zeigen ihre Bodenübung mit Musik, sie darf höchstens 90 Sekunden dauern. Die Männer turnen ohne Musik."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Welche Zusatzmatte ist in der Kür der AK 12 am Barren erlaubt?",
-      "antworten": [
-        "Eine 10-cm-Weichmatte für den Abgang",
-        "Ein Sprungbrett zwischen den Holmen",
-        "Gar keine",
-        "Eine Matte auf den Holmen"
+        "Japan",
+        "China",
+        "Russland",
+        "USA"
       ],
       "richtig": 0,
-      "erklaerung": "Laut DTB-Küranforderungen darf am Barren eine 10 cm dicke Weichmatte für den Abgang dazugelegt werden."
+      "erklaerung": "Yukio Endo aus Japan war ein berühmter Turner – 1964 in Tokio wurde er Olympiasieger im Mehrkampf."
     },
     {
-      "rubrik": "Pflicht",
-      "frage": "Mit welchem Abgang endet die Ringe-Pflicht der AK 11/12?",
+      "rubrik": "DE",
+      "frage": "Was bedeutet die Abkürzung LAD beim Turnen?",
       "antworten": [
-        "Salto vorwärts gehockt",
-        "Abrollen nach hinten",
-        "Vorschwung, Salto rückwärts gestreckt in den Stand",
-        "Doppelsalto rückwärts"
+        "Lange Absprung-Distanz",
+        "Leichte Ausführungs-Differenz",
+        "Linker Arm Drehung",
+        "Längsachsendrehung"
+      ],
+      "richtig": 3,
+      "erklaerung": "LAD heißt Längsachsendrehung: eine Drehung um die eigene Körperachse wie eine Schraube. 1/1 LAD ist eine ganze Drehung."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Was ist ein Ristgriff am Reck?",
+      "antworten": [
+        "Die Hände greifen von unten, Handflächen zu dir",
+        "Die Hände greifen von oben, Handrücken zeigen zu dir",
+        "Nur eine Hand hält die Stange",
+        "Die Arme sind über Kreuz"
+      ],
+      "richtig": 1,
+      "erklaerung": "Beim Ristgriff greifen die Hände von oben über die Stange, die Handrücken zeigen zu dir."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Pflicht AK 11/12, Boden: Wie viele Handstütz-Überschläge vorwärts zeigt ein Turner im Bonusteil 2b hintereinander?",
+      "antworten": [
+        "Einen",
+        "Zwei",
+        "Drei",
+        "Vier"
       ],
       "richtig": 2,
-      "erklaerung": "Teil 7 der Ringe-Pflicht: Vorschwung, Salto rückwärts gestreckt in den Stand. Der Abgang ist 1,0 Punkte wert."
+      "erklaerung": "Im Bonusteil 2b kommt zu den zwei Überschlägen aus 2a noch ein dritter, gehechteter Überschlag dazu – danach folgt die Sprungrolle mit Strecksprung."
     }
   ],
   "kampfrichter": {
-    "titel": "Bonus-Abgang mit Sturz",
-    "situation": "Ein Turner der AK 12 zeigt am Reck als Abgang das Bonusteil 9b: zwei Riesenfelgen und einen Salto rückwärts gestreckt (sonst 1,5 Punkte wert). Bei der Landung setzt er sich auf die Matte – ein Sturz.",
-    "frage": "Was passiert mit seiner Note?",
+    "titel": "Eine Kreis-Flanke zu wenig",
+    "situation": "Ein Turner der AK 11 turnt die Pflichtübung am Pauschenpferd. Im Teil 5a sollen fünf Kreis-Flanken kommen (jede 0,7 Punkte wert). Er zeigt aber nur vier und turnt dann sauber weiter.",
+    "frage": "Wie viel wird insgesamt für die fehlende Kreis-Flanke von seiner Pferd-Übung abgezogen?",
     "antworten": [
-      "Nur der Sturz kostet 1,0 Punkte, der Salto zählt trotzdem 1,5",
-      "Der Salto zählt nur noch 1,0 Punkte – und für den Sturz gibt es zusätzlich 1,0 Punkte Abzug",
-      "Der Salto zählt gar nicht, sonst passiert nichts",
-      "Die ganze Übung wird mit 0 Punkten bewertet"
+      "0,3 Punkte",
+      "0,7 Punkte",
+      "1,0 Punkte",
+      "Gar nichts, weil er sauber weitergeturnt hat"
     ],
-    "richtig": 1,
-    "erklaerung": "Ein Bonusteil zählt nur voll, wenn kein großer Fehler abgezogen wird und der Turner nicht stürzt – sonst ist es 0,5 Punkte weniger wert (hier 1,0 statt 1,5). Der Sturz selbst wird außerdem mit 1,0 Punkten abgezogen."
+    "richtig": 2,
+    "erklaerung": "Lässt man ein Element weg, wird sein Wert abgezogen – hier 0,7. Fehlt eine Kreis-Flanke (oder am Reck eine Riesenfelge), gibt es zusätzlich 0,3 Punkte Abzug. Zusammen sind das 1,0 Punkte. Weil Pferd und Pilz nur als halbe Geräte zählen, wirkt sich das in der Gesamtwertung zur Hälfte aus."
   },
   "lexikon": [
     {
@@ -1050,9 +1067,31 @@
     {
       "begriff": "Karriereende",
       "erklaerung": "Wenn ein Sportler mit dem Leistungssport aufhört und keine Wettkämpfe mehr turnt."
+    },
+    {
+      "begriff": "P-Stufen",
+      "erklaerung": "Pflichtübungen für Kinder und Einsteiger im Gerätturnen, von P1 (leicht) bis P9 (schwer). Je höher die Stufe, desto schwieriger die Übung."
+    },
+    {
+      "begriff": "LK-Stufe",
+      "erklaerung": "Leistungsklasse: Im LK-Programm stellen Turner ihre Übungen selbst zusammen. LK4 ist leichter, LK1 am schwersten."
+    },
+    {
+      "begriff": "Wettkampfklasse",
+      "erklaerung": "Eine Gruppe von Turnern, die gegeneinander antreten – meist sortiert nach Alter oder Jahrgang."
     }
   ],
   "quizGestellt": [
+    "Pokalturnen Gretel-Bergmann-Sporthalle",
+    "Pokalturnen 4 aus 6",
+    "Ludwigsburg gegen Oberbayern Aufstiegsfinale",
+    "Schmiden fünf Titel in Folge",
+    "Klessing Junioren-EM 2016 Bern",
+    "Olympia 1896 Athen",
+    "Endo Japan Namensgeber",
+    "LAD Bedeutung",
+    "Ristgriff Bedeutung",
+    "Boden 2b drei Überschläge AK 11/12",
     "Dolci Kanada Topscorer Finale",
     "Klessing letzte Übung Boden",
     "Schönmaier 14 Scorepunkte drei Geräte",
@@ -1305,6 +1344,7 @@
     "Anzahl Geräte Männer-Mehrkampf"
   ],
   "kampfrichterGestellt": [
+    "Pferd 5a Kreis-Flanke fehlt 0,7 plus 0,3 AK 11/12",
     "Reck Bonus-Abgang 9b Sturz Bonus verloren plus 1,0 AK 11/12",
     "Sprung zwei Sprünge Mittelwert 8,5 AK 11/12",
     "Ringe Schweizer Arme an Seilen großer Fehler Bonus verloren AK 11/12",
