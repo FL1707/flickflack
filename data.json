@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-01T05:38:37+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-01",
-  "gruss": "Guten Morgen und willkommen im Dezember! Ab heute öffnet der Turner-Bund jeden Tag ein Türchen in seinem Adventskalender. Am Wochenende wird es spannend: Samstag geht es in Oberhausen um den letzten Platz in der 1. Bundesliga, und am Sonntag ist in Berlin das Pokalturnen der Gerätturner.",
-  "quizId": "2026-12-01",
+  "aktualisiert": "2026-12-02T05:38:26+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-02",
+  "gruss": "Guten Morgen! Große Ehre für Fabian Hambüchen: Der Reck-Olympiasieger ist jetzt in der Hall of Fame des deutschen Sports. Außerdem erfahrt ihr, wie Andreas Toba als Trainer gleich seinen ersten Meistertitel feiert – und am Wochenende geht es in Oberhausen und beim Berliner Pokalturnen weiter.",
+  "quizId": "2026-12-02",
   "zahlDesTages": {
-    "zahl": "7",
-    "text": "Wettkampfklassen gibt es beim Berliner Pokalturnen am Sonntag – von den Jüngsten (Jahrgang 2017 und jünger) bis zu den Ältesten (Jahrgang 2009 und älter)."
+    "zahl": "54",
+    "text": "Übungen haben neun Turnvereine aus sechs Ländern für die erste Runde des neuen European Club Cup in ihrer eigenen Halle mit dem Handy gefilmt. Bewertet wurde per Video."
   },
   "turnerDerWoche": {
     "name": "Félix Dolci",
@@ -93,6 +93,34 @@
       "quelle": "btfb.de"
     },
     {
+      "id": "2026-11-30-aufstiegsfinale-oberhausen",
+      "rubrik": "DTL",
+      "motiv": "team",
+      "datum": "2026-12-05",
+      "titel": "Ein Ticket für die 1. Bundesliga: Ludwigsburg gegen Oberbayern",
+      "teaser": "Am Samstag treffen in Oberhausen die beiden Meister der 2. Bundesliga aufeinander – nur der Sieger steigt auf.",
+      "text": [
+        "Die 1. Bundesliga hat ihren Meister, aber ein Platz für die nächste Saison ist noch offen. Den machen am 5. Dezember in Oberhausen die beiden Staffelsieger der 2. Bundesliga unter sich aus. Wer gewinnt, steigt in die 1. Bundesliga auf.",
+        "Aus der Nordstaffel kommt der MTV Ludwigsburg. Er hat alle sieben Wettkämpfe der Saison gewonnen und will direkt in die 1. Liga zurück, aus der er im letzten Jahr abgestiegen ist. Sein Italiener Diego Vazzola sammelte 114 Scorepunkte und war damit der beste Topscorer der Nordstaffel.",
+        "Aus dem Süden kommt Exquisa Oberbayern. Das Team hat sich den Titel erst am letzten Wettkampftag geschnappt: Am Ende hatten drei Mannschaften gleich viele Punkte, und Oberbayern hatte die beste Gerätpunkt-Differenz. Nach einer Niederlage zum Saisonstart gewann das Team alle sechs folgenden Wettkämpfe."
+      ],
+      "quelle": "deutsche-turnliga.de"
+    },
+    {
+      "id": "2026-12-01-european-club-cup-runde1",
+      "rubrik": "INT",
+      "motiv": "zahlen",
+      "datum": "2026-12-01",
+      "titel": "Turnen per Handy: Erste Runde im European Club Cup",
+      "teaser": "Neun Vereine aus sechs Ländern haben ihre Übungen zu Hause gefilmt – die Kampfrichter werteten am Bildschirm.",
+      "text": [
+        "Der Europäische Turnverband probiert etwas Neues aus: den European Club Cup für Turner. Die Vereine reisen nicht an, sondern filmen ihre Übungen in der eigenen Halle mit dem Handy. Ein internationales Kampfgericht bewertet dann die Videos.",
+        "In der ersten Runde machten neun Vereine aus Frankreich, Island, Italien, Norwegen, Schweden und Großbritannien mit. Zusammen zeigten sie 54 Übungen. Die höchste Note gab es am Sprung: 14,375 Punkte für einen Turner aus Italien.",
+        "Die zweite Runde wird bis Sonntag, 6. Dezember, aufgenommen. Ende Januar 2027 treffen sich die vier besten Vereine dann zum Online-Finale."
+      ],
+      "quelle": "European Gymnastics"
+    },
+    {
       "id": "2026-11-28-straubenhardt-vierter-titel",
       "rubrik": "DTL",
       "motiv": "medaille",
@@ -122,20 +150,6 @@
       "quelle": "deutsche-turnliga.de, en.wikipedia.org"
     },
     {
-      "id": "2026-11-28-koblenz-bronze",
-      "rubrik": "DTL",
-      "motiv": "reck",
-      "datum": "2026-11-28",
-      "titel": "Reck-Feuerwerk: Aufsteiger Koblenz holt Bronze",
-      "teaser": "Bei seinem allerersten Finale gewinnt die KTV Koblenz das Duell um Platz drei gegen die TG Saar.",
-      "text": [
-        "Vor einem Jahr turnte die KTV Koblenz noch in der 2. Bundesliga – jetzt hat sie eine Medaille bei der Deutschen Meisterschaft. Im Kleinen Finale gewann Koblenz gegen die TG Saar mit 40:27 Scorepunkten. Die Gerätepunkte standen 6:6, deshalb entschieden die Scorepunkte.",
-        "Der Schlüssel war das Reck: Dort gewann Koblenz unglaubliche 15:0 Scorepunkte. Saar kam am Boden mit 8:0 noch einmal heran, doch am Pauschenpferd zog Koblenz mit 9:2 wieder davon.",
-        "Bester Turner war Aaron Wagner aus Koblenz mit acht Scorepunkten, fünf davon am Reck. Für die TG Saar, die zuvor dreimal hintereinander Bronze geholt hatte, bleibt diesmal Platz vier."
-      ],
-      "quelle": "deutsche-turnliga.de"
-    },
-    {
       "id": "2026-11-28-stuttgart-meisterinnen",
       "rubrik": "DTL",
       "motiv": "balken",
@@ -147,21 +161,6 @@
         "Einfach war es nicht: Nach dem Sprung führte Stuttgart, dann musste eine Turnerin am Stufenbarren ihre Übung verletzt abbrechen. Mannheim gewann das Gerät und ging in Führung. Doch am Schwebebalken schlug Stuttgart mit 12:5 zurück und gewann danach auch noch den Boden.",
         "Helen Kevric zeigte am Stufenbarren mit 14,550 Punkten die höchste Wertung des ganzen Finales. „Letztes Jahr haben wir es nicht geschafft. Umso schöner ist es, dass wir jetzt wieder den Pokal haben“, sagte sie.",
         "Bronze ging an den TuS Chemnitz-Altendorf. Er gewann im Kleinen Finale alle vier Geräte und schlug die TG Karlsruhe-Söllingen klar mit 37:9."
-      ],
-      "quelle": "deutsche-turnliga.de"
-    },
-    {
-      "id": "2026-11-28-chemnitz-bronze-schoenmaier",
-      "rubrik": "DTL",
-      "motiv": "sprung",
-      "datum": "2026-11-28",
-      "titel": "Clever geturnt: Schönmaier führt Chemnitz zu Bronze",
-      "teaser": "Karina Schönmaier holt 14 Scorepunkte, obwohl sie bewusst nicht an allen Geräten turnt.",
-      "text": [
-        "Der TuS Chemnitz-Altendorf hat im Kleinen Finale der Frauen alle vier Geräte gewonnen: Sprung 9:3, Stufenbarren 8:0, Schwebebalken 10:5 und Boden 10:1. Gegen die TG Karlsruhe-Söllingen hieß es am Ende 37:9 – Bronze für Chemnitz.",
-        "Beste Turnerin war Karina Schönmaier. Am Sprung bekam sie 14,200 Punkte, die höchste Wertung des ganzen Duells. Insgesamt sammelte sie 14 Scorepunkte, und das an nur drei Geräten. Am Schwebebalken ließ sie ihrer Teamkollegin Mara Dietz den Vortritt, damit auch sie im Finale turnen durfte. Dietz holte dort gleich fünf Scorepunkte.",
-        "Schönmaier hatte sogar schwierigere Übungen vorbereitet, zeigte aber lieber sichere. „Beim Finale ist es ja mit dem Scoresystem, und da muss man immer in einer kurzen Zeit gucken, was die beste Lösung ist“, erklärte sie. Bei Scorepunkten zählt nämlich nur, wer im direkten Duell besser ist – nicht, wie schwer die Übung war.",
-        "Bemerkenswert war auch Lea Marie Quaas: Sie hatte in der Woche vor dem Finale wegen ihres Dienstes kaum trainieren können und turnte trotzdem an allen vier Geräten. Dafür gab es neun Scorepunkte."
       ],
       "quelle": "deutsche-turnliga.de"
     },
@@ -194,60 +193,62 @@
       "quelle": "deutsche-turnliga.de"
     },
     {
-      "id": "2026-11-28-nachwuchsbundesliga-finale",
+      "id": "2026-11-28-toba-meistertrainer",
       "rubrik": "NW",
-      "motiv": "boden",
+      "motiv": "team",
       "datum": "2026-11-28",
-      "titel": "Krimi im Nachwuchs-Finale: Nord dreht es am Boden",
-      "teaser": "Das Turnteam Nord gewinnt die Nachwuchsbundesliga mit 0,95 Punkten Vorsprung – und Berlin-Halle wird Vierter.",
+      "titel": "Seitenwechsel: Andreas Toba gewinnt jetzt als Trainer",
+      "teaser": "Eine Woche nach seinem letzten Bundesliga-Wettkampf feiert Andreas Toba mit dem Turnteam Nord den Nachwuchs-Meistertitel.",
       "text": [
-        "Am Morgen vor den großen Finals turnten in Heidelberg die sechs besten Teams der Nachwuchsbundesliga um den Titel. Nach fünf Geräten lag das Turn Team Bayern noch 2,70 Punkte vorne. Doch das Turnteam Nord turnte am Boden die beste Bodenwertung aller Teams und gewann am Ende mit 211,50 zu 210,55 Punkten.",
-        "Für Nord ist es schon der vierte Titel. Damit ist das Team jetzt alleiniger Rekordmeister der Nachwuchsbundesliga, vor dem SC Cottbus mit drei Titeln. Bronze holte der SV Halle mit 206,55 Punkten.",
-        "Auch Berliner Turner waren dabei: Das Turnteam Berlin-Halle wurde Vierter mit 202,55 Punkten. Am Pauschenpferd schaffte es sogar die beste Wertung aller Teams. Spannend: Beide Spitzenteams bekamen fünf Bonuspunkte, weil sie in beiden Altersklassen komplette Mehrkämpfe geturnt hatten."
+        "Andreas Toba war viermal bei Olympischen Spielen dabei. Heute steht er auf der anderen Seite: Seit Juni 2025 ist er Bundesstützpunkttrainer für den Nachwuchs in Hannover. Beim Finale der Nachwuchsbundesliga in Heidelberg betreute er das Turnteam Nord – und gewann mit 211,50 zu 210,55 Punkten gegen das Turn Team Bayern.",
+        "Für Nord war es der vierte Titel. Damit ist die Mannschaft jetzt alleiniger Rekordmeister der Nachwuchsbundesliga. Toba lobte vor allem den Zusammenhalt: Nicht jede Übung habe geklappt, aber die Jungs hätten sich am Ende zusammengerissen.",
+        "Seine eigene Karriere hat Toba Schritt für Schritt beendet: 2025 holte er bei der Heim-EM in Leipzig Silber am Reck, in der Bundesliga turnte er noch bis November 2026 für Wetzgau – 15 Jahre lang. Jetzt sagt er: „Ich bin jetzt noch länger in der Halle.“"
       ],
-      "quelle": "deutsche-turnliga.de"
+      "quelle": "Deutsche Turnliga"
     },
     {
-      "id": "2026-11-30-aufstiegsfinale-oberhausen",
+      "id": "2026-11-28-rsg-nachwuchspokal",
+      "rubrik": "NW",
+      "motiv": "rsg",
+      "datum": "2026-11-28",
+      "titel": "Premiere: Schwaben gewinnt den ersten RSG-Nachwuchspokal",
+      "teaser": "Beim DTL-Finale in Berlin gab es zum ersten Mal einen Mannschaftswettkampf für Gymnastinnen der AK 11 und 12 – das Berliner Team wurde Zweiter.",
+      "text": [
+        "Beim großen RSG-Finale in Berlin durften diesmal auch die Jüngeren ran: Zum ersten Mal gab es den Nachwuchspokal für Gymnastinnen der Altersklassen 11 und 12. Fünf Mannschaften machten mit.",
+        "In der Vorrunde zeigten alle Teams Übungen ohne Handgerät, mit Reifen, Ball und Keulen. Das Team Schwaben war überall am besten und kam auf 165,55 Punkte. Das Nachwuchsteam Berlin wurde Zweiter vor dem TSV Nürnberg. Auch Pirouette Berlin war dabei.",
+        "Im Finale traten dann je zwei Gymnastinnen in drei Duellen gegeneinander an – mit Reifen, Ball und Keulen. Schwaben gewann alle drei und siegte 3:0 gegen das Berliner Team.",
+        "Der Wettbewerb war ein Test. Im nächsten Jahr können sich mehr Mannschaften bewerben. Die Turnliga träumt sogar von einer eigenen Nachwuchsliga, wie es sie bei den Turnern schon gibt."
+      ],
+      "quelle": "Deutsche Turnliga"
+    },
+    {
+      "id": "2026-11-28-rosenkranz-ehrenpreis",
       "rubrik": "DTL",
-      "motiv": "team",
-      "datum": "2026-12-05",
-      "titel": "Ein Ticket für die 1. Bundesliga: Ludwigsburg gegen Oberbayern",
-      "teaser": "Am Samstag treffen in Oberhausen die beiden Meister der 2. Bundesliga aufeinander – nur der Sieger steigt auf.",
+      "motiv": "medaille",
+      "datum": "2026-11-28",
+      "titel": "Ein Zinnteller für die „Stimme der Liga“",
+      "teaser": "Jörg Rosenkranz moderiert seit fast 25 Jahren die Frauen-Bundesliga – jetzt bekam er völlig überrascht den Ehrenpreis der Turnliga.",
       "text": [
-        "Die 1. Bundesliga hat ihren Meister, aber ein Platz für die nächste Saison ist noch offen. Den machen am 5. Dezember in Oberhausen die beiden Staffelsieger der 2. Bundesliga unter sich aus. Wer gewinnt, steigt in die 1. Bundesliga auf.",
-        "Aus der Nordstaffel kommt der MTV Ludwigsburg. Er hat alle sieben Wettkämpfe der Saison gewonnen und will direkt in die 1. Liga zurück, aus der er im letzten Jahr abgestiegen ist. Sein Italiener Diego Vazzola sammelte 114 Scorepunkte und war damit der beste Topscorer der Nordstaffel.",
-        "Aus dem Süden kommt Exquisa Oberbayern. Das Team hat sich den Titel erst am letzten Wettkampftag geschnappt: Am Ende hatten drei Mannschaften gleich viele Punkte, und Oberbayern hatte die beste Gerätpunkt-Differenz. Nach einer Niederlage zum Saisonstart gewann das Team alle sechs folgenden Wettkämpfe."
+        "Wer bei der Frauen-Bundesliga in der Halle sitzt, kennt seine tiefe Stimme: Jörg Rosenkranz leitet und moderiert dort seit fast 25 Jahren die Wettkämpfe. Beim Finale in Heidelberg wurde er selbst geehrt – und wusste vorher nichts davon.",
+        "Er bekam den Wanderpreis der Deutschen Turnliga. Das ist ein Teller aus Zinn, drei Kilo schwer. Er hat eine besondere Geschichte: Der Turner Alfred Schwarzmann bekam ihn einst geschenkt, weil er 1952 bei den Olympischen Spielen in Helsinki Silber am Reck geholt hatte. Seit 2003 wandert der Teller weiter. Der erste Preisträger war Reck-Weltmeister Eberhard Gienger.",
+        "Rosenkranz hat einen lustigen Spruch, der bei jeder seiner Moderationen fallen muss: „Ich stehe hier mit mir allein“. Er entstand aus einem Versprecher. Vergisst er ihn, muss er eine Runde ausgeben."
       ],
-      "quelle": "deutsche-turnliga.de"
+      "quelle": "Deutsche Turnliga"
     },
     {
-      "id": "2026-11-27-dtb-adventskalender",
+      "id": "2026-11-26-hambuechen-hall-of-fame",
       "rubrik": "DE",
-      "motiv": "kalender",
-      "datum": "2026-12-01",
-      "titel": "24 Türchen: Der Turner-Bund hat einen Adventskalender",
-      "teaser": "Ab Dezember gibt es beim DTB jeden Tag ein Türchen mit Bewegungstipps und kleinen Preisen.",
+      "motiv": "reck",
+      "datum": "2026-11-26",
+      "titel": "Hambüchen kommt in die Hall of Fame",
+      "teaser": "Reck-Olympiasieger Fabian Hambüchen gehört jetzt zur Ruhmeshalle des deutschen Sports.",
       "text": [
-        "Pünktlich zur Adventszeit öffnet der Deutsche Turner-Bund wieder seinen Adventskalender. Hinter jedem der 24 Türchen stecken Tipps rund um Bewegung und Gesundheit – und jeden Tag etwas zu gewinnen, zum Beispiel Sportgeräte oder Fan-Pakete.",
-        "Die Türchen gibt es auf dem Instagram-Kanal des DTB. An den Adventssonntagen gibt es zusätzlich eine Gewinnchance auf der DTB-Internetseite. Dort kann man mit etwas Glück Karten für eines der großen Turn-Events im nächsten Jahr gewinnen.",
-        "Tipp: Fragt eure Eltern, ob ihr gemeinsam mitmachen dürft – Instagram ist erst ab 13 Jahren erlaubt."
+        "Große Ehre für Fabian Hambüchen: Der Turner wurde in die Hall of Fame des deutschen Sports aufgenommen. Das ist eine Art Ruhmeshalle für die bekanntesten Sportlerinnen und Sportler Deutschlands. Die Feier war am Donnerstagabend in Frankfurt.",
+        "Hambüchen ist in Wetzlar aufgewachsen und hat dort mit seinem Vater trainiert. 2016 holte er bei den Olympischen Spielen Gold am Reck. Dazu kommen ein Weltmeistertitel und sechs Europameistertitel.",
+        "„Als Sportler ist das die höchste Anerkennung, die du in Deutschland bekommen kannst“, sagte Hambüchen dem Hessischen Rundfunk. Mit ihm wurden auch Skirennläufer Felix Neureuther, Schwimmerin Britta Steffen und Biathletin Laura Dahlmeier geehrt.",
+        "Die Hall of Fame gibt es seit 2006. Wer aufgenommen wird, entscheidet eine Jury aus Sporthilfe, Olympischem Sportbund, Sportjournalisten und allen lebenden Mitgliedern."
       ],
-      "quelle": "dtb.de"
-    },
-    {
-      "id": "2026-11-26-gymnaestrada-berlin",
-      "rubrik": "BER",
-      "motiv": "team",
-      "datum": "2027-07-11",
-      "titel": "Neun Berliner Vereine fahren zur Gymnaestrada",
-      "teaser": "Im Sommer 2027 treffen sich Turnerinnen und Turner aus aller Welt in Lissabon – und Berlin ist kräftig dabei.",
-      "text": [
-        "Die Welt-Gymnaestrada ist ein riesiges Turnfest, das nur alle vier Jahre stattfindet. Das nächste Mal ist es vom 11. bis 17. Juli 2027 in Lissabon, der Hauptstadt von Portugal. Die Veranstalter erwarten rund 25.000 Teilnehmerinnen und Teilnehmer.",
-        "Das Besondere: Bei der Gymnaestrada gibt es keine Noten und keine Sieger. Vereine und Gruppen aus vielen Ländern zeigen ihre schönsten Vorführungen – mit Turnen, Akrobatik, Gymnastik und Tanz.",
-        "Laut dem Berliner Turn- und Freizeitsport-Bund sind neun Berliner Vereine mit dabei. Lissabon war übrigens schon 2003 Gastgeber der Gymnaestrada."
-      ],
-      "quelle": "btfb.de, ginastica.org"
+      "quelle": "sportschau.de, hr-sport"
     }
   ],
   "wettkaempfe": [
@@ -632,6 +633,14 @@
       "info": "Freitag Technische Grundlagen (AK 9–17), Samstag Athletische Tests (AK 5–18)."
     },
     {
+      "name": "European Club Cup Turner – Online-Finale (Final 4)",
+      "von": "2027-01-28",
+      "bis": "2027-01-31",
+      "ebene": "international",
+      "sparte": "Turnen",
+      "info": "Die vier besten Vereine turnen online gegeneinander, bewertet wird per Video. Laut Europäischem Turnverband."
+    },
+    {
       "name": "Turnier der Meister (Weltcup)",
       "ort": "Cottbus, Lausitz-Arena",
       "von": "2027-02-25",
@@ -718,138 +727,137 @@
   ],
   "quiz": [
     {
-      "rubrik": "BER",
-      "frage": "In welcher Halle findet am 6. Dezember das Berliner Pokalturnen der Gerätturner statt?",
+      "rubrik": "DE",
+      "frage": "In welche Ruhmeshalle wurde Fabian Hambüchen gerade aufgenommen?",
       "antworten": [
-        "Horst-Korber-Sportzentrum",
-        "Gretel-Bergmann-Sporthalle",
-        "Max-Schmeling-Halle",
-        "Sportforum Hohenschönhausen"
+        "Hall of Fame des Weltturnverbands",
+        "Hall of Fame des deutschen Sports",
+        "Walk of Fame in Wetzlar",
+        "Olympisches Museum in Lausanne"
       ],
       "richtig": 1,
-      "erklaerung": "Das Pokalturnen ist in der Gretel-Bergmann-Sporthalle in Berlin-Wilmersdorf. Veranstalter ist der Berliner Turn- und Freizeitsport-Bund."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Wie viele Geräte kommen beim Berliner Pokalturnen in die Wertung?",
-      "antworten": [
-        "Alle sechs",
-        "Nur zwei",
-        "Die besten vier von sechs",
-        "Die besten drei von fünf"
-      ],
-      "richtig": 2,
-      "erklaerung": "Geturnt wird „4 aus 6“: Nur die vier besten Geräte eines Turners zählen."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Gegen wen turnt der MTV Ludwigsburg am Samstag in Oberhausen um den Aufstieg in die 1. Bundesliga?",
-      "antworten": [
-        "TuS Vinnhorst",
-        "KTV Straubenhardt",
-        "SC Cottbus",
-        "Exquisa Oberbayern"
-      ],
-      "richtig": 3,
-      "erklaerung": "Nordmeister Ludwigsburg trifft auf Südmeister Exquisa Oberbayern. Nur der Sieger steigt auf."
-    },
-    {
-      "rubrik": "RSG",
-      "frage": "Der wievielte Meistertitel in Folge war es für die RSG-Gymnastinnen des TSV Schmiden?",
-      "antworten": [
-        "Der fünfte",
-        "Der zweite",
-        "Der dritte",
-        "Der zehnte"
-      ],
-      "richtig": 0,
-      "erklaerung": "Schmiden gewann das Finale in Berlin gegen Leverkusen mit 27:3 und holte den fünften Titel in Folge."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Wo wurde Nick Klessing 2016 Junioren-Europameister an den Ringen?",
-      "antworten": [
-        "Stuttgart",
-        "Doha",
-        "Bern",
-        "Glasgow"
-      ],
-      "richtig": 2,
-      "erklaerung": "Klessing gewann 2016 in Bern den Junioren-EM-Titel an den Ringen. Nach dem DTL-Finale hat er seine Karriere beendet."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "In welcher Stadt fanden 1896 die ersten Olympischen Spiele der Neuzeit statt – schon mit Turnen?",
-      "antworten": [
-        "Paris",
-        "Athen",
-        "London",
-        "Berlin"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die ersten modernen Olympischen Spiele waren 1896 in Athen. Turnen war von Anfang an dabei."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Die Endorolle ist nach einem Turner benannt. Aus welchem Land kam er?",
-      "antworten": [
-        "Japan",
-        "China",
-        "Russland",
-        "USA"
-      ],
-      "richtig": 0,
-      "erklaerung": "Yukio Endo aus Japan war ein berühmter Turner – 1964 in Tokio wurde er Olympiasieger im Mehrkampf."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Was bedeutet die Abkürzung LAD beim Turnen?",
-      "antworten": [
-        "Lange Absprung-Distanz",
-        "Leichte Ausführungs-Differenz",
-        "Linker Arm Drehung",
-        "Längsachsendrehung"
-      ],
-      "richtig": 3,
-      "erklaerung": "LAD heißt Längsachsendrehung: eine Drehung um die eigene Körperachse wie eine Schraube. 1/1 LAD ist eine ganze Drehung."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Was ist ein Ristgriff am Reck?",
-      "antworten": [
-        "Die Hände greifen von unten, Handflächen zu dir",
-        "Die Hände greifen von oben, Handrücken zeigen zu dir",
-        "Nur eine Hand hält die Stange",
-        "Die Arme sind über Kreuz"
-      ],
-      "richtig": 1,
-      "erklaerung": "Beim Ristgriff greifen die Hände von oben über die Stange, die Handrücken zeigen zu dir."
+      "erklaerung": "Fabian Hambüchen ist jetzt Mitglied der Hall of Fame des deutschen Sports. Die Feier war am 26. November in Frankfurt."
     },
     {
       "rubrik": "NW",
-      "frage": "Pflicht AK 11/12, Boden: Wie viele Handstütz-Überschläge vorwärts zeigt ein Turner im Bonusteil 2b hintereinander?",
+      "frage": "Welches Team gewann den ersten RSG-Nachwuchspokal für die AK 11/12?",
       "antworten": [
-        "Einen",
-        "Zwei",
-        "Drei",
-        "Vier"
+        "Nachwuchsteam Berlin",
+        "TSV Nürnberg",
+        "Team Schwaben",
+        "Pirouette Berlin"
       ],
       "richtig": 2,
-      "erklaerung": "Im Bonusteil 2b kommt zu den zwei Überschlägen aus 2a noch ein dritter, gehechteter Überschlag dazu – danach folgt die Sprungrolle mit Strecksprung."
+      "erklaerung": "Das Team Schwaben siegte im Finale 3:0 gegen das Nachwuchsteam Berlin."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Woraus besteht der Wander-Ehrenpreis der Deutschen Turnliga?",
+      "antworten": [
+        "Aus einem goldenen Pokal",
+        "Aus einer Reckstange",
+        "Aus einer Medaille aus Silber",
+        "Aus einem Teller aus Zinn"
+      ],
+      "richtig": 3,
+      "erklaerung": "Der Ehrenpreis ist ein drei Kilo schwerer Zinnteller. Er gehörte einst Alfred Schwarzmann."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Aus wie vielen Ländern kommen die Vereine in der ersten Saison des European Club Cup der Turner?",
+      "antworten": [
+        "Sechs",
+        "Drei",
+        "Zwölf",
+        "Neun"
+      ],
+      "richtig": 0,
+      "erklaerung": "Neun Vereine aus sechs Ländern machen mit: Frankreich, Island, Italien, Norwegen, Schweden und Großbritannien."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Was macht Jörg Rosenkranz bei den Wettkämpfen der Frauen-Bundesliga?",
+      "antworten": [
+        "Er ist Oberkampfrichter am Balken",
+        "Er baut die Geräte auf",
+        "Er moderiert und leitet die Wettkämpfe",
+        "Er ist Mannschaftsarzt"
+      ],
+      "richtig": 2,
+      "erklaerung": "Rosenkranz ist die „Stimme der DTL“: Seit über 20 Jahren moderiert er und ist Wettkampfleiter."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Wo holte Alfred Schwarzmann 1952 Olympia-Silber am Reck?",
+      "antworten": [
+        "London",
+        "Helsinki",
+        "Melbourne",
+        "Rom"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Olympischen Sommerspiele 1952 fanden in Helsinki (Finnland) statt. Schwarzmann gewann dort Silber am Reck."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Bei welchen Olympischen Spielen holte Eberhard Gienger Bronze am Reck?",
+      "antworten": [
+        "1972 in München",
+        "1980 in Moskau",
+        "1968 in Mexiko-Stadt",
+        "1976 in Montreal"
+      ],
+      "richtig": 3,
+      "erklaerung": "Gienger holte 1976 in Montreal Bronze am Reck. Zwei Jahre vorher war er Weltmeister an diesem Gerät."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Wie sieht dein Körper im Winkelstütz aus?",
+      "antworten": [
+        "Wie ein L",
+        "Wie ein O",
+        "Wie ein T",
+        "Wie ein X"
+      ],
+      "richtig": 0,
+      "erklaerung": "Im Winkelstütz hältst du die gestreckten Beine waagerecht nach vorne – der Körper bildet ein L."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Was ist ein Strecksturzhang an den Ringen?",
+      "antworten": [
+        "Ein Abgang mit Salto",
+        "Ein Handstand auf den Ringen",
+        "Kopfüber hängen mit ganz gestrecktem Körper",
+        "Schwingen im Hang mit gebeugten Armen"
+      ],
+      "richtig": 2,
+      "erklaerung": "Beim Strecksturzhang hängst du kopfüber an den Ringen, der Körper ist ganz gestreckt."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Pflicht AK 11/12, 1. Sprung: Was zeigst du nach dem Überschlag über den Sprungtisch noch?",
+      "antworten": [
+        "Einen Strecksprung mit halber Drehung",
+        "Eine Sprungrolle",
+        "Einen Flick-Flack",
+        "Gar nichts mehr"
+      ],
+      "richtig": 1,
+      "erklaerung": "Nach Flugphase, Abdruck und Landung folgt als Teil 3 eine Sprungrolle. Sie ist 1,0 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Eine Kreis-Flanke zu wenig",
-    "situation": "Ein Turner der AK 11 turnt die Pflichtübung am Pauschenpferd. Im Teil 5a sollen fünf Kreis-Flanken kommen (jede 0,7 Punkte wert). Er zeigt aber nur vier und turnt dann sauber weiter.",
-    "frage": "Wie viel wird insgesamt für die fehlende Kreis-Flanke von seiner Pferd-Übung abgezogen?",
+    "titel": "Füße zu, aber Oberkörper vorne",
+    "situation": "Ein Turner der AK 11 landet nach seinem Sprung mit geschlossenen Füßen und bleibt sicher stehen. Allerdings ist sein Oberkörper bei der Landung stark nach vorne gebeugt, und so bleibt er stehen.",
+    "frage": "Bekommt er den Standbonus von 0,20 Punkten?",
     "antworten": [
-      "0,3 Punkte",
-      "0,7 Punkte",
-      "1,0 Punkte",
-      "Gar nichts, weil er sauber weitergeturnt hat"
+      "Ja, weil die Füße geschlossen sind",
+      "Nein, der Oberkörper muss aufrecht sein",
+      "Ja, aber nur die Hälfte (0,10)"
     ],
-    "richtig": 2,
-    "erklaerung": "Lässt man ein Element weg, wird sein Wert abgezogen – hier 0,7. Fehlt eine Kreis-Flanke (oder am Reck eine Riesenfelge), gibt es zusätzlich 0,3 Punkte Abzug. Zusammen sind das 1,0 Punkte. Weil Pferd und Pilz nur als halbe Geräte zählen, wirkt sich das in der Gesamtwertung zur Hälfte aus."
+    "richtig": 1,
+    "erklaerung": "Für den Standbonus braucht man beides: Füße geschlossen (höchstens fußbreit offen) und einen aufrechten Oberkörper. Fehlt eins davon, gibt es die 0,20 Punkte nicht."
   },
   "lexikon": [
     {
@@ -1079,9 +1087,27 @@
     {
       "begriff": "Wettkampfklasse",
       "erklaerung": "Eine Gruppe von Turnern, die gegeneinander antreten – meist sortiert nach Alter oder Jahrgang."
+    },
+    {
+      "begriff": "Hall of Fame",
+      "erklaerung": "Englisch für „Ruhmeshalle“. Dort werden Sportlerinnen und Sportler aufgenommen, die etwas ganz Besonderes geleistet haben."
+    },
+    {
+      "begriff": "Wanderpreis",
+      "erklaerung": "Ein Preis, den man nicht für immer behält: Er wird jedes Mal an den nächsten Sieger oder Preisträger weitergegeben."
     }
   ],
   "quizGestellt": [
+    "Hambüchen Hall of Fame 2026",
+    "RSG-Nachwuchspokal Schwaben Premiere",
+    "DTL Wander-Ehrenpreis Zinnteller",
+    "European Club Cup sechs Länder",
+    "Rosenkranz Stimme der DTL Moderator",
+    "Schwarzmann Reck-Silber 1952 Helsinki",
+    "Gienger Olympia-Bronze 1976 Montreal",
+    "Winkelstütz Bedeutung",
+    "Strecksturzhang Bedeutung",
+    "Sprung Überschlag Teil 3 Sprungrolle AK 11/12",
     "Pokalturnen Gretel-Bergmann-Sporthalle",
     "Pokalturnen 4 aus 6",
     "Ludwigsburg gegen Oberbayern Aufstiegsfinale",
@@ -1344,6 +1370,7 @@
     "Anzahl Geräte Männer-Mehrkampf"
   ],
   "kampfrichterGestellt": [
+    "Standbonus Oberkörper nicht aufrecht AK 11/12",
     "Pferd 5a Kreis-Flanke fehlt 0,7 plus 0,3 AK 11/12",
     "Reck Bonus-Abgang 9b Sturz Bonus verloren plus 1,0 AK 11/12",
     "Sprung zwei Sprünge Mittelwert 8,5 AK 11/12",
