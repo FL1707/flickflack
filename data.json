@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-02T05:38:26+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-02",
-  "gruss": "Guten Morgen! Große Ehre für Fabian Hambüchen: Der Reck-Olympiasieger ist jetzt in der Hall of Fame des deutschen Sports. Außerdem erfahrt ihr, wie Andreas Toba als Trainer gleich seinen ersten Meistertitel feiert – und am Wochenende geht es in Oberhausen und beim Berliner Pokalturnen weiter.",
-  "quizId": "2026-12-02",
+  "aktualisiert": "2026-12-03T05:39:20+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-03",
+  "gruss": "Guten Morgen! Darja Varfolomeev erzählt, wie sie an einem Wochenende in zwei Ländern turnte – einmal sogar zur falschen Musik. Außerdem verabschiedet sich der Fotograf, der seit 25 Jahren die größten Turnmomente festhält, und am Samstag geht es in Oberhausen um den Aufstieg in die 1. Bundesliga.",
+  "quizId": "2026-12-03",
   "zahlDesTages": {
-    "zahl": "54",
-    "text": "Übungen haben neun Turnvereine aus sechs Ländern für die erste Runde des neuen European Club Cup in ihrer eigenen Halle mit dem Handy gefilmt. Bewertet wurde per Video."
+    "zahl": "80",
+    "text": "Weltmeisterschaften hat der Fotograf Volker Minkus in 25 Jahren für den Weltturnverband fotografiert – dazu sieben Olympische Spiele."
   },
   "turnerDerWoche": {
     "name": "Félix Dolci",
@@ -107,6 +107,36 @@
       "quelle": "deutsche-turnliga.de"
     },
     {
+      "id": "2026-12-02-p-stufen-weiblich",
+      "rubrik": "NW",
+      "motiv": "balken",
+      "datum": "2026-12-02",
+      "titel": "Neue Übungen für die P-Stufen der Turnerinnen",
+      "teaser": "Der Deutsche Turner-Bund hat die Pflichtübungen P1 bis P9 im Gerätturnen weiblich überarbeitet und stellt sie im Januar online vor.",
+      "text": [
+        "Viele Turnerinnen fangen mit den P-Stufen an. Das sind Pflichtübungen für den Breitensport – von der AK 6 bis zu den Seniorinnen. Es gibt neun Stufen, von P1 bis P9.",
+        "Eine Arbeitsgruppe des Deutschen Turner-Bundes hat alle neun Übungen genau geprüft und neu gefasst. Auch die Regeln, wie die Kampfrichterinnen bewerten, wurden angepasst. Vorher hatte der Verband die Landesturnverbände gefragt, was sich ändern soll.",
+        "Am 23. Januar 2027 werden die neuen Übungen in einer Online-Veranstaltung gezeigt – für Trainerinnen, Trainer und Kampfrichter. Ab Februar gibt es dann die Beschreibungen und Lernvideos zum Herunterladen.",
+        "Die Meldung betrifft nur das Gerätturnen weiblich. Die Pflichtübungen für die Jungs in der AK 11/12 stehen wie bisher in eurem Trainingsbereich."
+      ],
+      "quelle": "dtb.de"
+    },
+    {
+      "id": "2026-12-02-minkus-fotograf",
+      "rubrik": "INT",
+      "motiv": "zahlen",
+      "datum": "2026-12-02",
+      "titel": "Klick! 25 Jahre hinter der Kamera",
+      "teaser": "Volker Minkus war ein Vierteljahrhundert lang der offizielle Fotograf des Weltturnverbands – jetzt hört er dort auf.",
+      "text": [
+        "Viele berühmte Turnfotos, die ihr kennt, hat vielleicht ein Mann gemacht: Volker Minkus. Er war 25 Jahre lang der offizielle Fotograf des Weltturnverbands.",
+        "In dieser Zeit war er bei 80 Weltmeisterschaften und sieben Olympischen Spielen dabei. Dabei sind Millionen Fotos entstanden – vom Salto am Boden bis zur Siegerehrung.",
+        "Jetzt gibt er seine Aufgabe beim Weltturnverband ab. Die Kamera legt er aber nicht weg: Er will weiter fotografieren.",
+        "Übrigens: Turner zu fotografieren ist schwer. Ein Salto dauert nicht mal eine Sekunde – da muss man im richtigen Moment abdrücken."
+      ],
+      "quelle": "World Gymnastics (gymnastics.sport)"
+    },
+    {
       "id": "2026-12-01-european-club-cup-runde1",
       "rubrik": "INT",
       "motiv": "zahlen",
@@ -119,6 +149,21 @@
         "Die zweite Runde wird bis Sonntag, 6. Dezember, aufgenommen. Ende Januar 2027 treffen sich die vier besten Vereine dann zum Online-Finale."
       ],
       "quelle": "European Gymnastics"
+    },
+    {
+      "id": "2026-11-29-varfolomeev-doppelstart",
+      "rubrik": "RSG",
+      "motiv": "rsg",
+      "datum": "2026-11-29",
+      "titel": "Zwei Länder, zwei Teams: Varfolomeevs verrücktes Wochenende",
+      "teaser": "Am Samstag Deutscher Meister in Berlin, am Sonntag Halbfinale in Italien – und dazwischen eine Übung zur falschen Musik.",
+      "text": [
+        "Olympiasiegerin Darja Varfolomeev gewann am Samstag mit dem TSV Schmiden das DTL-Finale in Berlin. Mit ihren Übungen an Ball und Keulen holte sie neun Scorepunkte und wurde Topscorerin.",
+        "Bei der Ballübung streikte die Musik. Varfolomeev zeigte die Übung schließlich zur Musik ihrer Keulenübung. Das war schwerer, als es aussah: Ihr Körper kennt zu jedem Ton der Keulenmusik die passende Bewegung. Sie sagte: «Da musste man den Kopf komplett abschalten.»",
+        "Schon am Sonntagmorgen ging es weiter nach Bergamo in Italien. Dort turnt sie seit 2023 auch für den Verein Raffaello Motto. Im Halbfinale der italienischen Liga verlor ihr Team knapp. Vor 4.000 bis 5.000 Fans sagte sie: «Ich dachte, die Halle bricht gleich auseinander.»",
+        "Warum zwei Starts an zwei Tagen? «Beide Teams sind mir sehr, sehr wichtig», erklärte sie. Außerdem gibt sie jetzt weltweit Masterclasses für junge Gymnastinnen."
+      ],
+      "quelle": "deutsche-turnliga.de"
     },
     {
       "id": "2026-11-28-straubenhardt-vierter-titel",
@@ -165,20 +210,6 @@
       "quelle": "deutsche-turnliga.de"
     },
     {
-      "id": "2026-11-28-schmiden-fuenfter-titel",
-      "rubrik": "RSG",
-      "motiv": "rsg",
-      "datum": "2026-11-28",
-      "titel": "Musik kaputt – Varfolomeev tanzt trotzdem",
-      "teaser": "Der TSV Schmiden gewinnt zum fünften Mal hintereinander die RSG-Bundesliga, mit einer besonderen Szene.",
-      "text": [
-        "Beim RSG-Finale in Berlin passierte etwas Ungewöhnliches: Bei der Ballübung von Olympiasiegerin Darja Varfolomeev startete die Musik nicht. Sie turnte einfach spontan zur Musik ihrer Keulenübung weiter – und das Publikum feierte sie dafür.",
-        "Der TSV Schmiden gewann das Finale gegen den TSV Bayer 04 Leverkusen deutlich mit 27:3 Scorepunkten und holte alle vier Handgeräte. Es ist der fünfte Meistertitel hintereinander – seit 2022 hat Schmiden jedes Finale gewonnen.",
-        "Varfolomeev bekam an den Keulen 31,200 Punkte, die höchste Wertung des Abends. Über ihre vielen Medaillen sagte sie mit einem Augenzwinkern: „Ich habe einen Schrank gekauft, die Olympiamedaille liegt ganz oben, darunter die WM-Medaillen usw. Aber ganz ehrlich, ich muss bald einen neuen Schrank kaufen.“"
-      ],
-      "quelle": "deutsche-turnliga.de"
-    },
-    {
       "id": "2026-11-28-team-berlin-rsg-bronze",
       "rubrik": "BER",
       "motiv": "rsg",
@@ -220,35 +251,6 @@
         "Der Wettbewerb war ein Test. Im nächsten Jahr können sich mehr Mannschaften bewerben. Die Turnliga träumt sogar von einer eigenen Nachwuchsliga, wie es sie bei den Turnern schon gibt."
       ],
       "quelle": "Deutsche Turnliga"
-    },
-    {
-      "id": "2026-11-28-rosenkranz-ehrenpreis",
-      "rubrik": "DTL",
-      "motiv": "medaille",
-      "datum": "2026-11-28",
-      "titel": "Ein Zinnteller für die „Stimme der Liga“",
-      "teaser": "Jörg Rosenkranz moderiert seit fast 25 Jahren die Frauen-Bundesliga – jetzt bekam er völlig überrascht den Ehrenpreis der Turnliga.",
-      "text": [
-        "Wer bei der Frauen-Bundesliga in der Halle sitzt, kennt seine tiefe Stimme: Jörg Rosenkranz leitet und moderiert dort seit fast 25 Jahren die Wettkämpfe. Beim Finale in Heidelberg wurde er selbst geehrt – und wusste vorher nichts davon.",
-        "Er bekam den Wanderpreis der Deutschen Turnliga. Das ist ein Teller aus Zinn, drei Kilo schwer. Er hat eine besondere Geschichte: Der Turner Alfred Schwarzmann bekam ihn einst geschenkt, weil er 1952 bei den Olympischen Spielen in Helsinki Silber am Reck geholt hatte. Seit 2003 wandert der Teller weiter. Der erste Preisträger war Reck-Weltmeister Eberhard Gienger.",
-        "Rosenkranz hat einen lustigen Spruch, der bei jeder seiner Moderationen fallen muss: „Ich stehe hier mit mir allein“. Er entstand aus einem Versprecher. Vergisst er ihn, muss er eine Runde ausgeben."
-      ],
-      "quelle": "Deutsche Turnliga"
-    },
-    {
-      "id": "2026-11-26-hambuechen-hall-of-fame",
-      "rubrik": "DE",
-      "motiv": "reck",
-      "datum": "2026-11-26",
-      "titel": "Hambüchen kommt in die Hall of Fame",
-      "teaser": "Reck-Olympiasieger Fabian Hambüchen gehört jetzt zur Ruhmeshalle des deutschen Sports.",
-      "text": [
-        "Große Ehre für Fabian Hambüchen: Der Turner wurde in die Hall of Fame des deutschen Sports aufgenommen. Das ist eine Art Ruhmeshalle für die bekanntesten Sportlerinnen und Sportler Deutschlands. Die Feier war am Donnerstagabend in Frankfurt.",
-        "Hambüchen ist in Wetzlar aufgewachsen und hat dort mit seinem Vater trainiert. 2016 holte er bei den Olympischen Spielen Gold am Reck. Dazu kommen ein Weltmeistertitel und sechs Europameistertitel.",
-        "„Als Sportler ist das die höchste Anerkennung, die du in Deutschland bekommen kannst“, sagte Hambüchen dem Hessischen Rundfunk. Mit ihm wurden auch Skirennläufer Felix Neureuther, Schwimmerin Britta Steffen und Biathletin Laura Dahlmeier geehrt.",
-        "Die Hall of Fame gibt es seit 2006. Wer aufgenommen wird, entscheidet eine Jury aus Sporthilfe, Olympischem Sportbund, Sportjournalisten und allen lebenden Mitgliedern."
-      ],
-      "quelle": "sportschau.de, hr-sport"
     }
   ],
   "wettkaempfe": [
@@ -633,6 +635,13 @@
       "info": "Freitag Technische Grundlagen (AK 9–17), Samstag Athletische Tests (AK 5–18)."
     },
     {
+      "name": "Online-Vorstellung der neuen P-Stufen Gerätturnen weiblich",
+      "von": "2027-01-23",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Der DTB stellt die überarbeiteten Pflichtübungen P1 bis P9 online vor (für Trainer und Kampfrichter)."
+    },
+    {
       "name": "European Club Cup Turner – Online-Finale (Final 4)",
       "von": "2027-01-28",
       "bis": "2027-01-31",
@@ -727,137 +736,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "DE",
-      "frage": "In welche Ruhmeshalle wurde Fabian Hambüchen gerade aufgenommen?",
+      "rubrik": "INT",
+      "frage": "Wie lange war Volker Minkus offizieller Fotograf des Weltturnverbands?",
       "antworten": [
-        "Hall of Fame des Weltturnverbands",
-        "Hall of Fame des deutschen Sports",
-        "Walk of Fame in Wetzlar",
-        "Olympisches Museum in Lausanne"
+        "5 Jahre",
+        "10 Jahre",
+        "25 Jahre",
+        "50 Jahre"
       ],
-      "richtig": 1,
-      "erklaerung": "Fabian Hambüchen ist jetzt Mitglied der Hall of Fame des deutschen Sports. Die Feier war am 26. November in Frankfurt."
+      "richtig": 2,
+      "erklaerung": "25 Jahre lang – in der Zeit war er bei 80 Weltmeisterschaften und sieben Olympischen Spielen."
+    },
+    {
+      "rubrik": "RSG",
+      "frage": "Für welchen italienischen Verein startete Darja Varfolomeev am Tag nach dem DTL-Finale?",
+      "antworten": [
+        "Raffaello Motto",
+        "Juventus Turin",
+        "Udinese",
+        "AC Mailand"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sie turnt seit 2023 auch für Raffaello Motto. Im Halbfinale in Bergamo verlor das Team gegen Udinese."
+    },
+    {
+      "rubrik": "RSG",
+      "frage": "Wie viele Scorepunkte holte Varfolomeev im DTL-Finale für Schmiden?",
+      "antworten": [
+        "3",
+        "5",
+        "9",
+        "27"
+      ],
+      "richtig": 2,
+      "erklaerung": "Mit Ball und Keulen holte sie neun Scorepunkte – die meisten im ganzen Finale. Schmiden gewann 27:3."
     },
     {
       "rubrik": "NW",
-      "frage": "Welches Team gewann den ersten RSG-Nachwuchspokal für die AK 11/12?",
+      "frage": "Wann stellt der DTB die neuen P-Stufen der Turnerinnen online vor?",
       "antworten": [
-        "Nachwuchsteam Berlin",
-        "TSV Nürnberg",
-        "Team Schwaben",
-        "Pirouette Berlin"
+        "Am 6. Dezember 2026",
+        "Am 23. Januar 2027",
+        "Am 1. März 2027",
+        "Am 11. Juli 2027"
       ],
-      "richtig": 2,
-      "erklaerung": "Das Team Schwaben siegte im Finale 3:0 gegen das Nachwuchsteam Berlin."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Woraus besteht der Wander-Ehrenpreis der Deutschen Turnliga?",
-      "antworten": [
-        "Aus einem goldenen Pokal",
-        "Aus einer Reckstange",
-        "Aus einer Medaille aus Silber",
-        "Aus einem Teller aus Zinn"
-      ],
-      "richtig": 3,
-      "erklaerung": "Der Ehrenpreis ist ein drei Kilo schwerer Zinnteller. Er gehörte einst Alfred Schwarzmann."
+      "richtig": 1,
+      "erklaerung": "Die Online-Vorstellung ist am 23. Januar 2027. Ab Februar gibt es die Übungen auch als Videos."
     },
     {
       "rubrik": "INT",
-      "frage": "Aus wie vielen Ländern kommen die Vereine in der ersten Saison des European Club Cup der Turner?",
+      "frage": "In welcher Stadt findet im Februar 2027 das Turnier der Meister statt?",
       "antworten": [
-        "Sechs",
-        "Drei",
-        "Zwölf",
-        "Neun"
-      ],
-      "richtig": 0,
-      "erklaerung": "Neun Vereine aus sechs Ländern machen mit: Frankreich, Island, Italien, Norwegen, Schweden und Großbritannien."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Was macht Jörg Rosenkranz bei den Wettkämpfen der Frauen-Bundesliga?",
-      "antworten": [
-        "Er ist Oberkampfrichter am Balken",
-        "Er baut die Geräte auf",
-        "Er moderiert und leitet die Wettkämpfe",
-        "Er ist Mannschaftsarzt"
-      ],
-      "richtig": 2,
-      "erklaerung": "Rosenkranz ist die „Stimme der DTL“: Seit über 20 Jahren moderiert er und ist Wettkampfleiter."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Wo holte Alfred Schwarzmann 1952 Olympia-Silber am Reck?",
-      "antworten": [
-        "London",
-        "Helsinki",
-        "Melbourne",
-        "Rom"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die Olympischen Sommerspiele 1952 fanden in Helsinki (Finnland) statt. Schwarzmann gewann dort Silber am Reck."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Bei welchen Olympischen Spielen holte Eberhard Gienger Bronze am Reck?",
-      "antworten": [
-        "1972 in München",
-        "1980 in Moskau",
-        "1968 in Mexiko-Stadt",
-        "1976 in Montreal"
+        "Stuttgart",
+        "Berlin",
+        "Heidelberg",
+        "Cottbus"
       ],
       "richtig": 3,
-      "erklaerung": "Gienger holte 1976 in Montreal Bronze am Reck. Zwei Jahre vorher war er Weltmeister an diesem Gerät."
+      "erklaerung": "Der Gerätweltcup „Turnier der Meister“ ist vom 25. bis 28. Februar 2027 in der Lausitz-Arena in Cottbus."
     },
     {
-      "rubrik": "DE",
-      "frage": "Wie sieht dein Körper im Winkelstütz aus?",
+      "rubrik": "INT",
+      "frage": "Wie viele olympische Goldmedaillen gewann der Japaner Sawao Kato?",
       "antworten": [
-        "Wie ein L",
-        "Wie ein O",
-        "Wie ein T",
-        "Wie ein X"
-      ],
-      "richtig": 0,
-      "erklaerung": "Im Winkelstütz hältst du die gestreckten Beine waagerecht nach vorne – der Körper bildet ein L."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Was ist ein Strecksturzhang an den Ringen?",
-      "antworten": [
-        "Ein Abgang mit Salto",
-        "Ein Handstand auf den Ringen",
-        "Kopfüber hängen mit ganz gestrecktem Körper",
-        "Schwingen im Hang mit gebeugten Armen"
+        "Drei",
+        "Fünf",
+        "Acht",
+        "Zwölf"
       ],
       "richtig": 2,
-      "erklaerung": "Beim Strecksturzhang hängst du kopfüber an den Ringen, der Körper ist ganz gestreckt."
+      "erklaerung": "Sawao Kato gewann bei den Spielen 1968, 1972 und 1976 zusammen acht Goldmedaillen – mehr als jeder andere Turner."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Wie viele olympische Medaillen gewann der sowjetische Turner Nikolai Andrianow insgesamt?",
+      "antworten": [
+        "15",
+        "9",
+        "21",
+        "6"
+      ],
+      "richtig": 0,
+      "erklaerung": "Nikolai Andrianow holte 1972, 1976 und 1980 insgesamt 15 olympische Medaillen, davon sieben goldene."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Was ist der Ellgriff?",
+      "antworten": [
+        "Ein Griff mit nur einer Hand",
+        "Ein verdrehter Griff, bei dem die Hände nach außen gedreht sind",
+        "Ein Griff an den Ringen mit gebeugten Armen",
+        "Der Griff beim Abgang"
+      ],
+      "richtig": 1,
+      "erklaerung": "Beim Ellgriff sind die Hände nach außen gedreht. Man braucht ihn zum Beispiel für Ellgriff-Riesenfelgen am Reck."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Was bedeutet „Oberarmhang“ am Barren?",
+      "antworten": [
+        "Man hängt an den Händen unter dem Holm",
+        "Man stützt sich auf die Hände",
+        "Man hängt auf den Oberarmen zwischen den Holmen",
+        "Man sitzt auf einem Holm"
+      ],
+      "richtig": 2,
+      "erklaerung": "Im Oberarmhang liegen die Oberarme auf den Holmen, und der Körper hängt dazwischen."
     },
     {
       "rubrik": "NW",
-      "frage": "Pflicht AK 11/12, 1. Sprung: Was zeigst du nach dem Überschlag über den Sprungtisch noch?",
+      "frage": "Wie viele Punkte ist in der Reck-Pflicht AK 11/12 der Bückumschwung zum Handstand (Teil 8) wert?",
       "antworten": [
-        "Einen Strecksprung mit halber Drehung",
-        "Eine Sprungrolle",
-        "Einen Flick-Flack",
-        "Gar nichts mehr"
+        "0,5",
+        "1,0",
+        "2,0",
+        "1,5"
       ],
-      "richtig": 1,
-      "erklaerung": "Nach Flugphase, Abdruck und Landung folgt als Teil 3 eine Sprungrolle. Sie ist 1,0 Punkte wert."
+      "richtig": 3,
+      "erklaerung": "Der Bückumschwung zum Handstand ist 1,5 Punkte wert – so viel wie der Felgumschwung in Teil 3."
     }
   ],
   "kampfrichter": {
-    "titel": "Füße zu, aber Oberkörper vorne",
-    "situation": "Ein Turner der AK 11 landet nach seinem Sprung mit geschlossenen Füßen und bleibt sicher stehen. Allerdings ist sein Oberkörper bei der Landung stark nach vorne gebeugt, und so bleibt er stehen.",
-    "frage": "Bekommt er den Standbonus von 0,20 Punkten?",
+    "titel": "Standwaage vergessen, Bonus-Salto gestanden",
+    "situation": "Ein Turner der AK 12 turnt die Bodenübung. Die Standwaage (Teil 7) vergisst er komplett. Dafür zeigt er am Anfang das Bonusteil 1b – den Salto rückwärts gestreckt mit ganzer Drehung (LAD) – ohne großen Fehler und ohne Sturz.",
+    "frage": "Bekommt er den Wert des Bonusteils trotzdem?",
     "antworten": [
-      "Ja, weil die Füße geschlossen sind",
-      "Nein, der Oberkörper muss aufrecht sein",
-      "Ja, aber nur die Hälfte (0,10)"
+      "Nein, wer ein Element weglässt, verliert alle Bonusteile",
+      "Ja, das Bonusteil zählt – für die fehlende Standwaage wird nur ihr Wert (0,2) abgezogen",
+      "Ja, und die Standwaage wird gar nicht abgezogen",
+      "Nur halb, weil die Übung nicht vollständig war"
     ],
     "richtig": 1,
-    "erklaerung": "Für den Standbonus braucht man beides: Füße geschlossen (höchstens fußbreit offen) und einen aufrechten Oberkörper. Fehlt eins davon, gibt es die 0,20 Punkte nicht."
+    "erklaerung": "Ein Bonusteil darf auch dann gezeigt werden, wenn andere Pflichtelemente fehlen. Für ein weggelassenes Element wird nur sein Wert abgezogen – bei der Standwaage 0,2 Punkte. Einen Extra-Abzug gibt es nur bei fehlender Kreis-Flanke oder Riesenfelge."
   },
   "lexikon": [
     {
@@ -1095,9 +1105,27 @@
     {
       "begriff": "Wanderpreis",
       "erklaerung": "Ein Preis, den man nicht für immer behält: Er wird jedes Mal an den nächsten Sieger oder Preisträger weitergegeben."
+    },
+    {
+      "begriff": "Breitensport",
+      "erklaerung": "Sport für alle, die Spaß an Bewegung haben – ohne dass es um Spitzenleistungen geht. Gegenteil: Leistungssport."
+    },
+    {
+      "begriff": "Final Six",
+      "erklaerung": "Die Endrunde der italienischen RSG-Liga: Die sechs besten Vereine kämpfen im Halbfinale und Finale um den Titel."
     }
   ],
   "quizGestellt": [
+    "Minkus 25 Jahre Fotograf",
+    "Varfolomeev Raffaello Motto Italien",
+    "Varfolomeev neun Scorepunkte Topscorerin",
+    "P-Stufen weiblich Online 23. Januar",
+    "Turnier der Meister 2027 Cottbus",
+    "Kato acht Olympia-Gold",
+    "Andrianow 15 Olympia-Medaillen",
+    "Ellgriff Bedeutung",
+    "Oberarmhang Bedeutung",
+    "Reck Bückumschwung 1,5 AK 11/12",
     "Hambüchen Hall of Fame 2026",
     "RSG-Nachwuchspokal Schwaben Premiere",
     "DTL Wander-Ehrenpreis Zinnteller",
@@ -1370,6 +1398,7 @@
     "Anzahl Geräte Männer-Mehrkampf"
   ],
   "kampfrichterGestellt": [
+    "Bonusteil zählt trotz fehlender Standwaage Boden AK 11/12",
     "Standbonus Oberkörper nicht aufrecht AK 11/12",
     "Pferd 5a Kreis-Flanke fehlt 0,7 plus 0,3 AK 11/12",
     "Reck Bonus-Abgang 9b Sturz Bonus verloren plus 1,0 AK 11/12",
