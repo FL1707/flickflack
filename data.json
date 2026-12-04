@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-03T05:39:20+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-03",
-  "gruss": "Guten Morgen! Darja Varfolomeev erzählt, wie sie an einem Wochenende in zwei Ländern turnte – einmal sogar zur falschen Musik. Außerdem verabschiedet sich der Fotograf, der seit 25 Jahren die größten Turnmomente festhält, und am Samstag geht es in Oberhausen um den Aufstieg in die 1. Bundesliga.",
-  "quizId": "2026-12-03",
+  "aktualisiert": "2026-12-04T05:38:58+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-04",
+  "gruss": "Guten Morgen! Das Turnier der Meister in Cottbus feiert 2027 seine 50. Ausgabe – und für die Deutschen Meisterschaften in Stuttgart steht fest: 25 Titel werden im Turnen, in der RSG und im Trampolin vergeben. Morgen ist in Oberhausen „Supersamstag“: Neun Mannschaften kämpfen um den Aufstieg, und am Sonntag ist Berliner Pokalturnen.",
+  "quizId": "2026-12-04",
   "zahlDesTages": {
-    "zahl": "80",
-    "text": "Weltmeisterschaften hat der Fotograf Volker Minkus in 25 Jahren für den Weltturnverband fotografiert – dazu sieben Olympische Spiele."
+    "zahl": "50",
+    "text": "Mal findet das Turnier der Meister in Cottbus im Februar 2027 statt – es ist eine Jubiläumsausgabe des Weltcups."
   },
   "turnerDerWoche": {
     "name": "Félix Dolci",
@@ -78,6 +78,48 @@
   },
   "news": [
     {
+      "id": "2026-12-03-turnier-der-meister-50",
+      "rubrik": "INT",
+      "motiv": "medaille",
+      "datum": "2026-12-03",
+      "titel": "Zum 50. Mal: Das Turnier der Meister feiert Jubiläum",
+      "teaser": "Vom 25. bis 28. Februar 2027 kommen die besten Turnerinnen und Turner der Welt zum 50. Turnier der Meister nach Cottbus.",
+      "text": [
+        "Das Turnier der Meister in Cottbus gibt es schon sehr lange. Im Februar 2027 findet es zum 50. Mal statt. Der Deutsche Turner-Bund (DTB) hat jetzt angekündigt, dass es zum Jubiläum besondere Aktionen für die Zuschauer geben soll.",
+        "Das Turnier ist ein Weltcup. Dort wird nicht im Mehrkampf geturnt, sondern an den einzelnen Geräten. Wer an einem Gerät am besten ist, gewinnt. Der DTB nennt das Turnier eine der wichtigsten Stationen im internationalen Turnkalender.",
+        "Geturnt wird vom 25. bis 28. Februar in der Lausitz-Arena in Cottbus. Seit dem 3. Dezember gibt es Eintrittskarten. Für Berliner Turnfans ist Cottbus nicht weit weg – ein guter Ausflug, um die Weltstars einmal live zu sehen."
+      ],
+      "quelle": "dtb.de"
+    },
+    {
+      "id": "2026-12-03-finals-stuttgart-25-titel",
+      "rubrik": "DE",
+      "motiv": "kalender",
+      "datum": "2026-12-03",
+      "titel": "25 Meistertitel in einer Halle: Die Finals 2027 in Stuttgart",
+      "teaser": "Bei den Finals 2027 in Stuttgart werden in der Porsche-Arena 25 Deutsche Meistertitel im Turnen, in der RSG und im Trampolin vergeben.",
+      "text": [
+        "Die Deutschen Meisterschaften im Turnen finden 2027 wieder bei den Finals statt. Das ist ein großes Sportfest, bei dem viele Sportarten gleichzeitig ihre Deutschen Meister suchen. 2027 sind es 18 Sportarten, und alle treffen sich in Stuttgart.",
+        "Die Finals dauern vom 29. Juli bis 1. August. Die Turnwettkämpfe finden in der Porsche-Arena statt. Dort werden insgesamt 25 Deutsche Meistertitel vergeben – im Gerätturnen, in der Rhythmischen Sportgymnastik und im Trampolinturnen.",
+        "Es geht um Titel im Mehrkampf und an den einzelnen Geräten. Seit dem 3. Dezember gibt es dafür schon Eintrittskarten – über ein halbes Jahr vorher."
+      ],
+      "quelle": "dtb.de"
+    },
+    {
+      "id": "2026-12-01-european-sports",
+      "rubrik": "INT",
+      "motiv": "team",
+      "datum": "2026-12-01",
+      "titel": "13 Sportverbände tun sich zusammen – ein Turner ist Chef",
+      "teaser": "In Baku haben 13 europäische Sportverbände die Gruppe „European Sports“ gegründet – Präsident ist Farid Gayibov vom Europäischen Turnverband.",
+      "text": [
+        "Am 1. Dezember haben sich in Baku, der Hauptstadt von Aserbaidschan, 13 europäische Sportverbände zusammengetan. Ihre neue Gruppe heißt „European Sports“. Viele Vertreter waren per Video aus ganz Europa zugeschaltet.",
+        "Dabei sind neben dem Turnen zum Beispiel Schwimmen, Judo, Gewichtheben, Badminton, Triathlon, Bogenschießen, Tischtennis und Radsport. Die Verbände wollen enger zusammenarbeiten, sich Tipps geben und gemeinsam ihre Sportarten weiterentwickeln.",
+        "Zum Präsidenten wurde Farid Gayibov gewählt. Er ist Präsident des Europäischen Turnverbands, der zum Beispiel die Turn-Europameisterschaften veranstaltet."
+      ],
+      "quelle": "European Gymnastics"
+    },
+    {
       "id": "2026-12-01-pokalturnen-berlin",
       "rubrik": "BER",
       "motiv": "pferd",
@@ -97,12 +139,13 @@
       "rubrik": "DTL",
       "motiv": "team",
       "datum": "2026-12-05",
-      "titel": "Ein Ticket für die 1. Bundesliga: Ludwigsburg gegen Oberbayern",
-      "teaser": "Am Samstag treffen in Oberhausen die beiden Meister der 2. Bundesliga aufeinander – nur der Sieger steigt auf.",
+      "titel": "Supersamstag in Oberhausen: Neun Teams, drei Ligen, ein großes Finale",
+      "teaser": "Am Samstag geht es in Oberhausen um den Aufstieg in alle drei Bundesligen – zum Schluss turnen Ludwigsburg und Oberbayern um die 1. Liga.",
       "text": [
-        "Die 1. Bundesliga hat ihren Meister, aber ein Platz für die nächste Saison ist noch offen. Den machen am 5. Dezember in Oberhausen die beiden Staffelsieger der 2. Bundesliga unter sich aus. Wer gewinnt, steigt in die 1. Bundesliga auf.",
-        "Aus der Nordstaffel kommt der MTV Ludwigsburg. Er hat alle sieben Wettkämpfe der Saison gewonnen und will direkt in die 1. Liga zurück, aus der er im letzten Jahr abgestiegen ist. Sein Italiener Diego Vazzola sammelte 114 Scorepunkte und war damit der beste Topscorer der Nordstaffel.",
-        "Aus dem Süden kommt Exquisa Oberbayern. Das Team hat sich den Titel erst am letzten Wettkampftag geschnappt: Am Ende hatten drei Mannschaften gleich viele Punkte, und Oberbayern hatte die beste Gerätpunkt-Differenz. Nach einer Niederlage zum Saisonstart gewann das Team alle sechs folgenden Wettkämpfe."
+        "Eine Woche nach dem DTL-Finale fallen am 5. Dezember in Oberhausen die letzten Entscheidungen der Saison. Neun Mannschaften kämpfen dort um Plätze in der 1., 2. und 3. Bundesliga. Die Deutsche Turnliga nennt den Tag „Supersamstag“.",
+        "Los geht es um 10 Uhr mit der Qualifikation zur 3. Bundesliga. Dort zählt nicht das Scoresystem mit direkten Duellen, sondern die Gesamtpunktzahl aller Übungen. Ab 13 Uhr turnen vier Teams in zwei Duellen um den Aufstieg in die 2. Bundesliga.",
+        "Zum Schluss, ab 17 Uhr, treffen die beiden Meister der 2. Bundesliga aufeinander: der MTV Ludwigsburg, der alle sieben Wettkämpfe gewonnen hat, und Exquisa Oberbayern. Nur der Sieger steigt in die 1. Bundesliga auf.",
+        "Gastgeber ist der KTT Oberhausen. Matthias Steinkamp, der Rekordturner der Deutschen Turnliga, organisiert den Tag und ist auch der Moderator. Rund 50 Helferinnen und Helfer packen mit an."
       ],
       "quelle": "deutsche-turnliga.de"
     },
@@ -195,21 +238,6 @@
       "quelle": "deutsche-turnliga.de, en.wikipedia.org"
     },
     {
-      "id": "2026-11-28-stuttgart-meisterinnen",
-      "rubrik": "DTL",
-      "motiv": "balken",
-      "datum": "2026-11-28",
-      "titel": "Stuttgart dreht das Finale am Schwebebalken",
-      "teaser": "Die Turnerinnen des MTV Stuttgart holen sich den Meistertitel gegen Mannheim zurück.",
-      "text": [
-        "Bei den Frauen ist der MTV Stuttgart wieder Deutscher Meister. Im Finale besiegte das Team die TG Mannheim, den Sieger der Saison, mit 35:26 Scorepunkten. Vor einem Jahr hatte Stuttgart das Finale noch verloren.",
-        "Einfach war es nicht: Nach dem Sprung führte Stuttgart, dann musste eine Turnerin am Stufenbarren ihre Übung verletzt abbrechen. Mannheim gewann das Gerät und ging in Führung. Doch am Schwebebalken schlug Stuttgart mit 12:5 zurück und gewann danach auch noch den Boden.",
-        "Helen Kevric zeigte am Stufenbarren mit 14,550 Punkten die höchste Wertung des ganzen Finales. „Letztes Jahr haben wir es nicht geschafft. Umso schöner ist es, dass wir jetzt wieder den Pokal haben“, sagte sie.",
-        "Bronze ging an den TuS Chemnitz-Altendorf. Er gewann im Kleinen Finale alle vier Geräte und schlug die TG Karlsruhe-Söllingen klar mit 37:9."
-      ],
-      "quelle": "deutsche-turnliga.de"
-    },
-    {
       "id": "2026-11-28-team-berlin-rsg-bronze",
       "rubrik": "BER",
       "motiv": "rsg",
@@ -222,35 +250,6 @@
         "Auch der Berliner Nachwuchs war dabei: Beim neuen RSG-Nachwuchspokal für die Altersklassen 11 und 12 kam das Nachwuchsteam Berlin bis ins Finale. Dort gewann das Team Schwaben alle drei Duelle – Berlin freut sich über Platz zwei."
       ],
       "quelle": "deutsche-turnliga.de"
-    },
-    {
-      "id": "2026-11-28-toba-meistertrainer",
-      "rubrik": "NW",
-      "motiv": "team",
-      "datum": "2026-11-28",
-      "titel": "Seitenwechsel: Andreas Toba gewinnt jetzt als Trainer",
-      "teaser": "Eine Woche nach seinem letzten Bundesliga-Wettkampf feiert Andreas Toba mit dem Turnteam Nord den Nachwuchs-Meistertitel.",
-      "text": [
-        "Andreas Toba war viermal bei Olympischen Spielen dabei. Heute steht er auf der anderen Seite: Seit Juni 2025 ist er Bundesstützpunkttrainer für den Nachwuchs in Hannover. Beim Finale der Nachwuchsbundesliga in Heidelberg betreute er das Turnteam Nord – und gewann mit 211,50 zu 210,55 Punkten gegen das Turn Team Bayern.",
-        "Für Nord war es der vierte Titel. Damit ist die Mannschaft jetzt alleiniger Rekordmeister der Nachwuchsbundesliga. Toba lobte vor allem den Zusammenhalt: Nicht jede Übung habe geklappt, aber die Jungs hätten sich am Ende zusammengerissen.",
-        "Seine eigene Karriere hat Toba Schritt für Schritt beendet: 2025 holte er bei der Heim-EM in Leipzig Silber am Reck, in der Bundesliga turnte er noch bis November 2026 für Wetzgau – 15 Jahre lang. Jetzt sagt er: „Ich bin jetzt noch länger in der Halle.“"
-      ],
-      "quelle": "Deutsche Turnliga"
-    },
-    {
-      "id": "2026-11-28-rsg-nachwuchspokal",
-      "rubrik": "NW",
-      "motiv": "rsg",
-      "datum": "2026-11-28",
-      "titel": "Premiere: Schwaben gewinnt den ersten RSG-Nachwuchspokal",
-      "teaser": "Beim DTL-Finale in Berlin gab es zum ersten Mal einen Mannschaftswettkampf für Gymnastinnen der AK 11 und 12 – das Berliner Team wurde Zweiter.",
-      "text": [
-        "Beim großen RSG-Finale in Berlin durften diesmal auch die Jüngeren ran: Zum ersten Mal gab es den Nachwuchspokal für Gymnastinnen der Altersklassen 11 und 12. Fünf Mannschaften machten mit.",
-        "In der Vorrunde zeigten alle Teams Übungen ohne Handgerät, mit Reifen, Ball und Keulen. Das Team Schwaben war überall am besten und kam auf 165,55 Punkte. Das Nachwuchsteam Berlin wurde Zweiter vor dem TSV Nürnberg. Auch Pirouette Berlin war dabei.",
-        "Im Finale traten dann je zwei Gymnastinnen in drei Duellen gegeneinander an – mit Reifen, Ball und Keulen. Schwaben gewann alle drei und siegte 3:0 gegen das Berliner Team.",
-        "Der Wettbewerb war ein Test. Im nächsten Jahr können sich mehr Mannschaften bewerben. Die Turnliga träumt sogar von einer eigenen Nachwuchsliga, wie es sie bei den Turnern schon gibt."
-      ],
-      "quelle": "Deutsche Turnliga"
     }
   ],
   "wettkaempfe": [
@@ -607,7 +606,7 @@
       "von": "2026-12-05",
       "ebene": "national",
       "sparte": "Turnen",
-      "info": "Nordmeister MTV Ludwigsburg gegen Südmeister Exquisa Oberbayern – der Sieger steigt in die 1. Bundesliga auf. Außerdem kämpfen die Besten der 3. Bundesliga um den Aufstieg in die 2. Liga."
+      "info": "„Supersamstag“: ab 10 Uhr Qualifikation zur 3. Bundesliga, ab 13 Uhr Aufstieg in die 2. Bundesliga, ab 17 Uhr Ludwigsburg gegen Oberbayern um den Platz in der 1. Bundesliga."
     },
     {
       "name": "Rendezvous der Besten – Bundesfinale Showgruppen",
@@ -656,7 +655,7 @@
       "bis": "2027-02-28",
       "ebene": "international",
       "sparte": "Turnen",
-      "info": "Weltcup an den einzelnen Geräten. Der Termin steht im Wettkampfkalender des Weltturnverbands.",
+      "info": "50. Ausgabe – Weltcup an den einzelnen Geräten, laut DTB mit besonderen Jubiläumsaktionen.",
       "highlight": true
     },
     {
@@ -688,12 +687,12 @@
     },
     {
       "name": "Die Finals – Deutsche Meisterschaften",
-      "ort": "Stuttgart",
+      "ort": "Stuttgart, Porsche-Arena",
       "von": "2027-07-29",
       "bis": "2027-08-01",
       "ebene": "national",
       "sparte": "Turnen",
-      "info": "Termin laut Terminplan 2027 des Hessischen Turnverbands.",
+      "info": "Deutsche Meisterschaften in 18 Sportarten. In der Porsche-Arena werden laut DTB 25 Titel im Gerätturnen, in der RSG und im Trampolin vergeben.",
       "highlight": true
     },
     {
@@ -737,137 +736,137 @@
   "quiz": [
     {
       "rubrik": "INT",
-      "frage": "Wie lange war Volker Minkus offizieller Fotograf des Weltturnverbands?",
+      "frage": "Zum wievielten Mal findet das Turnier der Meister in Cottbus im Februar 2027 statt?",
       "antworten": [
-        "5 Jahre",
-        "10 Jahre",
-        "25 Jahre",
-        "50 Jahre"
+        "Zum 10. Mal",
+        "Zum 25. Mal",
+        "Zum 50. Mal",
+        "Zum 100. Mal"
       ],
       "richtig": 2,
-      "erklaerung": "25 Jahre lang – in der Zeit war er bei 80 Weltmeisterschaften und sieben Olympischen Spielen."
+      "erklaerung": "Es ist die 50. Ausgabe des Weltcups – deshalb plant der DTB besondere Jubiläumsaktionen."
     },
     {
-      "rubrik": "RSG",
-      "frage": "Für welchen italienischen Verein startete Darja Varfolomeev am Tag nach dem DTL-Finale?",
+      "rubrik": "DE",
+      "frage": "Wie viele Deutsche Meistertitel werden bei den Finals 2027 im Turnen, in der RSG und im Trampolin vergeben?",
       "antworten": [
-        "Raffaello Motto",
-        "Juventus Turin",
-        "Udinese",
-        "AC Mailand"
-      ],
-      "richtig": 0,
-      "erklaerung": "Sie turnt seit 2023 auch für Raffaello Motto. Im Halbfinale in Bergamo verlor das Team gegen Udinese."
-    },
-    {
-      "rubrik": "RSG",
-      "frage": "Wie viele Scorepunkte holte Varfolomeev im DTL-Finale für Schmiden?",
-      "antworten": [
-        "3",
-        "5",
-        "9",
-        "27"
-      ],
-      "richtig": 2,
-      "erklaerung": "Mit Ball und Keulen holte sie neun Scorepunkte – die meisten im ganzen Finale. Schmiden gewann 27:3."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Wann stellt der DTB die neuen P-Stufen der Turnerinnen online vor?",
-      "antworten": [
-        "Am 6. Dezember 2026",
-        "Am 23. Januar 2027",
-        "Am 1. März 2027",
-        "Am 11. Juli 2027"
+        "12",
+        "25",
+        "40",
+        "6"
       ],
       "richtig": 1,
-      "erklaerung": "Die Online-Vorstellung ist am 23. Januar 2027. Ab Februar gibt es die Übungen auch als Videos."
+      "erklaerung": "Laut DTB sind es 25 Titel – alle in der Porsche-Arena in Stuttgart."
     },
     {
-      "rubrik": "INT",
-      "frage": "In welcher Stadt findet im Februar 2027 das Turnier der Meister statt?",
+      "rubrik": "DTL",
+      "frage": "Wie viele Mannschaften kämpfen am „Supersamstag“ in Oberhausen um den Aufstieg?",
       "antworten": [
-        "Stuttgart",
-        "Berlin",
-        "Heidelberg",
-        "Cottbus"
-      ],
-      "richtig": 3,
-      "erklaerung": "Der Gerätweltcup „Turnier der Meister“ ist vom 25. bis 28. Februar 2027 in der Lausitz-Arena in Cottbus."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Wie viele olympische Goldmedaillen gewann der Japaner Sawao Kato?",
-      "antworten": [
-        "Drei",
-        "Fünf",
-        "Acht",
+        "Vier",
+        "Sechs",
+        "Neun",
         "Zwölf"
       ],
       "richtig": 2,
-      "erklaerung": "Sawao Kato gewann bei den Spielen 1968, 1972 und 1976 zusammen acht Goldmedaillen – mehr als jeder andere Turner."
+      "erklaerung": "Neun Mannschaften turnen um Plätze in der 1., 2. und 3. Bundesliga."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Was entscheidet bei der Qualifikation zur 3. Bundesliga in Oberhausen?",
+      "antworten": [
+        "Die Gesamtpunktzahl aller Übungen",
+        "Die Scorepunkte aus direkten Duellen",
+        "Ein Los",
+        "Nur das beste Gerät"
+      ],
+      "richtig": 0,
+      "erklaerung": "Anders als in den anderen Aufstiegskämpfen zählt hier nicht das Scoresystem, sondern die Gesamtpunktzahl."
     },
     {
       "rubrik": "INT",
-      "frage": "Wie viele olympische Medaillen gewann der sowjetische Turner Nikolai Andrianow insgesamt?",
+      "frage": "In welcher Stadt wurde die neue Gruppe „European Sports“ gegründet?",
       "antworten": [
-        "15",
-        "9",
-        "21",
-        "6"
+        "Berlin",
+        "Paris",
+        "Rom",
+        "Baku"
       ],
-      "richtig": 0,
-      "erklaerung": "Nikolai Andrianow holte 1972, 1976 und 1980 insgesamt 15 olympische Medaillen, davon sieben goldene."
+      "richtig": 3,
+      "erklaerung": "In Baku (Aserbaidschan). Präsident wurde Farid Gayibov vom Europäischen Turnverband."
     },
     {
-      "rubrik": "DE",
-      "frage": "Was ist der Ellgriff?",
+      "rubrik": "INT",
+      "frage": "Aus welchem Land kam Louis Zutter, der 1896 bei den ersten Olympischen Spielen der Neuzeit Gold am Pauschenpferd gewann?",
       "antworten": [
-        "Ein Griff mit nur einer Hand",
-        "Ein verdrehter Griff, bei dem die Hände nach außen gedreht sind",
-        "Ein Griff an den Ringen mit gebeugten Armen",
-        "Der Griff beim Abgang"
+        "Deutschland",
+        "Schweiz",
+        "Frankreich",
+        "Griechenland"
       ],
       "richtig": 1,
-      "erklaerung": "Beim Ellgriff sind die Hände nach außen gedreht. Man braucht ihn zum Beispiel für Ellgriff-Riesenfelgen am Reck."
+      "erklaerung": "Louis Zutter war Schweizer. Er wurde 1896 in Athen der erste Olympiasieger am Pauschenpferd."
     },
     {
-      "rubrik": "DE",
-      "frage": "Was bedeutet „Oberarmhang“ am Barren?",
+      "rubrik": "INT",
+      "frage": "In welcher deutschen Stadt fanden 1972 Olympische Sommerspiele statt?",
       "antworten": [
-        "Man hängt an den Händen unter dem Holm",
-        "Man stützt sich auf die Hände",
-        "Man hängt auf den Oberarmen zwischen den Holmen",
-        "Man sitzt auf einem Holm"
+        "Berlin",
+        "Hamburg",
+        "München",
+        "Stuttgart"
       ],
       "richtig": 2,
-      "erklaerung": "Im Oberarmhang liegen die Oberarme auf den Holmen, und der Körper hängt dazwischen."
+      "erklaerung": "In München. Dort wurde die sowjetische Turnerin Olga Korbut mit ihren mutigen Elementen am Stufenbarren und Schwebebalken weltberühmt."
     },
     {
       "rubrik": "NW",
-      "frage": "Wie viele Punkte ist in der Reck-Pflicht AK 11/12 der Bückumschwung zum Handstand (Teil 8) wert?",
+      "frage": "Was ist eine Tschechenkehre am Pauschenpferd?",
       "antworten": [
-        "0,5",
-        "1,0",
-        "2,0",
-        "1,5"
+        "Ein Abgang mit Salto",
+        "Ein Halteteil im Handstand",
+        "Eine Verbindung aus Flanken mit Vierteldrehungen",
+        "Ein Sprung über die Pauschen"
       ],
-      "richtig": 3,
-      "erklaerung": "Der Bückumschwung zum Handstand ist 1,5 Punkte wert – so viel wie der Felgumschwung in Teil 3."
+      "richtig": 2,
+      "erklaerung": "Bei der Tschechenkehre werden Vor- und Rückflanken mit Vierteldrehungen verbunden. In der Pflicht AK 11/12 ist sie Teil des Bonusteils 5b."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Was ist ein Grätschwinkelstütz am Barren?",
+      "antworten": [
+        "Ein Stütz mit gegrätschten, waagerechten Beinen, den man 2 Sekunden hält",
+        "Ein Handstand mit gegrätschten Beinen",
+        "Ein Abgang in den Grätschstand",
+        "Ein Schwung im Oberarmhang"
+      ],
+      "richtig": 0,
+      "erklaerung": "Im Grätschwinkelstütz stützt du dich auf die Holme und hältst die gegrätschten Beine vorne nach oben. In der Pflicht (Teil 5) wird er 2 Sekunden gehalten."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Mit welchem Element endet die Pflichtübung am Pauschenpferd in der AK 11/12?",
+      "antworten": [
+        "Salto rückwärts",
+        "Wende in den Querstand seitlings",
+        "Handstand-Abrollen",
+        "Schere"
+      ],
+      "richtig": 1,
+      "erklaerung": "Nach drei Kreis-Flanken im Querstütz folgt in Teil 7 die Wende in den Querstand – sie ist 0,6 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Standwaage vergessen, Bonus-Salto gestanden",
-    "situation": "Ein Turner der AK 12 turnt die Bodenübung. Die Standwaage (Teil 7) vergisst er komplett. Dafür zeigt er am Anfang das Bonusteil 1b – den Salto rückwärts gestreckt mit ganzer Drehung (LAD) – ohne großen Fehler und ohne Sturz.",
-    "frage": "Bekommt er den Wert des Bonusteils trotzdem?",
+    "titel": "Rückfallkippe ohne Felgansatz",
+    "situation": "Ein Turner der AK 11 turnt am Barren Teil 3a: Rückfallkippe über Felgansatz. Er kippt aber direkt nach oben, ohne vorher die Beine zum Felgansatz an die Holme heranzuführen. Sonst sieht das Element sauber aus.",
+    "frage": "Welchen Fehler zieht das Kampfgericht dafür ab?",
     "antworten": [
-      "Nein, wer ein Element weglässt, verliert alle Bonusteile",
-      "Ja, das Bonusteil zählt – für die fehlende Standwaage wird nur ihr Wert (0,2) abgezogen",
-      "Ja, und die Standwaage wird gar nicht abgezogen",
-      "Nur halb, weil die Übung nicht vollständig war"
+      "Gar nichts, das Element ist ja geturnt",
+      "Einen kleinen Fehler (0,1)",
+      "Einen großen Fehler (0,5)",
+      "Den Sturz-Abzug (1,0)"
     ],
-    "richtig": 1,
-    "erklaerung": "Ein Bonusteil darf auch dann gezeigt werden, wenn andere Pflichtelemente fehlen. Für ein weggelassenes Element wird nur sein Wert abgezogen – bei der Standwaage 0,2 Punkte. Einen Extra-Abzug gibt es nur bei fehlender Kreis-Flanke oder Riesenfelge."
+    "richtig": 2,
+    "erklaerung": "In der Pflicht steht bei Teil 3a ausdrücklich: Rückfallkippe ohne Felgansatz ist ein großer Fehler – das sind 0,5 Punkte Abzug."
   },
   "lexikon": [
     {
@@ -1113,9 +1112,31 @@
     {
       "begriff": "Final Six",
       "erklaerung": "Die Endrunde der italienischen RSG-Liga: Die sechs besten Vereine kämpfen im Halbfinale und Finale um den Titel."
+    },
+    {
+      "begriff": "Supersamstag",
+      "erklaerung": "So nennt die Deutsche Turnliga den Tag mit den Aufstiegswettkämpfen: An einem Samstag wird entschieden, wer in die 1., 2. und 3. Bundesliga aufsteigt."
+    },
+    {
+      "begriff": "Scoresystem",
+      "erklaerung": "Wertung in der Bundesliga: Zwei Turner treten am selben Gerät direkt gegeneinander an. Wer mehr Punkte hat, holt Scorepunkte für sein Team."
+    },
+    {
+      "begriff": "Jubiläum",
+      "erklaerung": "Ein besonderer Geburtstag einer Veranstaltung, zum Beispiel die 50. Ausgabe eines Turniers."
     }
   ],
   "quizGestellt": [
+    "Turnier der Meister 50. Ausgabe",
+    "Finals 2027 25 Titel",
+    "Supersamstag neun Mannschaften",
+    "Qualifikation 3. Bundesliga Gesamtpunktzahl",
+    "European Sports Baku",
+    "Zutter Pauschenpferd 1896",
+    "Olympia München 1972 Korbut",
+    "Tschechenkehre Bedeutung",
+    "Grätschwinkelstütz Bedeutung",
+    "Pferd Teil 7 Wende Abgang 0,6 AK 11/12",
     "Minkus 25 Jahre Fotograf",
     "Varfolomeev Raffaello Motto Italien",
     "Varfolomeev neun Scorepunkte Topscorerin",
@@ -1398,6 +1419,7 @@
     "Anzahl Geräte Männer-Mehrkampf"
   ],
   "kampfrichterGestellt": [
+    "Barren Rückfallkippe ohne Felgansatz großer Fehler 0,5 AK 11/12",
     "Bonusteil zählt trotz fehlender Standwaage Boden AK 11/12",
     "Standbonus Oberkörper nicht aufrecht AK 11/12",
     "Pferd 5a Kreis-Flanke fehlt 0,7 plus 0,3 AK 11/12",
