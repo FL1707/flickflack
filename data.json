@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-04T05:38:58+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-04",
-  "gruss": "Guten Morgen! Das Turnier der Meister in Cottbus feiert 2027 seine 50. Ausgabe – und für die Deutschen Meisterschaften in Stuttgart steht fest: 25 Titel werden im Turnen, in der RSG und im Trampolin vergeben. Morgen ist in Oberhausen „Supersamstag“: Neun Mannschaften kämpfen um den Aufstieg, und am Sonntag ist Berliner Pokalturnen.",
-  "quizId": "2026-12-04",
+  "aktualisiert": "2026-12-05T05:38:52+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-05",
+  "gruss": "Guten Morgen! Die Turnwelt trauert um Mitsuo Tsukahara aus Japan – nach ihm sind ein berühmter Sprung und ein Doppelsalto benannt. Heute ist in Oberhausen „Supersamstag“ mit drei Aufstiegsentscheidungen, und morgen turnen Berlins Nachwuchsturner beim Pokalturnen um Pokale.",
+  "quizId": "2026-12-05",
   "zahlDesTages": {
-    "zahl": "50",
-    "text": "Mal findet das Turnier der Meister in Cottbus im Februar 2027 statt – es ist eine Jubiläumsausgabe des Weltcups."
+    "zahl": "5",
+    "text": "olympische Goldmedaillen gewann der Japaner Mitsuo Tsukahara – drei davon mit der Mannschaft. Er ist am 1. Dezember im Alter von 78 Jahren gestorben."
   },
   "turnerDerWoche": {
     "name": "Félix Dolci",
@@ -78,48 +78,6 @@
   },
   "news": [
     {
-      "id": "2026-12-03-turnier-der-meister-50",
-      "rubrik": "INT",
-      "motiv": "medaille",
-      "datum": "2026-12-03",
-      "titel": "Zum 50. Mal: Das Turnier der Meister feiert Jubiläum",
-      "teaser": "Vom 25. bis 28. Februar 2027 kommen die besten Turnerinnen und Turner der Welt zum 50. Turnier der Meister nach Cottbus.",
-      "text": [
-        "Das Turnier der Meister in Cottbus gibt es schon sehr lange. Im Februar 2027 findet es zum 50. Mal statt. Der Deutsche Turner-Bund (DTB) hat jetzt angekündigt, dass es zum Jubiläum besondere Aktionen für die Zuschauer geben soll.",
-        "Das Turnier ist ein Weltcup. Dort wird nicht im Mehrkampf geturnt, sondern an den einzelnen Geräten. Wer an einem Gerät am besten ist, gewinnt. Der DTB nennt das Turnier eine der wichtigsten Stationen im internationalen Turnkalender.",
-        "Geturnt wird vom 25. bis 28. Februar in der Lausitz-Arena in Cottbus. Seit dem 3. Dezember gibt es Eintrittskarten. Für Berliner Turnfans ist Cottbus nicht weit weg – ein guter Ausflug, um die Weltstars einmal live zu sehen."
-      ],
-      "quelle": "dtb.de"
-    },
-    {
-      "id": "2026-12-03-finals-stuttgart-25-titel",
-      "rubrik": "DE",
-      "motiv": "kalender",
-      "datum": "2026-12-03",
-      "titel": "25 Meistertitel in einer Halle: Die Finals 2027 in Stuttgart",
-      "teaser": "Bei den Finals 2027 in Stuttgart werden in der Porsche-Arena 25 Deutsche Meistertitel im Turnen, in der RSG und im Trampolin vergeben.",
-      "text": [
-        "Die Deutschen Meisterschaften im Turnen finden 2027 wieder bei den Finals statt. Das ist ein großes Sportfest, bei dem viele Sportarten gleichzeitig ihre Deutschen Meister suchen. 2027 sind es 18 Sportarten, und alle treffen sich in Stuttgart.",
-        "Die Finals dauern vom 29. Juli bis 1. August. Die Turnwettkämpfe finden in der Porsche-Arena statt. Dort werden insgesamt 25 Deutsche Meistertitel vergeben – im Gerätturnen, in der Rhythmischen Sportgymnastik und im Trampolinturnen.",
-        "Es geht um Titel im Mehrkampf und an den einzelnen Geräten. Seit dem 3. Dezember gibt es dafür schon Eintrittskarten – über ein halbes Jahr vorher."
-      ],
-      "quelle": "dtb.de"
-    },
-    {
-      "id": "2026-12-01-european-sports",
-      "rubrik": "INT",
-      "motiv": "team",
-      "datum": "2026-12-01",
-      "titel": "13 Sportverbände tun sich zusammen – ein Turner ist Chef",
-      "teaser": "In Baku haben 13 europäische Sportverbände die Gruppe „European Sports“ gegründet – Präsident ist Farid Gayibov vom Europäischen Turnverband.",
-      "text": [
-        "Am 1. Dezember haben sich in Baku, der Hauptstadt von Aserbaidschan, 13 europäische Sportverbände zusammengetan. Ihre neue Gruppe heißt „European Sports“. Viele Vertreter waren per Video aus ganz Europa zugeschaltet.",
-        "Dabei sind neben dem Turnen zum Beispiel Schwimmen, Judo, Gewichtheben, Badminton, Triathlon, Bogenschießen, Tischtennis und Radsport. Die Verbände wollen enger zusammenarbeiten, sich Tipps geben und gemeinsam ihre Sportarten weiterentwickeln.",
-        "Zum Präsidenten wurde Farid Gayibov gewählt. Er ist Präsident des Europäischen Turnverbands, der zum Beispiel die Turn-Europameisterschaften veranstaltet."
-      ],
-      "quelle": "European Gymnastics"
-    },
-    {
       "id": "2026-12-01-pokalturnen-berlin",
       "rubrik": "BER",
       "motiv": "pferd",
@@ -148,6 +106,34 @@
         "Gastgeber ist der KTT Oberhausen. Matthias Steinkamp, der Rekordturner der Deutschen Turnliga, organisiert den Tag und ist auch der Moderator. Rund 50 Helferinnen und Helfer packen mit an."
       ],
       "quelle": "deutsche-turnliga.de"
+    },
+    {
+      "id": "2026-12-03-turnier-der-meister-50",
+      "rubrik": "INT",
+      "motiv": "medaille",
+      "datum": "2026-12-03",
+      "titel": "Zum 50. Mal: Das Turnier der Meister feiert Jubiläum",
+      "teaser": "Vom 25. bis 28. Februar 2027 kommen die besten Turnerinnen und Turner der Welt zum 50. Turnier der Meister nach Cottbus.",
+      "text": [
+        "Das Turnier der Meister in Cottbus gibt es schon sehr lange. Im Februar 2027 findet es zum 50. Mal statt. Der Deutsche Turner-Bund (DTB) hat jetzt angekündigt, dass es zum Jubiläum besondere Aktionen für die Zuschauer geben soll.",
+        "Das Turnier ist ein Weltcup. Dort wird nicht im Mehrkampf geturnt, sondern an den einzelnen Geräten. Wer an einem Gerät am besten ist, gewinnt. Der DTB nennt das Turnier eine der wichtigsten Stationen im internationalen Turnkalender.",
+        "Geturnt wird vom 25. bis 28. Februar in der Lausitz-Arena in Cottbus. Seit dem 3. Dezember gibt es Eintrittskarten. Für Berliner Turnfans ist Cottbus nicht weit weg – ein guter Ausflug, um die Weltstars einmal live zu sehen."
+      ],
+      "quelle": "dtb.de"
+    },
+    {
+      "id": "2026-12-03-finals-stuttgart-25-titel",
+      "rubrik": "DE",
+      "motiv": "kalender",
+      "datum": "2026-12-03",
+      "titel": "25 Meistertitel in einer Halle: Die Finals 2027 in Stuttgart",
+      "teaser": "Bei den Finals 2027 in Stuttgart werden in der Porsche-Arena 25 Deutsche Meistertitel im Turnen, in der RSG und im Trampolin vergeben.",
+      "text": [
+        "Die Deutschen Meisterschaften im Turnen finden 2027 wieder bei den Finals statt. Das ist ein großes Sportfest, bei dem viele Sportarten gleichzeitig ihre Deutschen Meister suchen. 2027 sind es 18 Sportarten, und alle treffen sich in Stuttgart.",
+        "Die Finals dauern vom 29. Juli bis 1. August. Die Turnwettkämpfe finden in der Porsche-Arena statt. Dort werden insgesamt 25 Deutsche Meistertitel vergeben – im Gerätturnen, in der Rhythmischen Sportgymnastik und im Trampolinturnen.",
+        "Es geht um Titel im Mehrkampf und an den einzelnen Geräten. Seit dem 3. Dezember gibt es dafür schon Eintrittskarten – über ein halbes Jahr vorher."
+      ],
+      "quelle": "dtb.de"
     },
     {
       "id": "2026-12-02-p-stufen-weiblich",
@@ -180,6 +166,35 @@
       "quelle": "World Gymnastics (gymnastics.sport)"
     },
     {
+      "id": "2026-12-01-tsukahara-nachruf",
+      "rubrik": "INT",
+      "motiv": "sprung",
+      "datum": "2026-12-01",
+      "titel": "Abschied von einem Erfinder: Mitsuo Tsukahara ist gestorben",
+      "teaser": "Der Japaner gewann fünfmal olympisches Gold – und erfand Elemente, die heute auf der ganzen Welt geturnt werden.",
+      "text": [
+        "Mitsuo Tsukahara aus Japan ist am 1. Dezember im Alter von 78 Jahren gestorben. Das meldet der Weltturnverband. Er war einer der erfolgreichsten Turner seiner Zeit: Bei Olympischen Spielen gewann er fünf Goldmedaillen, eine Silber- und drei Bronzemedaillen.",
+        "Mit der japanischen Mannschaft wurde er dreimal hintereinander Olympiasieger: 1968, 1972 und 1976. Japan war damals das stärkste Turnland der Welt.",
+        "Berühmt ist Tsukahara aber vor allem wegen seiner Ideen. Nach ihm ist der Tsukahara-Sprung benannt: Man dreht sich beim Anlauf auf den Sprungtisch wie bei einem Rondat und macht danach einen Salto rückwärts. Außerdem zeigte er als Erster einen gehockten Doppelsalto mit ganzer Schraube am Boden und am Reck. Dieses Element nennt man oft „Mondsalto“.",
+        "Auch sein Sohn Naoya Tsukahara wurde ein erfolgreicher Turner. Der Weltturnverband schreibt, Mitsuo Tsukahara habe das Turnen verändert und überall auf der Welt beliebter gemacht."
+      ],
+      "quelle": "World Gymnastics (gymnastics.sport), en.wikipedia.org"
+    },
+    {
+      "id": "2026-12-01-european-sports",
+      "rubrik": "INT",
+      "motiv": "team",
+      "datum": "2026-12-01",
+      "titel": "13 Sportverbände tun sich zusammen – ein Turner ist Chef",
+      "teaser": "In Baku haben 13 europäische Sportverbände die Gruppe „European Sports“ gegründet – Präsident ist Farid Gayibov vom Europäischen Turnverband.",
+      "text": [
+        "Am 1. Dezember haben sich in Baku, der Hauptstadt von Aserbaidschan, 13 europäische Sportverbände zusammengetan. Ihre neue Gruppe heißt „European Sports“. Viele Vertreter waren per Video aus ganz Europa zugeschaltet.",
+        "Dabei sind neben dem Turnen zum Beispiel Schwimmen, Judo, Gewichtheben, Badminton, Triathlon, Bogenschießen, Tischtennis und Radsport. Die Verbände wollen enger zusammenarbeiten, sich Tipps geben und gemeinsam ihre Sportarten weiterentwickeln.",
+        "Zum Präsidenten wurde Farid Gayibov gewählt. Er ist Präsident des Europäischen Turnverbands, der zum Beispiel die Turn-Europameisterschaften veranstaltet."
+      ],
+      "quelle": "European Gymnastics"
+    },
+    {
       "id": "2026-12-01-european-club-cup-runde1",
       "rubrik": "INT",
       "motiv": "zahlen",
@@ -194,19 +209,34 @@
       "quelle": "European Gymnastics"
     },
     {
-      "id": "2026-11-29-varfolomeev-doppelstart",
-      "rubrik": "RSG",
-      "motiv": "rsg",
-      "datum": "2026-11-29",
-      "titel": "Zwei Länder, zwei Teams: Varfolomeevs verrücktes Wochenende",
-      "teaser": "Am Samstag Deutscher Meister in Berlin, am Sonntag Halbfinale in Italien – und dazwischen eine Übung zur falschen Musik.",
+      "id": "2026-12-05-toba-nachwuchstrainer",
+      "rubrik": "NW",
+      "motiv": "team",
+      "datum": "2026-11-28",
+      "titel": "Vom Turner zum Trainer: Andreas Toba jubelt mit dem Nachwuchs",
+      "teaser": "Der frühere Nationalturner hat mit dem Turnteam Nord die Nachwuchsbundesliga gewonnen – als Trainer.",
       "text": [
-        "Olympiasiegerin Darja Varfolomeev gewann am Samstag mit dem TSV Schmiden das DTL-Finale in Berlin. Mit ihren Übungen an Ball und Keulen holte sie neun Scorepunkte und wurde Topscorerin.",
-        "Bei der Ballübung streikte die Musik. Varfolomeev zeigte die Übung schließlich zur Musik ihrer Keulenübung. Das war schwerer, als es aussah: Ihr Körper kennt zu jedem Ton der Keulenmusik die passende Bewegung. Sie sagte: «Da musste man den Kopf komplett abschalten.»",
-        "Schon am Sonntagmorgen ging es weiter nach Bergamo in Italien. Dort turnt sie seit 2023 auch für den Verein Raffaello Motto. Im Halbfinale der italienischen Liga verlor ihr Team knapp. Vor 4.000 bis 5.000 Fans sagte sie: «Ich dachte, die Halle bricht gleich auseinander.»",
-        "Warum zwei Starts an zwei Tagen? «Beide Teams sind mir sehr, sehr wichtig», erklärte sie. Außerdem gibt sie jetzt weltweit Masterclasses für junge Gymnastinnen."
+        "Andreas Toba war viermal bei Olympischen Spielen dabei. Heute steht er als Trainer in der Halle: Seit Juni 2025 trainiert er am Bundesstützpunkt in Hannover junge Turner. Beim DTL-Finale in Heidelberg gewann sein Turnteam Nord die Nachwuchsbundesliga.",
+        "Es war ganz knapp: Mit 211,50 zu 210,55 Punkten setzte sich Nord gegen das Turn Team Bayern durch. Erst am letzten Gerät kam die Wende. Es ist der vierte Titel für Nord – kein anderes Team hat die Nachwuchsbundesliga so oft gewonnen.",
+        "Toba lobt vor allem den Zusammenhalt seiner Mannschaft. Nicht alle Übungen hätten geklappt, aber die Jungs hätten sich am Ende zusammengerissen. „Dafür, dass sie noch so jung sind, haben sie das wirklich richtig gut gemacht“, sagte er.",
+        "Gefeiert wurde ganz einfach: Auf der Heimfahrt sollte die Musik im Auto lauter gedreht werden. Für Toba war es ein besonderer Tag – nur eine Woche nach seinem letzten Wettkampf als Bundesliga-Turner."
       ],
       "quelle": "deutsche-turnliga.de"
+    },
+    {
+      "id": "2026-11-28-berlin-rsg-gruppe-jem",
+      "rubrik": "BER",
+      "motiv": "rsg",
+      "datum": "2026-11-28",
+      "titel": "Berliner RSG-Gruppe fährt zur Junioren-EM",
+      "teaser": "Beim großen RSG-Tag in Berlin gab es gleich drei Erfolge für Berliner Gymnastinnen.",
+      "text": [
+        "Am 28. November war im Berliner Horst-Korber-Sportzentrum ein ganzer Tag Rhythmische Sportgymnastik. Neben dem DTL-Finale gab es zwei weitere Wettkämpfe – und Berlin war überall vorne mit dabei.",
+        "Die Berliner Juniorinnen-Gruppe turnte gegen eine Gruppe aus Bremen um einen Startplatz bei der Junioren-Europameisterschaft. Die erste Übung mit Bällen lief super. Bei der Übung mit Bändern fielen einige Geräte herunter, und es wurde spannend. Am Ende reichte es trotzdem: Die Berlinerinnen vertreten Deutschland 2027 bei der Junioren-EM in Pamplona (Spanien).",
+        "Beim ersten DTL-Nachwuchspokal holte das junge Team Berlin Platz zwei hinter dem Team Schwaben. Ein zweites Berliner Team kam auf Platz vier.",
+        "Und das neue Team Berlin gewann im Kleinen Finale der Bundesliga mit 26:0 gegen Nürnberg Bronze. Alle vier Handgerät-Wertungen gingen an Berlin. Der BTFB nennt Berlin deshalb eine „RSG-Hochburg“."
+      ],
+      "quelle": "btfb.de"
     },
     {
       "id": "2026-11-28-straubenhardt-vierter-titel",
@@ -219,35 +249,6 @@
         "Die KTV Straubenhardt ist wieder Deutscher Mannschaftsmeister der Männer. Im Finale in Heidelberg gewann das Team gegen den SC Cottbus mit 42:24 Scorepunkten und 8:4 Gerätepunkten. Es war der vierte Titel hintereinander und der elfte insgesamt. Vier Titel in Folge hatte vorher nur Leverkusen von 1970 bis 1973 geschafft.",
         "Schon am Boden ging Straubenhardt mit 6:1 in Führung. Dort turnte auch Nick Klessing seine allerletzte Übung – er bekam 13,35 Punkte und holte drei Scorepunkte. An den Ringen fiel dann die Vorentscheidung: 13:3 für Straubenhardt. Nach dem Sprung stand es schon 31:9.",
         "Cottbus gab nicht auf und gewann am Ende noch Barren (9:6) und Reck (6:5). Das reichte aber nicht mehr. Bester Punktesammler des Finales war der Kanadier Félix Dolci aus Straubenhardt mit zwölf Scorepunkten. Für Cottbus holte der Türke Adem Asil die meisten, nämlich zehn."
-      ],
-      "quelle": "deutsche-turnliga.de"
-    },
-    {
-      "id": "2026-11-28-klessing-abschied",
-      "rubrik": "DE",
-      "motiv": "ringe",
-      "datum": "2026-11-28",
-      "titel": "Tschüss mit Pokal: Nick Klessing beendet seine Karriere",
-      "teaser": "Der Ringe-Spezialist turnte im DTL-Finale seine allerletzte Übung – und wurde danach Deutscher Meister.",
-      "text": [
-        "Für Nick Klessing war das DTL-Finale in Heidelberg ein ganz besonderer Tag. Der 28-Jährige hatte vorher angekündigt, dass es sein allerletzter Wettkampf wird. „Ich würde mich riesengroß freuen, wenn wir den Meistertitel nochmal holen, gerade auch, weil es mein allerletzter Wettkampf ist“, sagte er vor dem Finale.",
-        "Sein Wunsch ging in Erfüllung. Gleich am ersten Gerät, dem Boden, zeigte Klessing seine letzte Übung. Er bekam 13,35 Punkte und holte drei Scorepunkte für die KTV Straubenhardt. Am Ende gewann sein Team das Finale gegen Cottbus mit 42:24.",
-        "Bekannt wurde Klessing vor allem an den Ringen. 2016 wurde er in Bern Junioren-Europameister an diesem Gerät. Später turnte er für Deutschland bei den Weltmeisterschaften 2018 in Doha und 2019 in Stuttgart – dort kam er im Ringe-Finale auf Platz acht.",
-        "Straubenhardt will nach seinem Abschied vor allem auf junge Turner setzen. „Der Kern der Mannschaft bleibt zusammen“, sagte Clubchef Andreas Rapp. Neue Turner sollen am liebsten aus dem Nachwuchs kommen."
-      ],
-      "quelle": "deutsche-turnliga.de, en.wikipedia.org"
-    },
-    {
-      "id": "2026-11-28-team-berlin-rsg-bronze",
-      "rubrik": "BER",
-      "motiv": "rsg",
-      "datum": "2026-11-28",
-      "titel": "Heimspiel mit Medaille: Team Berlin holt RSG-Bronze",
-      "teaser": "In seiner allerersten Saison gewinnt das Team Berlin vor eigenem Publikum Bronze – mit 26:0.",
-      "text": [
-        "Seit dieser Saison turnen der Berliner TSC und Fortuna Berlin zusammen als Team Berlin. Und gleich im ersten Jahr gibt es eine Medaille: Im Kleinen Finale im Horst-Korber-Sportzentrum schlug Berlin den TSV Nürnberg mit 26:0 Scorepunkten. Alle vier Handgeräte gingen an die Berlinerinnen.",
-        "Beste Gymnastin war Emilia Heichel mit sieben Scorepunkten. An den Keulen bekam sie 28,050 Punkte. „Ein Start vor heimischem Publikum ist eher ruhiger für mich. Es hilft mir, nicht so nervös zu sein“, sagte ihre Teamkollegin Eva Prokopenko.",
-        "Auch der Berliner Nachwuchs war dabei: Beim neuen RSG-Nachwuchspokal für die Altersklassen 11 und 12 kam das Nachwuchsteam Berlin bis ins Finale. Dort gewann das Team Schwaben alle drei Duelle – Berlin freut sich über Platz zwei."
       ],
       "quelle": "deutsche-turnliga.de"
     }
@@ -736,137 +737,137 @@
   "quiz": [
     {
       "rubrik": "INT",
-      "frage": "Zum wievielten Mal findet das Turnier der Meister in Cottbus im Februar 2027 statt?",
+      "frage": "Wie viele olympische Goldmedaillen gewann der Japaner Mitsuo Tsukahara?",
       "antworten": [
-        "Zum 10. Mal",
-        "Zum 25. Mal",
-        "Zum 50. Mal",
-        "Zum 100. Mal"
+        "Eine",
+        "Drei",
+        "Fünf",
+        "Acht"
       ],
       "richtig": 2,
-      "erklaerung": "Es ist die 50. Ausgabe des Weltcups – deshalb plant der DTB besondere Jubiläumsaktionen."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Wie viele Deutsche Meistertitel werden bei den Finals 2027 im Turnen, in der RSG und im Trampolin vergeben?",
-      "antworten": [
-        "12",
-        "25",
-        "40",
-        "6"
-      ],
-      "richtig": 1,
-      "erklaerung": "Laut DTB sind es 25 Titel – alle in der Porsche-Arena in Stuttgart."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Wie viele Mannschaften kämpfen am „Supersamstag“ in Oberhausen um den Aufstieg?",
-      "antworten": [
-        "Vier",
-        "Sechs",
-        "Neun",
-        "Zwölf"
-      ],
-      "richtig": 2,
-      "erklaerung": "Neun Mannschaften turnen um Plätze in der 1., 2. und 3. Bundesliga."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Was entscheidet bei der Qualifikation zur 3. Bundesliga in Oberhausen?",
-      "antworten": [
-        "Die Gesamtpunktzahl aller Übungen",
-        "Die Scorepunkte aus direkten Duellen",
-        "Ein Los",
-        "Nur das beste Gerät"
-      ],
-      "richtig": 0,
-      "erklaerung": "Anders als in den anderen Aufstiegskämpfen zählt hier nicht das Scoresystem, sondern die Gesamtpunktzahl."
+      "erklaerung": "Tsukahara gewann fünfmal Olympia-Gold, dazu eine Silber- und drei Bronzemedaillen. Er ist am 1. Dezember gestorben."
     },
     {
       "rubrik": "INT",
-      "frage": "In welcher Stadt wurde die neue Gruppe „European Sports“ gegründet?",
+      "frage": "Welches Element wird oft „Mondsalto“ genannt – Tsukahara zeigte es als Erster am Boden und am Reck?",
       "antworten": [
-        "Berlin",
-        "Paris",
-        "Rom",
-        "Baku"
+        "Ein gehockter Doppelsalto mit ganzer Schraube",
+        "Ein Handstand auf einer Hand",
+        "Ein Salto vorwärts gestreckt",
+        "Eine Riesenfelge mit halber Drehung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Tsukahara turnte als Erster den gehockten Doppelsalto mit ganzer Schraube im ersten Salto. Viele nennen ihn „Mondsalto“ oder einfach „Tsukahara“."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Zum wievielten Mal gewann das Turnteam Nord die Nachwuchsbundesliga?",
+      "antworten": [
+        "Zum ersten Mal",
+        "Zum zweiten Mal",
+        "Zum dritten Mal",
+        "Zum vierten Mal"
       ],
       "richtig": 3,
-      "erklaerung": "In Baku (Aserbaidschan). Präsident wurde Farid Gayibov vom Europäischen Turnverband."
+      "erklaerung": "Es war der vierte Titel – damit ist das Turnteam Nord alleiniger Rekordmeister. Trainer ist Andreas Toba."
     },
     {
-      "rubrik": "INT",
-      "frage": "Aus welchem Land kam Louis Zutter, der 1896 bei den ersten Olympischen Spielen der Neuzeit Gold am Pauschenpferd gewann?",
+      "rubrik": "BER",
+      "frage": "Gegen welche Gruppe setzten sich die Berliner RSG-Juniorinnen in der Qualifikation für die Junioren-EM durch?",
       "antworten": [
-        "Deutschland",
-        "Schweiz",
-        "Frankreich",
-        "Griechenland"
+        "Gegen Hamburg",
+        "Gegen Bremen",
+        "Gegen Bayern",
+        "Gegen Sachsen"
       ],
       "richtig": 1,
-      "erklaerung": "Louis Zutter war Schweizer. Er wurde 1896 in Athen der erste Olympiasieger am Pauschenpferd."
+      "erklaerung": "Berlin gewann die Qualifikation gegen die Gruppe aus Bremen – trotz einiger Geräteverluste bei der Übung mit Bändern."
     },
     {
-      "rubrik": "INT",
-      "frage": "In welcher deutschen Stadt fanden 1972 Olympische Sommerspiele statt?",
+      "rubrik": "DTL",
+      "frage": "Welches Team wurde Meister der Südstaffel in der 3. Bundesliga und turnt heute in Oberhausen um den Aufstieg?",
       "antworten": [
-        "Berlin",
-        "Hamburg",
-        "München",
-        "Stuttgart"
-      ],
-      "richtig": 2,
-      "erklaerung": "In München. Dort wurde die sowjetische Turnerin Olga Korbut mit ihren mutigen Elementen am Stufenbarren und Schwebebalken weltberühmt."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Was ist eine Tschechenkehre am Pauschenpferd?",
-      "antworten": [
-        "Ein Abgang mit Salto",
-        "Ein Halteteil im Handstand",
-        "Eine Verbindung aus Flanken mit Vierteldrehungen",
-        "Ein Sprung über die Pauschen"
-      ],
-      "richtig": 2,
-      "erklaerung": "Bei der Tschechenkehre werden Vor- und Rückflanken mit Vierteldrehungen verbunden. In der Pflicht AK 11/12 ist sie Teil des Bonusteils 5b."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Was ist ein Grätschwinkelstütz am Barren?",
-      "antworten": [
-        "Ein Stütz mit gegrätschten, waagerechten Beinen, den man 2 Sekunden hält",
-        "Ein Handstand mit gegrätschten Beinen",
-        "Ein Abgang in den Grätschstand",
-        "Ein Schwung im Oberarmhang"
+        "TG Allgäu",
+        "TSV Pfuhl",
+        "KTT Oberhausen",
+        "StTV Singen"
       ],
       "richtig": 0,
-      "erklaerung": "Im Grätschwinkelstütz stützt du dich auf die Holme und hältst die gegrätschten Beine vorne nach oben. In der Pflicht (Teil 5) wird er 2 Sekunden gehalten."
+      "erklaerung": "Die TG Allgäu gewann sieben Wettkämpfe und wurde Südmeister. Beim „Supersamstag“ turnt sie gegen den TV Hösbach-Großostheim um den Aufstieg in die 2. Bundesliga."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Bei welchen Olympischen Spielen gewann Japan mit Tsukahara Gold in der Mannschaft?",
+      "antworten": [
+        "1960, 1964 und 1968",
+        "1968, 1972 und 1976",
+        "1972, 1976 und 1980",
+        "1980, 1984 und 1988"
+      ],
+      "richtig": 1,
+      "erklaerung": "Japan wurde 1968, 1972 und 1976 Mannschafts-Olympiasieger – jedes Mal war Mitsuo Tsukahara dabei."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "In welcher Stadt fanden die Olympischen Spiele 1968 statt?",
+      "antworten": [
+        "Tokio",
+        "München",
+        "Mexiko-Stadt",
+        "Rom"
+      ],
+      "richtig": 2,
+      "erklaerung": "1968 war Olympia in Mexiko-Stadt. Dort gewann Japan mit Tsukahara zum ersten Mal mit ihm Mannschafts-Gold."
     },
     {
       "rubrik": "NW",
-      "frage": "Mit welchem Element endet die Pflichtübung am Pauschenpferd in der AK 11/12?",
+      "frage": "Wie beginnt ein Tsukahara-Sprung?",
       "antworten": [
-        "Salto rückwärts",
-        "Wende in den Querstand seitlings",
-        "Handstand-Abrollen",
-        "Schere"
+        "Mit einem Handstand auf dem Tisch",
+        "Mit einer Drehung auf den Tisch wie bei einem Rondat, danach folgt ein Salto rückwärts",
+        "Mit einem Salto vorwärts vor dem Tisch",
+        "Ganz ohne Sprungbrett"
       ],
       "richtig": 1,
-      "erklaerung": "Nach drei Kreis-Flanken im Querstütz folgt in Teil 7 die Wende in den Querstand – sie ist 0,6 Punkte wert."
+      "erklaerung": "Beim Tsukahara dreht man sich beim Aufsetzen der Hände auf den Tisch – ähnlich wie bei einem Rondat – und fliegt dann mit einem Salto rückwärts zur Landung."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Was ist ein Doppelsalto?",
+      "antworten": [
+        "Zwei Saltos hintereinander mit Zwischenschritt",
+        "Zwei Turner machen gleichzeitig einen Salto",
+        "Zwei Saltos in einem einzigen Sprung, ohne zu landen",
+        "Ein Salto mit doppelt so viel Anlauf"
+      ],
+      "richtig": 2,
+      "erklaerung": "Beim Doppelsalto dreht man sich in einem Sprung zweimal ganz herum, bevor man landet – zum Beispiel gehockt, gebückt oder gestreckt."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Turnpilz in der AK 11/12: Wie viel ist Teil 3 wert, die 4 Kreis-Flanken mit Gegendrehen um 360°?",
+      "antworten": [
+        "1,0 Punkte",
+        "1,6 Punkte",
+        "2,4 Punkte",
+        "3,2 Punkte"
+      ],
+      "richtig": 3,
+      "erklaerung": "Teil 3 am Pilz ist 3,2 Punkte wert. Wer nicht weit genug gegendreht, bekommt Abzüge: unter 30° klein, unter 60° mittel, unter 90° groß."
     }
   ],
   "kampfrichter": {
-    "titel": "Rückfallkippe ohne Felgansatz",
-    "situation": "Ein Turner der AK 11 turnt am Barren Teil 3a: Rückfallkippe über Felgansatz. Er kippt aber direkt nach oben, ohne vorher die Beine zum Felgansatz an die Holme heranzuführen. Sonst sieht das Element sauber aus.",
-    "frage": "Welchen Fehler zieht das Kampfgericht dafür ab?",
+    "titel": "Thomasflanken mit wenig Spreizung",
+    "situation": "Ein Turner der AK 12 beginnt am Turnpilz mit Teil 1: vier Thomasflanken (Spreiz-Kreis-Flanken). Er grätscht die Beine dabei nicht weit genug: Der Spreizwinkel liegt bei etwa 80 Grad. Sonst ist alles sauber.",
+    "frage": "Welcher Fehler wird für den zu kleinen Spreizwinkel abgezogen?",
     "antworten": [
-      "Gar nichts, das Element ist ja geturnt",
-      "Einen kleinen Fehler (0,1)",
-      "Einen großen Fehler (0,5)",
-      "Den Sturz-Abzug (1,0)"
+      "Kein Abzug",
+      "Kleiner Fehler (0,1)",
+      "Mittlerer Fehler (0,3)",
+      "Großer Fehler (0,5)"
     ],
     "richtig": 2,
-    "erklaerung": "In der Pflicht steht bei Teil 3a ausdrücklich: Rückfallkippe ohne Felgansatz ist ein großer Fehler – das sind 0,5 Punkte Abzug."
+    "erklaerung": "In der Pflicht steht beim Pilz: Spreizwinkel unter 120° ist ein kleiner, unter 90° ein mittlerer und unter 60° ein großer Fehler. 80° liegt unter 90°, also mittlerer Fehler – 0,3."
   },
   "lexikon": [
     {
@@ -1124,9 +1125,35 @@
     {
       "begriff": "Jubiläum",
       "erklaerung": "Ein besonderer Geburtstag einer Veranstaltung, zum Beispiel die 50. Ausgabe eines Turniers."
+    },
+    {
+      "begriff": "Mondsalto",
+      "erklaerung": "Ein gehockter Doppelsalto mit einer ganzen Schraube im ersten Salto. Ihn zeigte zuerst der Japaner Mitsuo Tsukahara – deshalb heißt er oft auch einfach „Tsukahara“."
+    },
+    {
+      "begriff": "Tsukahara-Sprung",
+      "erklaerung": "Ein Sprung über den Sprungtisch: Man dreht sich beim Aufsetzen der Hände wie bei einem Rondat und fliegt dann mit einem Salto rückwärts zur Landung."
+    },
+    {
+      "begriff": "Junioren-Europameisterschaft",
+      "erklaerung": "Die Europameisterschaft für die besten Nachwuchssportlerinnen und -sportler Europas, kurz Junioren-EM oder JEM."
+    },
+    {
+      "begriff": "Doppelsalto",
+      "erklaerung": "Zwei ganze Saltos in einem einzigen Sprung, bevor man landet."
     }
   ],
   "quizGestellt": [
+    "Tsukahara fünf Olympia-Gold",
+    "Mondsalto Tsukahara Doppelsalto Schraube",
+    "Turnteam Nord vierter Titel Rekordmeister",
+    "Berliner RSG-Gruppe JEM-Quali gegen Bremen",
+    "TG Allgäu Südmeister 3. Bundesliga",
+    "Japan Team-Gold 1968 1972 1976 Tsukahara",
+    "Olympia 1968 Mexiko-Stadt",
+    "Tsukahara-Sprung Ablauf",
+    "Doppelsalto Bedeutung",
+    "Pilz Gegendrehen 360° 3,2 AK 11/12",
     "Turnier der Meister 50. Ausgabe",
     "Finals 2027 25 Titel",
     "Supersamstag neun Mannschaften",
@@ -1419,6 +1446,7 @@
     "Anzahl Geräte Männer-Mehrkampf"
   ],
   "kampfrichterGestellt": [
+    "Pilz Thomasflanke Spreizwinkel unter 90° mittel AK 11/12",
     "Barren Rückfallkippe ohne Felgansatz großer Fehler 0,5 AK 11/12",
     "Bonusteil zählt trotz fehlender Standwaage Boden AK 11/12",
     "Standbonus Oberkörper nicht aufrecht AK 11/12",
