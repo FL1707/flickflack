@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-05T05:38:52+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-05",
-  "gruss": "Guten Morgen! Die Turnwelt trauert um Mitsuo Tsukahara aus Japan – nach ihm sind ein berühmter Sprung und ein Doppelsalto benannt. Heute ist in Oberhausen „Supersamstag“ mit drei Aufstiegsentscheidungen, und morgen turnen Berlins Nachwuchsturner beim Pokalturnen um Pokale.",
-  "quizId": "2026-12-05",
+  "aktualisiert": "2026-12-06T05:38:54+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-06",
+  "gruss": "Guten Morgen und schönen Nikolaustag! Beim „Supersamstag“ in Oberhausen hat Exquisa Oberbayern im allerletzten Duell am Reck den ersten Aufstieg in die 1. Bundesliga geschafft. Und heute turnen Berlins Nachwuchsturner beim Pokalturnen in der Gretel-Bergmann-Sporthalle – viel Erfolg!",
+  "quizId": "2026-12-06",
   "zahlDesTages": {
-    "zahl": "5",
-    "text": "olympische Goldmedaillen gewann der Japaner Mitsuo Tsukahara – drei davon mit der Mannschaft. Er ist am 1. Dezember im Alter von 78 Jahren gestorben."
+    "zahl": "24",
+    "text": "Einzelduelle gab es im Aufstiegsfinale zwischen Ludwigsburg und Oberbayern. Erst das 24. und letzte Duell am Reck entschied, wer in die 1. Bundesliga aufsteigt."
   },
   "turnerDerWoche": {
     "name": "Félix Dolci",
@@ -78,6 +78,36 @@
   },
   "news": [
     {
+      "id": "2026-12-05-exquisa-aufstieg",
+      "rubrik": "DTL",
+      "motiv": "reck",
+      "datum": "2026-12-05",
+      "titel": "Krimi bis zum letzten Duell: Oberbayern steigt in die 1. Bundesliga auf",
+      "teaser": "Exquisa Oberbayern hat den MTV Ludwigsburg mit 37:33 besiegt und turnt nächste Saison zum ersten Mal in der 1. Bundesliga.",
+      "text": [
+        "Am Samstag ging es in Oberhausen um den letzten freien Platz in der 1. Bundesliga. Die beiden Meister der 2. Bundesliga traten gegeneinander an: der MTV Ludwigsburg, der in der Saison jeden Wettkampf gewonnen hatte, und Exquisa Oberbayern.",
+        "Lange sah es gut aus für Ludwigsburg. Nach drei Geräten führten die Schwaben mit 20:13 Scorepunkten. Doch am Sprung holte Oberbayern 11:2 und drehte das Spiel. Vor dem letzten Gerät, dem Reck, stand es 29:28 für die Bayern.",
+        "Am Reck ging es hin und her. Zwei Duelle vor Schluss führte Ludwigsburg wieder, dann stand es 33:33. Im allerletzten Duell holte der Ukrainer Sviatoslav Shved vier Scorepunkte für Oberbayern. Endstand: 37:33!",
+        "Besonders stark war Nationalturner Timo Eder aus Ludwigsburg: Er gewann alle sechs Duelle und holte 20 Scorepunkte. Trotzdem reichte es nicht. Spannend: Ludwigsburg gewann sogar mehr Gerätepunkte (7:5). Beim Scoresystem zählt aber, wie hoch man die Duelle gewinnt."
+      ],
+      "quelle": "deutsche-turnliga.de"
+    },
+    {
+      "id": "2026-12-05-aufstieg-2-3-bundesliga",
+      "rubrik": "DTL",
+      "motiv": "team",
+      "datum": "2026-12-05",
+      "titel": "Allgäu und Heckengäu steigen auf – München verlässt die Liga",
+      "teaser": "Beim Supersamstag fielen auch die Entscheidungen für die 2. und 3. Bundesliga, mit Jubel und Tränen.",
+      "text": [
+        "Die TG Allgäu hat ihre perfekte Saison gekrönt: Gegen den TV Hösbach-Großostheim gewannen die Allgäuer alle Geräte und siegten mit 65:6. Damit haben sie alle acht Wettkämpfe der Saison gewonnen und sind wieder in der 2. Bundesliga.",
+        "Auch die WTG Heckengäu steigt in die 2. Bundesliga auf. Sie besiegte die zweite Mannschaft der KTV Koblenz knapp mit 36:31. Koblenz II hat trotzdem noch eine Chance: Durch einen Sieg im „Sudden Death“ um Platz drei sind sie erster Nachrücker. Zieht sich ein Team zurück, dürfen sie aufsteigen.",
+        "In der Qualifikation zur 3. Bundesliga zählte die Gesamtpunktzahl. Der TV Eschborn (247,95 Punkte) und die MT Melsungen (246,85) holten die beiden Plätze. Der USC München (244,60) fehlten nur 2,25 Punkte.",
+        "Für München ist das ein trauriger Abschied: Der Verein war 1969 schon bei der allerersten Saison der Turn-Bundesliga dabei. Jetzt turnt er wieder auf Landesebene."
+      ],
+      "quelle": "deutsche-turnliga.de"
+    },
+    {
       "id": "2026-12-01-pokalturnen-berlin",
       "rubrik": "BER",
       "motiv": "pferd",
@@ -91,21 +121,6 @@
         "Gewertet wird nach dem Code de Pointage und den Regeln des Deutschen Turner-Bundes. Den genauen Zeitplan bekommen die Vereine vorher vom Verband."
       ],
       "quelle": "btfb.de"
-    },
-    {
-      "id": "2026-11-30-aufstiegsfinale-oberhausen",
-      "rubrik": "DTL",
-      "motiv": "team",
-      "datum": "2026-12-05",
-      "titel": "Supersamstag in Oberhausen: Neun Teams, drei Ligen, ein großes Finale",
-      "teaser": "Am Samstag geht es in Oberhausen um den Aufstieg in alle drei Bundesligen – zum Schluss turnen Ludwigsburg und Oberbayern um die 1. Liga.",
-      "text": [
-        "Eine Woche nach dem DTL-Finale fallen am 5. Dezember in Oberhausen die letzten Entscheidungen der Saison. Neun Mannschaften kämpfen dort um Plätze in der 1., 2. und 3. Bundesliga. Die Deutsche Turnliga nennt den Tag „Supersamstag“.",
-        "Los geht es um 10 Uhr mit der Qualifikation zur 3. Bundesliga. Dort zählt nicht das Scoresystem mit direkten Duellen, sondern die Gesamtpunktzahl aller Übungen. Ab 13 Uhr turnen vier Teams in zwei Duellen um den Aufstieg in die 2. Bundesliga.",
-        "Zum Schluss, ab 17 Uhr, treffen die beiden Meister der 2. Bundesliga aufeinander: der MTV Ludwigsburg, der alle sieben Wettkämpfe gewonnen hat, und Exquisa Oberbayern. Nur der Sieger steigt in die 1. Bundesliga auf.",
-        "Gastgeber ist der KTT Oberhausen. Matthias Steinkamp, der Rekordturner der Deutschen Turnliga, organisiert den Tag und ist auch der Moderator. Rund 50 Helferinnen und Helfer packen mit an."
-      ],
-      "quelle": "deutsche-turnliga.de"
     },
     {
       "id": "2026-12-03-turnier-der-meister-50",
@@ -237,23 +252,72 @@
         "Und das neue Team Berlin gewann im Kleinen Finale der Bundesliga mit 26:0 gegen Nürnberg Bronze. Alle vier Handgerät-Wertungen gingen an Berlin. Der BTFB nennt Berlin deshalb eine „RSG-Hochburg“."
       ],
       "quelle": "btfb.de"
-    },
-    {
-      "id": "2026-11-28-straubenhardt-vierter-titel",
-      "rubrik": "DTL",
-      "motiv": "medaille",
-      "datum": "2026-11-28",
-      "titel": "Vier Titel in Folge: Straubenhardt bleibt Deutscher Meister",
-      "teaser": "Die KTV Straubenhardt besiegt im Finale den SC Cottbus klar mit 42:24 Scorepunkten.",
-      "text": [
-        "Die KTV Straubenhardt ist wieder Deutscher Mannschaftsmeister der Männer. Im Finale in Heidelberg gewann das Team gegen den SC Cottbus mit 42:24 Scorepunkten und 8:4 Gerätepunkten. Es war der vierte Titel hintereinander und der elfte insgesamt. Vier Titel in Folge hatte vorher nur Leverkusen von 1970 bis 1973 geschafft.",
-        "Schon am Boden ging Straubenhardt mit 6:1 in Führung. Dort turnte auch Nick Klessing seine allerletzte Übung – er bekam 13,35 Punkte und holte drei Scorepunkte. An den Ringen fiel dann die Vorentscheidung: 13:3 für Straubenhardt. Nach dem Sprung stand es schon 31:9.",
-        "Cottbus gab nicht auf und gewann am Ende noch Barren (9:6) und Reck (6:5). Das reichte aber nicht mehr. Bester Punktesammler des Finales war der Kanadier Félix Dolci aus Straubenhardt mit zwölf Scorepunkten. Für Cottbus holte der Türke Adem Asil die meisten, nämlich zehn."
-      ],
-      "quelle": "deutsche-turnliga.de"
     }
   ],
   "wettkaempfe": [
+    {
+      "id": "dtl2026-aufstiegsfinale",
+      "name": "Aufstiegsfinale der Deutschen Turnliga („Supersamstag“)",
+      "ort": "Oberhausen",
+      "von": "2026-12-05",
+      "rubrik": "DTL",
+      "sparte": "Turnen Männer",
+      "bericht": "Exquisa Oberbayern besiegte den MTV Ludwigsburg mit 37:33 Scorepunkten und steigt erstmals in die 1. Bundesliga auf. TG Allgäu und WTG Heckengäu steigen in die 2. Bundesliga auf, TV Eschborn und MT Melsungen schafften die 3. Bundesliga.",
+      "entscheidungen": [
+        {
+          "titel": "Aufstieg 1. Bundesliga (Scorepunkte)",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "Exquisa Oberbayern",
+              "note": 37
+            },
+            {
+              "platz": 2,
+              "name": "MTV Ludwigsburg",
+              "note": 33
+            }
+          ]
+        },
+        {
+          "titel": "Aufstieg 2. Bundesliga (Scorepunkte)",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "TG Allgäu (65:6 gegen TV Hösbach-Großostheim)"
+            },
+            {
+              "platz": 1,
+              "name": "WTG Heckengäu (36:31 gegen KTV Koblenz II)"
+            },
+            {
+              "platz": 3,
+              "name": "KTV Koblenz II (erster Nachrücker)"
+            }
+          ]
+        },
+        {
+          "titel": "Qualifikation 3. Bundesliga (Gesamtpunktzahl)",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "TV Eschborn",
+              "note": 247.95
+            },
+            {
+              "platz": 2,
+              "name": "MT Melsungen 1861",
+              "note": 246.85
+            },
+            {
+              "platz": 3,
+              "name": "USC München",
+              "note": 244.6
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "dtl2026-finale-maenner",
       "name": "DTL-Finale Männer – Deutsche Mannschaftsmeisterschaft",
@@ -386,44 +450,48 @@
           ]
         }
       ]
-    },
-    {
-      "id": "u16-laenderkampf-troyes-2026",
-      "name": "Fünf-Nationen-Länderkampf U16",
-      "ort": "Troyes (Frankreich)",
-      "von": "2026-11-21",
-      "rubrik": "NW",
-      "sparte": "Turnen Männer",
-      "bericht": "Die deutschen U16-Turner wurden Zweite – nur 0,25 Punkte hinter Großbritannien. Am Reck wurden die zwei schwersten Übungen verturnt. Bester Deutscher im Mehrkampf war Louis Kasper (VT Rinteln) auf Platz fünf mit 72,650 Punkten.",
-      "entscheidungen": [
-        {
-          "titel": "Mannschaft",
-          "podium": [
-            {
-              "platz": 1,
-              "name": "Großbritannien",
-              "land": "GBR"
-            },
-            {
-              "platz": 2,
-              "name": "Deutschland",
-              "land": "GER"
-            },
-            {
-              "platz": 3,
-              "name": "Frankreich",
-              "land": "FRA",
-              "note": 288.4
-            }
-          ]
-        }
-      ]
     }
   ],
   "liga": {
     "titel": "Deutsche Turnliga 2026 – die Meister",
-    "info": "Die Saison ist zu Ende. Deutsche Mannschaftsmeister 2026: KTV Straubenhardt (Männer), MTV Stuttgart (Frauen) und TSV Schmiden (RSG). Unten die Duelle vom DTL-Finale am 28. November und die Endstände der Bundesliga.",
+    "info": "Die Saison ist zu Ende. Deutsche Mannschaftsmeister 2026: KTV Straubenhardt (Männer), MTV Stuttgart (Frauen) und TSV Schmiden (RSG). Beim Aufstiegsfinale am 5. Dezember in Oberhausen schaffte Exquisa Oberbayern den Sprung in die 1. Bundesliga. Unten die Duelle vom Aufstiegsfinale und vom DTL-Finale sowie die Endstände.",
     "duelle": [
+      {
+        "liga": "Aufstieg 1. Bundesliga",
+        "datum": "2026-12-05",
+        "ort": "Oberhausen",
+        "heim": "Exquisa Oberbayern",
+        "gast": "MTV Ludwigsburg",
+        "heimScore": 37,
+        "gastScore": 33,
+        "heimPkt": 5,
+        "gastPkt": 7,
+        "info": "Oberbayern steigt erstmals in die 1. Bundesliga auf – entschieden im letzten Duell am Reck"
+      },
+      {
+        "liga": "Aufstieg 2. Bundesliga",
+        "datum": "2026-12-05",
+        "ort": "Oberhausen",
+        "heim": "TG Allgäu",
+        "gast": "TV Hösbach-Großostheim",
+        "heimScore": 65,
+        "gastScore": 6,
+        "heimPkt": 12,
+        "gastPkt": 0,
+        "info": "Allgäu gewinnt alle Geräte und steigt auf"
+      },
+      {
+        "liga": "Aufstieg 2. Bundesliga",
+        "datum": "2026-12-05",
+        "ort": "Oberhausen",
+        "heim": "WTG Heckengäu",
+        "gast": "KTV Koblenz II",
+        "heimScore": 36,
+        "gastScore": 31,
+        "heimPkt": 6,
+        "gastPkt": 6,
+        "info": "Heckengäu steigt auf, Koblenz II ist erster Nachrücker"
+      },
       {
         "liga": "Finale Männer",
         "datum": "2026-11-28",
@@ -602,22 +670,6 @@
   },
   "termine": [
     {
-      "name": "Aufstiegswettkämpfe Bundesliga Männer",
-      "ort": "Oberhausen",
-      "von": "2026-12-05",
-      "ebene": "national",
-      "sparte": "Turnen",
-      "info": "„Supersamstag“: ab 10 Uhr Qualifikation zur 3. Bundesliga, ab 13 Uhr Aufstieg in die 2. Bundesliga, ab 17 Uhr Ludwigsburg gegen Oberbayern um den Platz in der 1. Bundesliga."
-    },
-    {
-      "name": "Rendezvous der Besten – Bundesfinale Showgruppen",
-      "ort": "Rodalben",
-      "von": "2026-12-05",
-      "ebene": "national",
-      "sparte": "Turnen",
-      "info": "34 Showgruppen kämpfen um den Titel „DTB-Showgruppe 2026“. Große Show ab 20 Uhr."
-    },
-    {
       "name": "Berliner Pokalturnen Gerätturnen männlich",
       "ort": "Berlin, Gretel-Bergmann-Sporthalle",
       "von": "2026-12-06",
@@ -736,138 +788,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "INT",
-      "frage": "Wie viele olympische Goldmedaillen gewann der Japaner Mitsuo Tsukahara?",
+      "rubrik": "DTL",
+      "frage": "Welche Mannschaft hat beim Supersamstag den Aufstieg in die 1. Bundesliga geschafft?",
       "antworten": [
-        "Eine",
-        "Drei",
-        "Fünf",
-        "Acht"
+        "MTV Ludwigsburg",
+        "TG Allgäu",
+        "Exquisa Oberbayern",
+        "KTV Koblenz II"
       ],
       "richtig": 2,
-      "erklaerung": "Tsukahara gewann fünfmal Olympia-Gold, dazu eine Silber- und drei Bronzemedaillen. Er ist am 1. Dezember gestorben."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Welches Element wird oft „Mondsalto“ genannt – Tsukahara zeigte es als Erster am Boden und am Reck?",
-      "antworten": [
-        "Ein gehockter Doppelsalto mit ganzer Schraube",
-        "Ein Handstand auf einer Hand",
-        "Ein Salto vorwärts gestreckt",
-        "Eine Riesenfelge mit halber Drehung"
-      ],
-      "richtig": 0,
-      "erklaerung": "Tsukahara turnte als Erster den gehockten Doppelsalto mit ganzer Schraube im ersten Salto. Viele nennen ihn „Mondsalto“ oder einfach „Tsukahara“."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Zum wievielten Mal gewann das Turnteam Nord die Nachwuchsbundesliga?",
-      "antworten": [
-        "Zum ersten Mal",
-        "Zum zweiten Mal",
-        "Zum dritten Mal",
-        "Zum vierten Mal"
-      ],
-      "richtig": 3,
-      "erklaerung": "Es war der vierte Titel – damit ist das Turnteam Nord alleiniger Rekordmeister. Trainer ist Andreas Toba."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Gegen welche Gruppe setzten sich die Berliner RSG-Juniorinnen in der Qualifikation für die Junioren-EM durch?",
-      "antworten": [
-        "Gegen Hamburg",
-        "Gegen Bremen",
-        "Gegen Bayern",
-        "Gegen Sachsen"
-      ],
-      "richtig": 1,
-      "erklaerung": "Berlin gewann die Qualifikation gegen die Gruppe aus Bremen – trotz einiger Geräteverluste bei der Übung mit Bändern."
+      "erklaerung": "Exquisa Oberbayern besiegte den MTV Ludwigsburg mit 37:33 und turnt nächste Saison zum ersten Mal in der 1. Bundesliga."
     },
     {
       "rubrik": "DTL",
-      "frage": "Welches Team wurde Meister der Südstaffel in der 3. Bundesliga und turnt heute in Oberhausen um den Aufstieg?",
+      "frage": "An welchem Gerät fiel im Aufstiegsfinale zwischen Ludwigsburg und Oberbayern die Entscheidung im allerletzten Duell?",
       "antworten": [
-        "TG Allgäu",
-        "TSV Pfuhl",
-        "KTT Oberhausen",
-        "StTV Singen"
-      ],
-      "richtig": 0,
-      "erklaerung": "Die TG Allgäu gewann sieben Wettkämpfe und wurde Südmeister. Beim „Supersamstag“ turnt sie gegen den TV Hösbach-Großostheim um den Aufstieg in die 2. Bundesliga."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Bei welchen Olympischen Spielen gewann Japan mit Tsukahara Gold in der Mannschaft?",
-      "antworten": [
-        "1960, 1964 und 1968",
-        "1968, 1972 und 1976",
-        "1972, 1976 und 1980",
-        "1980, 1984 und 1988"
-      ],
-      "richtig": 1,
-      "erklaerung": "Japan wurde 1968, 1972 und 1976 Mannschafts-Olympiasieger – jedes Mal war Mitsuo Tsukahara dabei."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "In welcher Stadt fanden die Olympischen Spiele 1968 statt?",
-      "antworten": [
-        "Tokio",
-        "München",
-        "Mexiko-Stadt",
-        "Rom"
-      ],
-      "richtig": 2,
-      "erklaerung": "1968 war Olympia in Mexiko-Stadt. Dort gewann Japan mit Tsukahara zum ersten Mal mit ihm Mannschafts-Gold."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Wie beginnt ein Tsukahara-Sprung?",
-      "antworten": [
-        "Mit einem Handstand auf dem Tisch",
-        "Mit einer Drehung auf den Tisch wie bei einem Rondat, danach folgt ein Salto rückwärts",
-        "Mit einem Salto vorwärts vor dem Tisch",
-        "Ganz ohne Sprungbrett"
-      ],
-      "richtig": 1,
-      "erklaerung": "Beim Tsukahara dreht man sich beim Aufsetzen der Hände auf den Tisch – ähnlich wie bei einem Rondat – und fliegt dann mit einem Salto rückwärts zur Landung."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Was ist ein Doppelsalto?",
-      "antworten": [
-        "Zwei Saltos hintereinander mit Zwischenschritt",
-        "Zwei Turner machen gleichzeitig einen Salto",
-        "Zwei Saltos in einem einzigen Sprung, ohne zu landen",
-        "Ein Salto mit doppelt so viel Anlauf"
-      ],
-      "richtig": 2,
-      "erklaerung": "Beim Doppelsalto dreht man sich in einem Sprung zweimal ganz herum, bevor man landet – zum Beispiel gehockt, gebückt oder gestreckt."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Turnpilz in der AK 11/12: Wie viel ist Teil 3 wert, die 4 Kreis-Flanken mit Gegendrehen um 360°?",
-      "antworten": [
-        "1,0 Punkte",
-        "1,6 Punkte",
-        "2,4 Punkte",
-        "3,2 Punkte"
+        "Boden",
+        "Ringe",
+        "Barren",
+        "Reck"
       ],
       "richtig": 3,
-      "erklaerung": "Teil 3 am Pilz ist 3,2 Punkte wert. Wer nicht weit genug gegendreht, bekommt Abzüge: unter 30° klein, unter 60° mittel, unter 90° groß."
+      "erklaerung": "Beim Stand von 33:33 holte der Ukrainer Sviatoslav Shved im letzten Duell am Reck vier Scorepunkte für Oberbayern."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Wie viele Duelle gewann Nationalturner Timo Eder (MTV Ludwigsburg) im Aufstiegsfinale?",
+      "antworten": [
+        "Alle sechs",
+        "Vier",
+        "Drei",
+        "Keins"
+      ],
+      "richtig": 0,
+      "erklaerung": "Timo Eder gewann alle sechs Duelle und holte 20 Scorepunkte – trotzdem verlor Ludwigsburg knapp."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Welcher Verein muss die 3. Bundesliga verlassen, obwohl er 1969 schon in der ersten Bundesliga-Saison dabei war?",
+      "antworten": [
+        "MT Melsungen",
+        "USC München",
+        "TV Eschborn",
+        "KTT Oberhausen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Dem USC München fehlten in der Qualifikation nur 2,25 Punkte. Eschborn und Melsungen holten die zwei Plätze."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Was bedeutet es für die KTV Koblenz II, „erster Nachrücker“ zu sein?",
+      "antworten": [
+        "Sie muss absteigen",
+        "Sie darf aufsteigen, wenn sich ein Team zurückzieht",
+        "Sie ist Deutscher Meister",
+        "Sie turnt nächstes Jahr nicht mehr"
+      ],
+      "richtig": 1,
+      "erklaerung": "Koblenz II gewann den Sudden Death um Platz drei. Zieht sich ein Zweitligist oder ein Aufsteiger zurück, darf Koblenz II in die 2. Bundesliga."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "In welchem Jahr startete die erste Saison der Turn-Bundesliga?",
+      "antworten": [
+        "1949",
+        "1969",
+        "1989",
+        "2009"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Turn-Bundesliga gibt es seit 1969. Der USC München war damals schon dabei und gewann ungeschlagen die Südstaffel."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Bei welchen Olympischen Spielen gewann Marcel Nguyen Silber am Barren?",
+      "antworten": [
+        "2008 in Peking",
+        "2012 in London",
+        "2016 in Rio",
+        "2021 in Tokio"
+      ],
+      "richtig": 1,
+      "erklaerung": "2012 in London holte Marcel Nguyen zweimal Silber: im Mehrkampf und am Barren."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Was ist ein „Sudden Death“ im Ligaturnen?",
+      "antworten": [
+        "Ein Entscheidungsduell, bei dem das erste gewonnene Duell sofort entscheidet",
+        "Ein Sturz vom Reck",
+        "Die letzte Saison eines Turners",
+        "Eine Pause zwischen zwei Geräten"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beim Sudden Death turnen einzelne Turner gegeneinander, bis einer gewinnt. In Oberhausen endete das erste Duell am Sprung 0:0, dann entschied ein 1:0 am Reck."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Welches dieser Geräte gehört NICHT zu den sechs Geräten der Männer?",
+      "antworten": [
+        "Pauschenpferd",
+        "Ringe",
+        "Schwebebalken",
+        "Barren"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der Schwebebalken ist ein Gerät der Frauen. Die Männer turnen Boden, Pauschenpferd, Ringe, Sprung, Barren und Reck."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Welches Element turnst du in der Bodenpflicht AK 11/12 in Teil 6 direkt nach dem Salto vorwärts gehockt und der Sprungrolle?",
+      "antworten": [
+        "Felgrolle",
+        "Kopfkippe",
+        "Endorolle",
+        "Standwaage"
+      ],
+      "richtig": 1,
+      "erklaerung": "Teil 6: Salto vorwärts gehockt, Sprungrolle durch den Hockstand zur Kopfkippe, dann Strecksprung mit ½ Drehung. Die Kopfkippe ist 0,5 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Thomasflanken mit wenig Spreizung",
-    "situation": "Ein Turner der AK 12 beginnt am Turnpilz mit Teil 1: vier Thomasflanken (Spreiz-Kreis-Flanken). Er grätscht die Beine dabei nicht weit genug: Der Spreizwinkel liegt bei etwa 80 Grad. Sonst ist alles sauber.",
-    "frage": "Welcher Fehler wird für den zu kleinen Spreizwinkel abgezogen?",
+    "titel": "Zu lange im Grätschwinkelstütz",
+    "situation": "Ein Turner der AK 11 turnt am Boden Teil 4: Seitspagat, dann Rolle vorwärts durch den Grätschwinkelstütz und Endorolle zum Handstand. Im Grätschwinkelstütz bleibt er etwa zwei Sekunden lang stehen, bevor er in den Handstand hebt.",
+    "frage": "Welcher Fehler wird für den Halt im Grätschwinkelstütz abgezogen?",
     "antworten": [
-      "Kein Abzug",
+      "Kein Abzug – Halten ist erlaubt",
       "Kleiner Fehler (0,1)",
       "Mittlerer Fehler (0,3)",
       "Großer Fehler (0,5)"
     ],
-    "richtig": 2,
-    "erklaerung": "In der Pflicht steht beim Pilz: Spreizwinkel unter 120° ist ein kleiner, unter 90° ein mittlerer und unter 60° ein großer Fehler. 80° liegt unter 90°, also mittlerer Fehler – 0,3."
+    "richtig": 3,
+    "erklaerung": "Der Grätschwinkelstütz wird in dieser Übung nur durchturnt. In der Pflicht steht: Halt im Grätschwinkelstütz bis 1 s ist ein mittlerer Fehler, über 1 s ein großer Fehler. Zwei Sekunden sind über 1 s – also 0,5."
   },
   "lexikon": [
     {
@@ -1141,9 +1193,31 @@
     {
       "begriff": "Doppelsalto",
       "erklaerung": "Zwei ganze Saltos in einem einzigen Sprung, bevor man landet."
+    },
+    {
+      "begriff": "Sudden Death",
+      "erklaerung": "Ein Entscheidungsduell bei Gleichstand: Es wird so lange einzeln geturnt, bis einer gewinnt."
+    },
+    {
+      "begriff": "Nachrücker",
+      "erklaerung": "Eine Mannschaft, die nachträglich aufsteigen darf, wenn ein anderes Team seinen Platz nicht nimmt."
+    },
+    {
+      "begriff": "Kopfkippe",
+      "erklaerung": "Ein Überschlag vorwärts über den Kopf: Man stützt Kopf und Hände auf und kippt mit Schwung in den Stand."
     }
   ],
   "quizGestellt": [
+    "Exquisa Aufstieg 1. Bundesliga 2026",
+    "Aufstiegsfinale letztes Duell Reck Shved",
+    "Timo Eder sechs Duelle 20 Scorepunkte",
+    "USC München Abstieg Gründungsmitglied",
+    "Koblenz II erster Nachrücker",
+    "Turn-Bundesliga erste Saison 1969",
+    "Nguyen Barren-Silber 2012",
+    "Sudden Death Bedeutung",
+    "Schwebebalken kein Männergerät",
+    "Boden Teil 6 Kopfkippe AK 11/12",
     "Tsukahara fünf Olympia-Gold",
     "Mondsalto Tsukahara Doppelsalto Schraube",
     "Turnteam Nord vierter Titel Rekordmeister",
@@ -1433,19 +1507,10 @@
     "Gerätturnen olympisch seit 1896",
     "Halteteil 2 Sekunden",
     "Abzug mittlerer Fehler",
-    "Boden höchstens 80 Sekunden",
-    "Kevric WM-Silber Stufenbarren 2026",
-    "Hashimoto vier Mehrkampftitel",
-    "Trampolin-WM 2026 Ort",
-    "Italien 113 Jahre Pauschenpferd",
-    "Rondat Definition",
-    "Pflicht AK 11/12 Höchstwert 11,0",
-    "Jugendspiele Dakar",
-    "DTL-Tabellenführer Männer 2026",
-    "E-Note Bedeutung",
-    "Anzahl Geräte Männer-Mehrkampf"
+    "Boden höchstens 80 Sekunden"
   ],
   "kampfrichterGestellt": [
+    "Boden Teil 4 Halt Grätschwinkelstütz über 1 s groß AK 11/12",
     "Pilz Thomasflanke Spreizwinkel unter 90° mittel AK 11/12",
     "Barren Rückfallkippe ohne Felgansatz großer Fehler 0,5 AK 11/12",
     "Bonusteil zählt trotz fehlender Standwaage Boden AK 11/12",
