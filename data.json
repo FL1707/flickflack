@@ -1,82 +1,126 @@
 {
-  "aktualisiert": "2026-12-06T05:38:54+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-06",
-  "gruss": "Guten Morgen und schönen Nikolaustag! Beim „Supersamstag“ in Oberhausen hat Exquisa Oberbayern im allerletzten Duell am Reck den ersten Aufstieg in die 1. Bundesliga geschafft. Und heute turnen Berlins Nachwuchsturner beim Pokalturnen in der Gretel-Bergmann-Sporthalle – viel Erfolg!",
-  "quizId": "2026-12-06",
+  "aktualisiert": "2026-12-07T05:41:07+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-07",
+  "gruss": "Guten Morgen und einen guten Start in die neue Woche! Unsere Turnerin der Woche ist Sanne Wevers aus den Niederlanden – sie hat sich nach vielen Jahren auf dem Schwebebalken verabschiedet. Außerdem schauen wir, welche Turn-Shows 2027 nach Berlin kommen. Die Ergebnisse vom Berliner Pokalturnen am Sonntag tragen wir nach, sobald sie veröffentlicht sind.",
+  "quizId": "2026-12-07",
   "zahlDesTages": {
-    "zahl": "24",
-    "text": "Einzelduelle gab es im Aufstiegsfinale zwischen Ludwigsburg und Oberbayern. Erst das 24. und letzte Duell am Reck entschied, wer in die 1. Bundesliga aufsteigt."
+    "zahl": "6",
+    "text": "Minuten ist Sanne Wevers älter als ihre Zwillingsschwester Lieke. Beide turnten für die Niederlande – und beide wurden von ihrem Vater trainiert."
   },
   "turnerDerWoche": {
-    "name": "Félix Dolci",
-    "land": "Kanada · KTV Straubenhardt",
+    "name": "Sanne Wevers",
+    "land": "Niederlande · Topsport Noord Heerenveen",
     "sparte": "Gerätturnen",
-    "text": "Er war mit zwölf Scorepunkten der beste Punktesammler im DTL-Finale und hat Straubenhardt zum vierten Meistertitel in Folge geholfen. Im Sommer war er bei den Commonwealth Games in Glasgow der erfolgreichste Turner.",
+    "text": "Sie war 2016 Olympiasiegerin am Schwebebalken und eine der elegantesten Balkenturnerinnen der Welt. Bei der Heim-WM in Rotterdam hat sie sich jetzt vom Leistungssport verabschiedet – der Weltturnverband hat ihr gerade einen Rückblick gewidmet.",
     "profil": {
-      "geboren": "2002-05-05",
-      "geburtsort": "Saint-Eustache (Québec, Kanada)",
-      "nation": "Kanada",
-      "verein": "KTV Straubenhardt (Bundesliga)",
-      "groesse": "1,66 m",
+      "geboren": "1991-09-17",
+      "geburtsort": "Leeuwarden (Niederlande)",
+      "nation": "Niederlande",
+      "verein": "Topsport Noord Heerenveen",
+      "trainer": "Vincent Wevers (ihr Vater)",
       "sparte": "Gerätturnen",
-      "paradegeraet": "Ringe",
+      "paradegeraet": "Schwebebalken",
       "erfolge": [
-        "Junioren-Weltmeister an den Ringen 2019 in Győr (Ungarn)",
-        "Gold im Mehrkampf und am Boden bei den Panamerikanischen Spielen 2023 in Santiago (Chile)",
-        "Panamerika-Meister im Mehrkampf 2025 in Panama-Stadt",
-        "Gold am Reck bei der Universiade 2025 an Rhein und Ruhr",
-        "Sechs Medaillen bei den Commonwealth Games 2026 in Glasgow: Gold mit der Mannschaft, an den Ringen, am Sprung und am Reck, Silber im Mehrkampf, Bronze am Barren",
-        "Deutscher Mannschaftsmeister 2026 mit der KTV Straubenhardt"
+        "Olympiasiegerin am Schwebebalken 2016 in Rio de Janeiro",
+        "WM-Silber am Schwebebalken 2015 in Glasgow",
+        "Europameisterin am Schwebebalken 2018 in Glasgow und 2023 in Antalya",
+        "EM-Bronze am Stufenbarren 2015 in Montpellier",
+        "EM-Bronze mit der niederländischen Mannschaft 2018 und 2023",
+        "Niederländische Sportlerin des Jahres 2016"
       ],
       "fakten": [
-        "Mit sechs Jahren fing er mit dem Turnen an. Vorher hatten es seine Eltern mit Eishockey und Fußball versucht.",
-        "Er spricht Französisch und Englisch.",
-        "2018 gewann er bei den Olympischen Jugendspielen in Buenos Aires Silber an den Ringen – als erster kanadischer Turner überhaupt holte er dort eine Medaille.",
-        "Sein Mehrkampf-Gold 2023 war das erste für einen kanadischen Turner bei den Panamerikanischen Spielen seit 1963.",
-        "Bei der allerersten Junioren-WM 2019 hatte er im Finale an den Ringen und am Boden die beste Ausführungsnote aller Turner."
+        "Sie hat eine Zwillingsschwester: Lieke Wevers ist sechs Minuten jünger und turnte ebenfalls im Nationalteam.",
+        "Am Schwebebalken gibt es ein Element mit ihrem Namen: eine doppelte Drehung auf einem Bein, bei der das andere Bein die ganze Zeit waagerecht nach vorn gestreckt bleibt.",
+        "2016 wurde sie die erste niederländische Turnerin, die bei Olympia Gold in einer Einzelwertung gewann.",
+        "Bei der Abschlussfeier der Olympischen Spiele in Rio trug sie die Fahne der Niederlande.",
+        "Ihre erste Weltmeisterschaft turnte sie 2007 in Stuttgart."
       ],
       "stationen": [
         {
-          "zeit": "2008",
-          "text": "Erste Schritte im Verein Laval Excellence in Québec"
+          "zeit": "2004",
+          "text": "Erster großer Wettkampf: Junioren-EM in Amsterdam"
         },
         {
-          "zeit": "2017",
-          "text": "Aufnahme in die kanadische Nationalmannschaft"
+          "zeit": "2007",
+          "text": "Erste Weltmeisterschaft in Stuttgart"
         },
         {
-          "zeit": "2018",
-          "text": "Silber an den Ringen bei den Olympischen Jugendspielen in Buenos Aires"
+          "zeit": "2010",
+          "text": "Bei der WM in Rotterdam zeigt sie ihr neues Element – es bekommt ihren Namen"
         },
         {
-          "zeit": "2019",
-          "text": "Junioren-Weltmeister an den Ringen in Győr"
+          "zeit": "2016",
+          "text": "Olympiasiegerin am Schwebebalken in Rio de Janeiro"
         },
         {
-          "zeit": "2024",
-          "text": "Olympische Spiele in Paris, Teilnahme am Mehrkampffinale"
+          "zeit": "2023",
+          "text": "Zweiter Europameistertitel am Balken in Antalya"
         },
         {
           "zeit": "2026",
-          "text": "Sechs Medaillen in Glasgow und Deutscher Meister mit Straubenhardt"
+          "text": "Abschied vom Leistungssport bei der Heim-WM in Rotterdam"
         }
       ],
       "bild": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/2019-06-29_1st_FIG_Artistic_Gymnastics_JWCH_Men%27s_Apparatus_finals_Still_rings_Victory_ceremony_%28Martin_Rulsch%29_33.jpg/500px-2019-06-29_1st_FIG_Artistic_Gymnastics_JWCH_Men%27s_Apparatus_finals_Still_rings_Victory_ceremony_%28Martin_Rulsch%29_33.jpg",
-        "seite": "https://commons.wikimedia.org/wiki/File:2019-06-29_1st_FIG_Artistic_Gymnastics_JWCH_Men%27s_Apparatus_finals_Still_rings_Victory_ceremony_(Martin_Rulsch)_33.jpg",
-        "autor": "Martin Rulsch",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/2015_European_Artistic_Gymnastics_Championships_-_Balance_beam_-_Sanne_Wevers_08.jpg/500px-2015_European_Artistic_Gymnastics_Championships_-_Balance_beam_-_Sanne_Wevers_08.jpg",
+        "seite": "https://commons.wikimedia.org/wiki/File:2015_European_Artistic_Gymnastics_Championships_-_Balance_beam_-_Sanne_Wevers_08.jpg",
+        "autor": "Pierre-Yves Beaudouin",
         "lizenz": "CC BY-SA 4.0",
         "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "hinweis": "Siegerehrung an den Ringen bei der Junioren-WM in Győr, 29. Juni 2019"
+        "hinweis": "Am Schwebebalken bei der EM in Montpellier, 19. April 2015"
       },
       "quellen": [
         "en.wikipedia.org",
-        "commons.wikimedia.org",
-        "deutsche-turnliga.de"
+        "gymnastics.sport",
+        "commons.wikimedia.org"
       ]
     }
   },
   "news": [
+    {
+      "id": "2026-12-07-berlin-shows-2027",
+      "rubrik": "BER",
+      "motiv": "kalender",
+      "datum": "2026-12-07",
+      "titel": "Turn-Shows und Gymnastik: Das kommt 2027 nach Berlin",
+      "teaser": "Im Januar und Februar gibt es in Berlin gleich drei große Turn-Termine zum Zuschauen.",
+      "text": [
+        "Wer gerne zuschaut, sollte sich den 24. Januar 2027 merken: Dann kommt das Feuerwerk der Turnkunst nach Berlin. Die Arena-Show heißt diesmal „hope“ und ist zweimal in der Uber Arena zu sehen – um 14 Uhr und um 19 Uhr. Beim Feuerwerk zeigen Turner und Artisten Akrobatik ohne Wertung, also eine reine Show.",
+        "Vom 19. bis 21. Februar 2027 folgt das Berlin Team Masters im Horst-Korber-Sportzentrum. Dort turnen Gymnastinnen der Rhythmischen Sportgymnastik aus Deutschland und anderen Ländern – im Einzel, in Gruppen und zum Schluss im traditionellen Team-Finale. Es ist schon die sechste Auflage.",
+        "Am 20. Februar zeigen außerdem Vorführgruppen aus Berliner und Brandenburger Vereinen ihre Shows bei den „Bewegungshorizonten“. Neu ist der Ort: der Kuppelsaal im Olympiapark, wo sonst die Gymnastinnen des Bundesstützpunkts trainieren."
+      ],
+      "quelle": "btfb.de"
+    },
+    {
+      "id": "2026-12-06-rsg-nachwuchspokal-bilanz",
+      "rubrik": "NW",
+      "motiv": "rsg",
+      "datum": "2026-12-06",
+      "titel": "Keine Spur von schüchtern: Der RSG-Nachwuchspokal soll bleiben",
+      "teaser": "Nach der Premiere in Berlin zieht die Deutsche Turnliga eine positive Bilanz – alle fünf Teams wollen 2027 wieder antreten.",
+      "text": [
+        "Beim DTL-Finale in Berlin gab es Ende November zum ersten Mal den Nachwuchspokal in der Rhythmischen Sportgymnastik. Dort turnten Mannschaften mit Gymnastinnen der Altersklassen 11 und 12. Den Pokal gewann das Team Schwaben vor dem Nachwuchsteam Berlin.",
+        "Warum gibt es den neuen Wettkampf? In den RSG-Bundesligen darf man erst ab 13 Jahren mitturnen. Für die AK 11 und 12 fehlte deshalb ein Mannschaftswettkampf. Die Leiterin der RSG-Liga, Birgit Beiße, war begeistert, wie mutig die Mädchen auf der großen Fläche auftraten.",
+        "Eine wichtige Regel: Bei acht Übungen mussten mindestens sechs verschiedene Gymnastinnen eingesetzt werden. So sammeln viele Mädchen Wettkampferfahrung – und lernen, nicht nur für sich, sondern für ihr Team zu turnen.",
+        "Alle fünf Mannschaften wollen 2027 wieder dabei sein. Einen Wunsch hat die Liga noch: mehr Zuschauer in der Halle. Denn Applaus von der Tribüne kann kein Livestream ersetzen."
+      ],
+      "quelle": "deutsche-turnliga.de"
+    },
+    {
+      "id": "2026-12-05-rendezvous-berlin-gruppen",
+      "rubrik": "BER",
+      "motiv": "team",
+      "datum": "2026-12-05",
+      "titel": "Showbühne in Rodalben: Drei Gruppen aus Berlin und Brandenburg dabei",
+      "teaser": "Beim Bundesfinale „Rendezvous der Besten“ zeigten die besten Showgruppen Deutschlands ihre Vorführungen.",
+      "text": [
+        "Am Samstag war in Rodalben in der Pfalz das Bundesfinale „Rendezvous der Besten“. Das ist der wichtigste Show-Wettbewerb im Deutschen Turner-Bund. Über 30 Gruppen mit rund 900 Turnerinnen, Turnern, Tänzerinnen und Akrobaten waren dabei. Sie zeigten Vorführungen mit Turnen, Tanz, Akrobatik, Rope-Skipping oder Trampolin – jede mit einer eigenen Geschichte.",
+        "Berlin und Brandenburg wurden von drei Gruppen vertreten: Reverse vom SC Siemensstadt, Floatix vom TSV Tempelhof-Mariendorf und dem Showteam des TSV Falkensee.",
+        "Beim Rendezvous gibt es keine Plätze wie bei einem normalen Wettkampf. Die Gruppen bekommen Punkte (höchstens 100) und daraus ein Prädikat, zum Beispiel „sehr gut“ oder „hervorragend“. Neu war in diesem Jahr: Sechs speziell geschulte Wertungsrichter und eine prominente Person bewerteten die Shows, und Ideen und Kreativität zählten mehr als früher.",
+        "Am Abend wurden die herausragendsten Vorführungen noch einmal in einer großen Show gezeigt. Eine vollständige Ergebnisliste haben DTB und BTFB noch nicht veröffentlicht – wir tragen sie nach."
+      ],
+      "quelle": "dtb.de, btfb.de, Osthessen News"
+    },
     {
       "id": "2026-12-05-exquisa-aufstieg",
       "rubrik": "DTL",
@@ -106,21 +150,6 @@
         "Für München ist das ein trauriger Abschied: Der Verein war 1969 schon bei der allerersten Saison der Turn-Bundesliga dabei. Jetzt turnt er wieder auf Landesebene."
       ],
       "quelle": "deutsche-turnliga.de"
-    },
-    {
-      "id": "2026-12-01-pokalturnen-berlin",
-      "rubrik": "BER",
-      "motiv": "pferd",
-      "datum": "2026-12-06",
-      "titel": "Pokale zum Nikolaus: Berliner Pokalturnen am Sonntag",
-      "teaser": "Am 6. Dezember turnen Berlins Gerätturner in der Gretel-Bergmann-Sporthalle um Pokale – vier aus sechs Geräten zählen.",
-      "text": [
-        "Am Nikolaustag, dem 6. Dezember, veranstaltet der Berliner Turn- und Freizeitsport-Bund (BTFB) das Pokalturnen der Gerätturner. Geturnt wird in der Gretel-Bergmann-Sporthalle in Berlin-Wilmersdorf. Mitmachen dürfen Turner aus allen Berliner Vereinen.",
-        "Es gibt sieben Wettkampfklassen, sortiert nach Jahrgängen. Die Jüngeren turnen Übungen aus den P-Stufen, die Älteren aus dem LK-Programm. Das Besondere: Jeder Turner zeigt sich an sechs Geräten, aber in die Wertung kommen nur seine vier besten. So kann man ein Gerät, das noch nicht so gut klappt, ausgleichen.",
-        "Die Kaderturner aus dem Berliner Landeskader dürfen diesmal nicht starten – das Pokalturnen ist für alle anderen Vereinsturner gedacht. Die besten drei jeder Wettkampfklasse bekommen einen Pokal, und jeder Turner erhält eine Urkunde.",
-        "Gewertet wird nach dem Code de Pointage und den Regeln des Deutschen Turner-Bundes. Den genauen Zeitplan bekommen die Vereine vorher vom Verband."
-      ],
-      "quelle": "btfb.de"
     },
     {
       "id": "2026-12-03-turnier-der-meister-50",
@@ -196,20 +225,6 @@
       "quelle": "World Gymnastics (gymnastics.sport), en.wikipedia.org"
     },
     {
-      "id": "2026-12-01-european-sports",
-      "rubrik": "INT",
-      "motiv": "team",
-      "datum": "2026-12-01",
-      "titel": "13 Sportverbände tun sich zusammen – ein Turner ist Chef",
-      "teaser": "In Baku haben 13 europäische Sportverbände die Gruppe „European Sports“ gegründet – Präsident ist Farid Gayibov vom Europäischen Turnverband.",
-      "text": [
-        "Am 1. Dezember haben sich in Baku, der Hauptstadt von Aserbaidschan, 13 europäische Sportverbände zusammengetan. Ihre neue Gruppe heißt „European Sports“. Viele Vertreter waren per Video aus ganz Europa zugeschaltet.",
-        "Dabei sind neben dem Turnen zum Beispiel Schwimmen, Judo, Gewichtheben, Badminton, Triathlon, Bogenschießen, Tischtennis und Radsport. Die Verbände wollen enger zusammenarbeiten, sich Tipps geben und gemeinsam ihre Sportarten weiterentwickeln.",
-        "Zum Präsidenten wurde Farid Gayibov gewählt. Er ist Präsident des Europäischen Turnverbands, der zum Beispiel die Turn-Europameisterschaften veranstaltet."
-      ],
-      "quelle": "European Gymnastics"
-    },
-    {
       "id": "2026-12-01-european-club-cup-runde1",
       "rubrik": "INT",
       "motiv": "zahlen",
@@ -222,36 +237,6 @@
         "Die zweite Runde wird bis Sonntag, 6. Dezember, aufgenommen. Ende Januar 2027 treffen sich die vier besten Vereine dann zum Online-Finale."
       ],
       "quelle": "European Gymnastics"
-    },
-    {
-      "id": "2026-12-05-toba-nachwuchstrainer",
-      "rubrik": "NW",
-      "motiv": "team",
-      "datum": "2026-11-28",
-      "titel": "Vom Turner zum Trainer: Andreas Toba jubelt mit dem Nachwuchs",
-      "teaser": "Der frühere Nationalturner hat mit dem Turnteam Nord die Nachwuchsbundesliga gewonnen – als Trainer.",
-      "text": [
-        "Andreas Toba war viermal bei Olympischen Spielen dabei. Heute steht er als Trainer in der Halle: Seit Juni 2025 trainiert er am Bundesstützpunkt in Hannover junge Turner. Beim DTL-Finale in Heidelberg gewann sein Turnteam Nord die Nachwuchsbundesliga.",
-        "Es war ganz knapp: Mit 211,50 zu 210,55 Punkten setzte sich Nord gegen das Turn Team Bayern durch. Erst am letzten Gerät kam die Wende. Es ist der vierte Titel für Nord – kein anderes Team hat die Nachwuchsbundesliga so oft gewonnen.",
-        "Toba lobt vor allem den Zusammenhalt seiner Mannschaft. Nicht alle Übungen hätten geklappt, aber die Jungs hätten sich am Ende zusammengerissen. „Dafür, dass sie noch so jung sind, haben sie das wirklich richtig gut gemacht“, sagte er.",
-        "Gefeiert wurde ganz einfach: Auf der Heimfahrt sollte die Musik im Auto lauter gedreht werden. Für Toba war es ein besonderer Tag – nur eine Woche nach seinem letzten Wettkampf als Bundesliga-Turner."
-      ],
-      "quelle": "deutsche-turnliga.de"
-    },
-    {
-      "id": "2026-11-28-berlin-rsg-gruppe-jem",
-      "rubrik": "BER",
-      "motiv": "rsg",
-      "datum": "2026-11-28",
-      "titel": "Berliner RSG-Gruppe fährt zur Junioren-EM",
-      "teaser": "Beim großen RSG-Tag in Berlin gab es gleich drei Erfolge für Berliner Gymnastinnen.",
-      "text": [
-        "Am 28. November war im Berliner Horst-Korber-Sportzentrum ein ganzer Tag Rhythmische Sportgymnastik. Neben dem DTL-Finale gab es zwei weitere Wettkämpfe – und Berlin war überall vorne mit dabei.",
-        "Die Berliner Juniorinnen-Gruppe turnte gegen eine Gruppe aus Bremen um einen Startplatz bei der Junioren-Europameisterschaft. Die erste Übung mit Bällen lief super. Bei der Übung mit Bändern fielen einige Geräte herunter, und es wurde spannend. Am Ende reichte es trotzdem: Die Berlinerinnen vertreten Deutschland 2027 bei der Junioren-EM in Pamplona (Spanien).",
-        "Beim ersten DTL-Nachwuchspokal holte das junge Team Berlin Platz zwei hinter dem Team Schwaben. Ein zweites Berliner Team kam auf Platz vier.",
-        "Und das neue Team Berlin gewann im Kleinen Finale der Bundesliga mit 26:0 gegen Nürnberg Bronze. Alle vier Handgerät-Wertungen gingen an Berlin. Der BTFB nennt Berlin deshalb eine „RSG-Hochburg“."
-      ],
-      "quelle": "btfb.de"
     }
   ],
   "wettkaempfe": [
@@ -670,14 +655,6 @@
   },
   "termine": [
     {
-      "name": "Berliner Pokalturnen Gerätturnen männlich",
-      "ort": "Berlin, Gretel-Bergmann-Sporthalle",
-      "von": "2026-12-06",
-      "ebene": "berlin",
-      "sparte": "Turnen",
-      "info": "Sieben Wettkampfklassen nach Jahrgängen, vier aus sechs Geräten kommen in die Wertung. Landeskaderturner sind nicht startberechtigt."
-    },
-    {
       "name": "Berliner Landeskadernominierungstest Gerätturnen männlich",
       "ort": "Berlin, Sportforum Hohenschönhausen",
       "von": "2026-12-11",
@@ -694,12 +671,37 @@
       "info": "Der DTB stellt die überarbeiteten Pflichtübungen P1 bis P9 online vor (für Trainer und Kampfrichter)."
     },
     {
+      "name": "Feuerwerk der Turnkunst – Show „hope“",
+      "ort": "Berlin, Uber Arena",
+      "von": "2027-01-24",
+      "ebene": "berlin",
+      "sparte": "Turnen",
+      "info": "Turn- und Akrobatik-Show ohne Wertung, zwei Vorstellungen um 14 und 19 Uhr."
+    },
+    {
       "name": "European Club Cup Turner – Online-Finale (Final 4)",
       "von": "2027-01-28",
       "bis": "2027-01-31",
       "ebene": "international",
       "sparte": "Turnen",
       "info": "Die vier besten Vereine turnen online gegeneinander, bewertet wird per Video. Laut Europäischem Turnverband."
+    },
+    {
+      "name": "Berlin Team Masters",
+      "ort": "Berlin, Horst-Korber-Sportzentrum",
+      "von": "2027-02-19",
+      "bis": "2027-02-21",
+      "ebene": "berlin",
+      "sparte": "RSG",
+      "info": "Internationales Turnier der Rhythmischen Sportgymnastik mit Einzel, Gruppen und Team-Finale (6. Auflage)."
+    },
+    {
+      "name": "Bewegungshorizonte – Shows Berliner Vereine",
+      "ort": "Berlin, Kuppelsaal im Olympiapark",
+      "von": "2027-02-20",
+      "ebene": "berlin",
+      "sparte": "Turnen",
+      "info": "Vorführgruppen aus Vereinen des BTFB und des Märkischen Turnerbundes zeigen ihre Shows."
     },
     {
       "name": "Turnier der Meister (Weltcup)",
@@ -788,138 +790,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "DTL",
-      "frage": "Welche Mannschaft hat beim Supersamstag den Aufstieg in die 1. Bundesliga geschafft?",
+      "rubrik": "NW",
+      "frage": "Ab welchem Alter darf man in den RSG-Bundesligen mitturnen?",
       "antworten": [
-        "MTV Ludwigsburg",
-        "TG Allgäu",
-        "Exquisa Oberbayern",
-        "KTV Koblenz II"
+        "Ab 11 Jahren",
+        "Ab 12 Jahren",
+        "Ab 13 Jahren",
+        "Ab 16 Jahren"
       ],
       "richtig": 2,
-      "erklaerung": "Exquisa Oberbayern besiegte den MTV Ludwigsburg mit 37:33 und turnt nächste Saison zum ersten Mal in der 1. Bundesliga."
+      "erklaerung": "Das Mindestalter wurde auf 13 Jahre angehoben. Für die AK 11 und 12 gibt es deshalb jetzt den Nachwuchspokal."
     },
     {
-      "rubrik": "DTL",
-      "frage": "An welchem Gerät fiel im Aufstiegsfinale zwischen Ludwigsburg und Oberbayern die Entscheidung im allerletzten Duell?",
+      "rubrik": "RSG",
+      "frage": "Beim RSG-Nachwuchspokal gab es acht Übungen. Wie viele Gymnastinnen musste ein Team mindestens einsetzen?",
       "antworten": [
-        "Boden",
-        "Ringe",
-        "Barren",
-        "Reck"
+        "Zwei",
+        "Vier",
+        "Sechs",
+        "Acht"
+      ],
+      "richtig": 2,
+      "erklaerung": "Mindestens sechs Gymnastinnen mussten turnen. So sollen möglichst viele Mädchen Wettkampferfahrung sammeln."
+    },
+    {
+      "rubrik": "BER",
+      "frage": "Was bekommen die Gruppen beim „Rendezvous der Besten“ statt Platzierungen?",
+      "antworten": [
+        "Medaillen nach Alter",
+        "Prädikate wie „sehr gut“ oder „hervorragend“",
+        "Nur eine Urkunde ohne Wertung",
+        "Sterne von eins bis fünf"
+      ],
+      "richtig": 1,
+      "erklaerung": "Beim Rendezvous gibt es keine Plätze. Aus höchstens 100 Punkten wird ein Prädikat – „hervorragend“ ist das beste."
+    },
+    {
+      "rubrik": "BER",
+      "frage": "Wo ist das Feuerwerk der Turnkunst am 24. Januar 2027 in Berlin zu sehen?",
+      "antworten": [
+        "Max-Schmeling-Halle",
+        "Olympiastadion",
+        "Horst-Korber-Sportzentrum",
+        "Uber Arena"
       ],
       "richtig": 3,
-      "erklaerung": "Beim Stand von 33:33 holte der Ukrainer Sviatoslav Shved im letzten Duell am Reck vier Scorepunkte für Oberbayern."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Wie viele Duelle gewann Nationalturner Timo Eder (MTV Ludwigsburg) im Aufstiegsfinale?",
-      "antworten": [
-        "Alle sechs",
-        "Vier",
-        "Drei",
-        "Keins"
-      ],
-      "richtig": 0,
-      "erklaerung": "Timo Eder gewann alle sechs Duelle und holte 20 Scorepunkte – trotzdem verlor Ludwigsburg knapp."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Welcher Verein muss die 3. Bundesliga verlassen, obwohl er 1969 schon in der ersten Bundesliga-Saison dabei war?",
-      "antworten": [
-        "MT Melsungen",
-        "USC München",
-        "TV Eschborn",
-        "KTT Oberhausen"
-      ],
-      "richtig": 1,
-      "erklaerung": "Dem USC München fehlten in der Qualifikation nur 2,25 Punkte. Eschborn und Melsungen holten die zwei Plätze."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Was bedeutet es für die KTV Koblenz II, „erster Nachrücker“ zu sein?",
-      "antworten": [
-        "Sie muss absteigen",
-        "Sie darf aufsteigen, wenn sich ein Team zurückzieht",
-        "Sie ist Deutscher Meister",
-        "Sie turnt nächstes Jahr nicht mehr"
-      ],
-      "richtig": 1,
-      "erklaerung": "Koblenz II gewann den Sudden Death um Platz drei. Zieht sich ein Zweitligist oder ein Aufsteiger zurück, darf Koblenz II in die 2. Bundesliga."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "In welchem Jahr startete die erste Saison der Turn-Bundesliga?",
-      "antworten": [
-        "1949",
-        "1969",
-        "1989",
-        "2009"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die Turn-Bundesliga gibt es seit 1969. Der USC München war damals schon dabei und gewann ungeschlagen die Südstaffel."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Bei welchen Olympischen Spielen gewann Marcel Nguyen Silber am Barren?",
-      "antworten": [
-        "2008 in Peking",
-        "2012 in London",
-        "2016 in Rio",
-        "2021 in Tokio"
-      ],
-      "richtig": 1,
-      "erklaerung": "2012 in London holte Marcel Nguyen zweimal Silber: im Mehrkampf und am Barren."
-    },
-    {
-      "rubrik": "DTL",
-      "frage": "Was ist ein „Sudden Death“ im Ligaturnen?",
-      "antworten": [
-        "Ein Entscheidungsduell, bei dem das erste gewonnene Duell sofort entscheidet",
-        "Ein Sturz vom Reck",
-        "Die letzte Saison eines Turners",
-        "Eine Pause zwischen zwei Geräten"
-      ],
-      "richtig": 0,
-      "erklaerung": "Beim Sudden Death turnen einzelne Turner gegeneinander, bis einer gewinnt. In Oberhausen endete das erste Duell am Sprung 0:0, dann entschied ein 1:0 am Reck."
+      "erklaerung": "Die Show „hope“ kommt zweimal in die Uber Arena – um 14 und um 19 Uhr."
     },
     {
       "rubrik": "INT",
-      "frage": "Welches dieser Geräte gehört NICHT zu den sechs Geräten der Männer?",
+      "frage": "Nach Sanne Wevers ist ein Element am Schwebebalken benannt. Was ist das?",
       "antworten": [
-        "Pauschenpferd",
-        "Ringe",
-        "Schwebebalken",
-        "Barren"
+        "Eine doppelte Drehung auf einem Bein, das andere Bein waagerecht vorn",
+        "Ein Salto rückwärts mit ganzer Schraube",
+        "Ein Handstand mit Spagat",
+        "Ein Abgang mit Doppelsalto"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der „Wevers“ ist eine Doppeldrehung auf einem Bein. Das freie Bein bleibt die ganze Zeit waagerecht nach vorn gestreckt. Sie zeigte es 2010 bei der WM in Rotterdam."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Sanne Wevers holte 2016 das erste Olympia-Gold für niederländische Turnerinnen seit 1928. Worin hatten die Niederländerinnen 1928 in Amsterdam gewonnen?",
+      "antworten": [
+        "Am Schwebebalken",
+        "In der Mannschaftswertung",
+        "Am Boden",
+        "Im Mehrkampf"
+      ],
+      "richtig": 1,
+      "erklaerung": "1928 gab es bei Olympia zum ersten Mal Turnen für Frauen – und die niederländische Mannschaft gewann Gold. 88 Jahre später holte Wevers am Balken das nächste Gold."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Wo wurde Pauline Schäfer 2017 Weltmeisterin am Schwebebalken?",
+      "antworten": [
+        "Montreal",
+        "Stuttgart",
+        "Doha",
+        "Glasgow"
+      ],
+      "richtig": 0,
+      "erklaerung": "Pauline Schäfer gewann 2017 in Montreal (Kanada) WM-Gold am Schwebebalken. Auch nach ihr ist ein Balken-Element benannt."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Was bewertet die E-Note?",
+      "antworten": [
+        "Wie schwer die Übung ist",
+        "Wie gut und sauber die Übung ausgeführt wird",
+        "Wie laut das Publikum klatscht",
+        "Wie lange die Übung dauert"
+      ],
+      "richtig": 1,
+      "erklaerung": "E steht für Ausführung (englisch: Execution). Die E-Note startet bei 10 Punkten, für jeden Fehler gibt es Abzüge. Die Schwierigkeit zählt in der D-Note."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Wie hoch ist der Schwebebalken bei internationalen Wettkämpfen, vom Boden gemessen?",
+      "antworten": [
+        "80 cm",
+        "1,00 m",
+        "1,25 m",
+        "1,50 m"
       ],
       "richtig": 2,
-      "erklaerung": "Der Schwebebalken ist ein Gerät der Frauen. Die Männer turnen Boden, Pauschenpferd, Ringe, Sprung, Barren und Reck."
+      "erklaerung": "Der Balken ist 1,25 m hoch, 5 m lang und nur 10 cm breit."
     },
     {
       "rubrik": "NW",
-      "frage": "Welches Element turnst du in der Bodenpflicht AK 11/12 in Teil 6 direkt nach dem Salto vorwärts gehockt und der Sprungrolle?",
+      "frage": "DTB-Pflicht AK 11/12: Wie hoch ist der Mattenaufbau beim 1. Sprung (Überschlag) und beim Rondatsprung?",
       "antworten": [
-        "Felgrolle",
-        "Kopfkippe",
-        "Endorolle",
-        "Standwaage"
+        "0,50 m",
+        "1,00 m",
+        "1,20 m",
+        "1,35 m"
       ],
       "richtig": 1,
-      "erklaerung": "Teil 6: Salto vorwärts gehockt, Sprungrolle durch den Hockstand zur Kopfkippe, dann Strecksprung mit ½ Drehung. Die Kopfkippe ist 0,5 Punkte wert."
+      "erklaerung": "Der Mattenaufbau ist 6,00 × 2,00 × 1,00 m groß – also 1 m hoch. Der Sprungtisch für den Überschlag ist 1,20 m hoch."
     }
   ],
   "kampfrichter": {
-    "titel": "Zu lange im Grätschwinkelstütz",
-    "situation": "Ein Turner der AK 11 turnt am Boden Teil 4: Seitspagat, dann Rolle vorwärts durch den Grätschwinkelstütz und Endorolle zum Handstand. Im Grätschwinkelstütz bleibt er etwa zwei Sekunden lang stehen, bevor er in den Handstand hebt.",
-    "frage": "Welcher Fehler wird für den Halt im Grätschwinkelstütz abgezogen?",
+    "titel": "Zu wenig gegengedreht am Pilz",
+    "situation": "Ein Turner der AK 12 turnt am Pilz Teil 3: vier Kreis-Flanken mit Gegendrehen um 360°. Bei den Kreis-Flanken dreht er insgesamt nicht ganz herum – es fehlen etwa 45° bis zur vollen Gegendrehung.",
+    "frage": "Welcher Fehler wird für die fehlende Gegendrehung abgezogen?",
     "antworten": [
-      "Kein Abzug – Halten ist erlaubt",
+      "Kein Abzug",
       "Kleiner Fehler (0,1)",
       "Mittlerer Fehler (0,3)",
       "Großer Fehler (0,5)"
     ],
-    "richtig": 3,
-    "erklaerung": "Der Grätschwinkelstütz wird in dieser Übung nur durchturnt. In der Pflicht steht: Halt im Grätschwinkelstütz bis 1 s ist ein mittlerer Fehler, über 1 s ein großer Fehler. Zwei Sekunden sind über 1 s – also 0,5."
+    "richtig": 2,
+    "erklaerung": "In der Pflicht steht: fehlende Gegendrehung unter 30° ist ein kleiner, unter 60° ein mittlerer und unter 90° ein großer Fehler. 45° liegen zwischen 30° und 60° – also mittlerer Fehler, 0,3."
   },
   "lexikon": [
     {
@@ -1205,9 +1207,27 @@
     {
       "begriff": "Kopfkippe",
       "erklaerung": "Ein Überschlag vorwärts über den Kopf: Man stützt Kopf und Hände auf und kippt mit Schwung in den Stand."
+    },
+    {
+      "begriff": "Prädikat",
+      "erklaerung": "Eine Bewertung in Worten statt eines Platzes, zum Beispiel „sehr gut“ oder „hervorragend“."
+    },
+    {
+      "begriff": "Mindestalter",
+      "erklaerung": "Das Alter, das man mindestens haben muss, um bei einem Wettkampf oder in einer Liga starten zu dürfen."
     }
   ],
   "quizGestellt": [
+    "RSG-Liga Mindestalter 13",
+    "Nachwuchspokal mindestens sechs Gymnastinnen",
+    "Rendezvous Prädikate statt Plätze",
+    "Feuerwerk der Turnkunst Uber Arena 2027",
+    "Wevers Element Balken Doppeldrehung",
+    "Niederlande Mannschaftsgold 1928 Amsterdam",
+    "Schäfer WM-Gold 2017 Montreal",
+    "E-Note Bedeutung",
+    "Schwebebalken Höhe 1,25 m",
+    "Sprung Mattenaufbau 1,00 m AK 11/12",
     "Exquisa Aufstieg 1. Bundesliga 2026",
     "Aufstiegsfinale letztes Duell Reck Shved",
     "Timo Eder sechs Duelle 20 Scorepunkte",
@@ -1497,19 +1517,10 @@
     "Hambüchen Reck Gold 2016",
     "Anzahl Geräte Frauen-Mehrkampf",
     "Mehrkampf Bedeutung",
-    "Standbonus 0,20 AK 11/12",
-    "Kevric Sportlerin des Monats",
-    "Gander Chiasso Dritter Männer",
-    "Jugendspiele Dakar Ort",
-    "Trampolin Frauen Doppel-Mini Platz",
-    "Tabellenführer Männer-Bundesliga",
-    "Turnvater Jahn 1811",
-    "Gerätturnen olympisch seit 1896",
-    "Halteteil 2 Sekunden",
-    "Abzug mittlerer Fehler",
-    "Boden höchstens 80 Sekunden"
+    "Standbonus 0,20 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Pilz Teil 3 Gegendrehung 45° fehlt mittel AK 11/12",
     "Boden Teil 4 Halt Grätschwinkelstütz über 1 s groß AK 11/12",
     "Pilz Thomasflanke Spreizwinkel unter 90° mittel AK 11/12",
     "Barren Rückfallkippe ohne Felgansatz großer Fehler 0,5 AK 11/12",
