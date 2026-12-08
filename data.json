@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-07T05:41:07+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-07",
-  "gruss": "Guten Morgen und einen guten Start in die neue Woche! Unsere Turnerin der Woche ist Sanne Wevers aus den Niederlanden – sie hat sich nach vielen Jahren auf dem Schwebebalken verabschiedet. Außerdem schauen wir, welche Turn-Shows 2027 nach Berlin kommen. Die Ergebnisse vom Berliner Pokalturnen am Sonntag tragen wir nach, sobald sie veröffentlicht sind.",
-  "quizId": "2026-12-07",
+  "aktualisiert": "2026-12-08T05:38:19+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-08",
+  "gruss": "Guten Morgen! Heute stellen wir euch Luigi vor – das Maskottchen des Europäischen Turnverbands kann einen Preis gewinnen. Außerdem steht fest, wann die Berliner Showgruppen 2027 bei „It’s Showtime“ auftreten. Und am Freitag und Samstag geht es für viele Berliner Turner beim Landeskadertest um wichtige Punkte – viel Erfolg!",
+  "quizId": "2026-12-08",
   "zahlDesTages": {
-    "zahl": "6",
-    "text": "Minuten ist Sanne Wevers älter als ihre Zwillingsschwester Lieke. Beide turnten für die Niederlande – und beide wurden von ihrem Vater trainiert."
+    "zahl": "4",
+    "text": "Minuten darf die Musik bei „It’s Showtime“ 2027 in Berlin höchstens dauern. Das ist eine der neuen Regeln für den Show-Wettbewerb."
   },
   "turnerDerWoche": {
     "name": "Sanne Wevers",
@@ -90,6 +90,20 @@
         "Am 20. Februar zeigen außerdem Vorführgruppen aus Berliner und Brandenburger Vereinen ihre Shows bei den „Bewegungshorizonten“. Neu ist der Ort: der Kuppelsaal im Olympiapark, wo sonst die Gymnastinnen des Bundesstützpunkts trainieren."
       ],
       "quelle": "btfb.de"
+    },
+    {
+      "id": "2026-12-07-luigi-maskottchen",
+      "rubrik": "INT",
+      "motiv": "medaille",
+      "datum": "2026-12-07",
+      "titel": "Daumen drücken für Luigi: Turn-Maskottchen im Finale",
+      "teaser": "Luigi, das Maskottchen des Europäischen Turnverbands, ist für einen Preis für die besten Maskottchen nominiert.",
+      "text": [
+        "Bei großen Turn-Wettkämpfen in Europa ist er oft dabei: Luigi, das Maskottchen des Europäischen Turnverbands. Er tanzt mit den Fans, jubelt den Turnerinnen und Turnern zu und sorgt in der Halle für gute Laune.",
+        "Jetzt ist Luigi selbst im Finale – und zwar bei den „Mascot Awards 2026“. Das ist ein Wettbewerb, bei dem die beliebtesten Maskottchen ausgezeichnet werden. Veranstalter ist eine „Ruhmeshalle der Maskottchen“ in den USA. Der Hauptpreis heißt „Golden Reggy“.",
+        "Ob Luigi gewinnt, entscheiden auch die Fans: Bis zum 20. Dezember kann man online abstimmen, sogar zweimal am Tag. Frag am besten deine Eltern, ob ihr gemeinsam mitmachen wollt."
+      ],
+      "quelle": "European Gymnastics"
     },
     {
       "id": "2026-12-06-rsg-nachwuchspokal-bilanz",
@@ -225,18 +239,18 @@
       "quelle": "World Gymnastics (gymnastics.sport), en.wikipedia.org"
     },
     {
-      "id": "2026-12-01-european-club-cup-runde1",
-      "rubrik": "INT",
-      "motiv": "zahlen",
-      "datum": "2026-12-01",
-      "titel": "Turnen per Handy: Erste Runde im European Club Cup",
-      "teaser": "Neun Vereine aus sechs Ländern haben ihre Übungen zu Hause gefilmt – die Kampfrichter werteten am Bildschirm.",
+      "id": "2026-11-19-its-showtime-2027",
+      "rubrik": "BER",
+      "motiv": "team",
+      "datum": "2026-11-19",
+      "titel": "It’s Showtime 2027: Termin und neue Regeln stehen fest",
+      "teaser": "Am 11. April 2027 treten Berliner Show- und Tanzgruppen im Kuppelsaal im Olympiapark gegeneinander an.",
       "text": [
-        "Der Europäische Turnverband probiert etwas Neues aus: den European Club Cup für Turner. Die Vereine reisen nicht an, sondern filmen ihre Übungen in der eigenen Halle mit dem Handy. Ein internationales Kampfgericht bewertet dann die Videos.",
-        "In der ersten Runde machten neun Vereine aus Frankreich, Island, Italien, Norwegen, Schweden und Großbritannien mit. Zusammen zeigten sie 54 Übungen. Die höchste Note gab es am Sprung: 14,375 Punkte für einen Turner aus Italien.",
-        "Die zweite Runde wird bis Sonntag, 6. Dezember, aufgenommen. Ende Januar 2027 treffen sich die vier besten Vereine dann zum Online-Finale."
+        "Nicht nur bei Pflicht und Kür wird geturnt: Beim Wettbewerb „It’s Showtime“ zeigen Berliner Gruppen Shows mit Tanz, Akrobatik, Kostümen und Geschichten. Der Berliner Turn- und Freizeitsport-Bund hat jetzt den Termin für 2027 bekannt gegeben: Sonntag, 11. April, im Kuppelsaal im Olympiapark.",
+        "Den Termin zu finden war diesmal schwierig, weil die Osterferien und ein frühes Bundesfinale dazwischen lagen. Am selben Tag werden auch die Berliner Sieger bei den „Tuju-Stars“ und beim „Rendezvous der Besten“ ermittelt – das ist der Wettbewerb, dessen Bundesfinale gerade in Rodalben stattfand.",
+        "Neu sind ein paar Regeln: Es gibt nur noch zwei Kategorien, „Show & Dance“ mit Akrobatik und „Dance Fusion“ für Tanzgruppen aller Altersklassen. Die Musik darf höchstens vier Minuten lang sein, und eine Gruppe braucht mindestens vier Leute. So müssen Gruppen nicht mehr allein in ihrer Kategorie antreten."
       ],
-      "quelle": "European Gymnastics"
+      "quelle": "btfb.de"
     }
   ],
   "wettkaempfe": [
@@ -664,6 +678,13 @@
       "info": "Freitag Technische Grundlagen (AK 9–17), Samstag Athletische Tests (AK 5–18)."
     },
     {
+      "name": "Felsing-Pokal (Qualifikation Doppel-Mini-Trampolin)",
+      "von": "2026-12-12",
+      "ebene": "national",
+      "sparte": "Trampolin",
+      "info": "Laut DTB-Terminkalender ein angemeldeter Qualifikationswettkampf im Doppel-Mini-Trampolin."
+    },
+    {
       "name": "Online-Vorstellung der neuen P-Stufen Gerätturnen weiblich",
       "von": "2027-01-23",
       "ebene": "national",
@@ -720,6 +741,14 @@
       "ebene": "national",
       "sparte": "Trampolin",
       "info": "Laut Terminkalender des DTB. Am 7. März folgt der Deutschland-Pokal im Tumbling und Doppel-Mini-Trampolin."
+    },
+    {
+      "name": "It’s Showtime, Tuju-Stars und Rendezvous der Besten (Landesfinale)",
+      "ort": "Berlin, Kuppelsaal im Olympiapark",
+      "von": "2027-04-11",
+      "ebene": "berlin",
+      "sparte": "Turnen",
+      "info": "Show-Wettbewerb für Berliner Gruppen, laut BTFB mit neuen Kategorien „Show & Dance“ und „Dance Fusion“."
     },
     {
       "name": "Europameisterschaften Gerätturnen",
@@ -790,138 +819,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "NW",
-      "frage": "Ab welchem Alter darf man in den RSG-Bundesligen mitturnen?",
+      "rubrik": "INT",
+      "frage": "Wer ist Luigi, der gerade bei den „Mascot Awards 2026“ im Finale steht?",
       "antworten": [
-        "Ab 11 Jahren",
-        "Ab 12 Jahren",
-        "Ab 13 Jahren",
-        "Ab 16 Jahren"
-      ],
-      "richtig": 2,
-      "erklaerung": "Das Mindestalter wurde auf 13 Jahre angehoben. Für die AK 11 und 12 gibt es deshalb jetzt den Nachwuchspokal."
-    },
-    {
-      "rubrik": "RSG",
-      "frage": "Beim RSG-Nachwuchspokal gab es acht Übungen. Wie viele Gymnastinnen musste ein Team mindestens einsetzen?",
-      "antworten": [
-        "Zwei",
-        "Vier",
-        "Sechs",
-        "Acht"
-      ],
-      "richtig": 2,
-      "erklaerung": "Mindestens sechs Gymnastinnen mussten turnen. So sollen möglichst viele Mädchen Wettkampferfahrung sammeln."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Was bekommen die Gruppen beim „Rendezvous der Besten“ statt Platzierungen?",
-      "antworten": [
-        "Medaillen nach Alter",
-        "Prädikate wie „sehr gut“ oder „hervorragend“",
-        "Nur eine Urkunde ohne Wertung",
-        "Sterne von eins bis fünf"
+        "Ein italienischer Weltmeister am Reck",
+        "Das Maskottchen des Europäischen Turnverbands",
+        "Ein neues Element am Pauschenpferd",
+        "Der Name des Pokals beim Turnier der Meister"
       ],
       "richtig": 1,
-      "erklaerung": "Beim Rendezvous gibt es keine Plätze. Aus höchstens 100 Punkten wird ein Prädikat – „hervorragend“ ist das beste."
+      "erklaerung": "Luigi ist das Maskottchen von European Gymnastics. Bis zum 20. Dezember können Fans online für ihn abstimmen."
     },
     {
       "rubrik": "BER",
-      "frage": "Wo ist das Feuerwerk der Turnkunst am 24. Januar 2027 in Berlin zu sehen?",
+      "frage": "Wo findet „It’s Showtime“ 2027 in Berlin statt?",
       "antworten": [
-        "Max-Schmeling-Halle",
-        "Olympiastadion",
-        "Horst-Korber-Sportzentrum",
-        "Uber Arena"
+        "In der Uber Arena",
+        "Im Horst-Korber-Sportzentrum",
+        "Im Kuppelsaal im Olympiapark",
+        "In der Gretel-Bergmann-Sporthalle"
+      ],
+      "richtig": 2,
+      "erklaerung": "Am 11. April 2027 treten die Show- und Tanzgruppen im Kuppelsaal im Olympiapark auf."
+    },
+    {
+      "rubrik": "BER",
+      "frage": "Die wievielte Auflage des RSG-Turniers „Berlin Team Masters“ gibt es im Februar 2027?",
+      "antworten": [
+        "Die zweite",
+        "Die sechste",
+        "Die zehnte",
+        "Die fünfzigste"
+      ],
+      "richtig": 1,
+      "erklaerung": "Das Berlin Team Masters findet vom 19. bis 21. Februar 2027 zum sechsten Mal statt – mit Einzel, Gruppen und Team-Finale."
+    },
+    {
+      "rubrik": "BER",
+      "frage": "Was steht beim Berliner Landeskadertest am Samstag auf dem Programm?",
+      "antworten": [
+        "Die Kür an allen Geräten",
+        "Die Athletischen Tests",
+        "Ein Mannschaftswettkampf",
+        "Ein Showwettbewerb"
+      ],
+      "richtig": 1,
+      "erklaerung": "Am Freitag werden die Technischen Grundlagen geprüft, am Samstag folgen die Athletischen Tests."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Mit welchem Ergebnis gewann die TG Allgäu beim Aufstiegsfinale gegen Hösbach-Großostheim?",
+      "antworten": [
+        "37:33",
+        "42:24",
+        "65:6",
+        "36:31"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die TG Allgäu gewann alle Geräte und siegte mit 65:6 Scorepunkten. Damit steigt sie in die 2. Bundesliga auf."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "In welcher Stadt wurde der Deutsche Alfred Schwarzmann 1936 Olympiasieger im Mehrkampf?",
+      "antworten": [
+        "Berlin",
+        "Paris",
+        "Amsterdam",
+        "London"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Olympischen Spiele 1936 fanden in Berlin statt. Alfred Schwarzmann gewann dort Gold im Mehrkampf."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Wie viele Goldmedaillen gewann der Chinese Li Ning bei den Olympischen Spielen 1984 in Los Angeles?",
+      "antworten": [
+        "Eine",
+        "Zwei",
+        "Fünf",
+        "Drei"
       ],
       "richtig": 3,
-      "erklaerung": "Die Show „hope“ kommt zweimal in die Uber Arena – um 14 und um 19 Uhr."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Nach Sanne Wevers ist ein Element am Schwebebalken benannt. Was ist das?",
-      "antworten": [
-        "Eine doppelte Drehung auf einem Bein, das andere Bein waagerecht vorn",
-        "Ein Salto rückwärts mit ganzer Schraube",
-        "Ein Handstand mit Spagat",
-        "Ein Abgang mit Doppelsalto"
-      ],
-      "richtig": 0,
-      "erklaerung": "Der „Wevers“ ist eine Doppeldrehung auf einem Bein. Das freie Bein bleibt die ganze Zeit waagerecht nach vorn gestreckt. Sie zeigte es 2010 bei der WM in Rotterdam."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Sanne Wevers holte 2016 das erste Olympia-Gold für niederländische Turnerinnen seit 1928. Worin hatten die Niederländerinnen 1928 in Amsterdam gewonnen?",
-      "antworten": [
-        "Am Schwebebalken",
-        "In der Mannschaftswertung",
-        "Am Boden",
-        "Im Mehrkampf"
-      ],
-      "richtig": 1,
-      "erklaerung": "1928 gab es bei Olympia zum ersten Mal Turnen für Frauen – und die niederländische Mannschaft gewann Gold. 88 Jahre später holte Wevers am Balken das nächste Gold."
+      "erklaerung": "Li Ning gewann 1984 Gold am Boden, am Pauschenpferd und an den Ringen – also drei Goldmedaillen."
     },
     {
       "rubrik": "DE",
-      "frage": "Wo wurde Pauline Schäfer 2017 Weltmeisterin am Schwebebalken?",
+      "frage": "An wie vielen Geräten turnen Männer im olympischen Mehrkampf?",
       "antworten": [
-        "Montreal",
-        "Stuttgart",
-        "Doha",
-        "Glasgow"
+        "Vier",
+        "Fünf",
+        "Acht",
+        "Sechs"
       ],
-      "richtig": 0,
-      "erklaerung": "Pauline Schäfer gewann 2017 in Montreal (Kanada) WM-Gold am Schwebebalken. Auch nach ihr ist ein Balken-Element benannt."
+      "richtig": 3,
+      "erklaerung": "Boden, Pauschenpferd, Ringe, Sprung, Barren und Reck – das sind sechs Geräte. Die Frauen turnen an vier."
     },
     {
       "rubrik": "DE",
-      "frage": "Was bewertet die E-Note?",
+      "frage": "Was ist ein Konterschwung?",
       "antworten": [
-        "Wie schwer die Übung ist",
-        "Wie gut und sauber die Übung ausgeführt wird",
-        "Wie laut das Publikum klatscht",
-        "Wie lange die Übung dauert"
+        "Ein Salto am Ende der Übung",
+        "Ein kleiner Gegenschwung im Hang, um Schwung zu holen",
+        "Ein Sprung über den Sprungtisch",
+        "Eine Drehung auf dem Schwebebalken"
       ],
       "richtig": 1,
-      "erklaerung": "E steht für Ausführung (englisch: Execution). Die E-Note startet bei 10 Punkten, für jeden Fehler gibt es Abzüge. Die Schwierigkeit zählt in der D-Note."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Wie hoch ist der Schwebebalken bei internationalen Wettkämpfen, vom Boden gemessen?",
-      "antworten": [
-        "80 cm",
-        "1,00 m",
-        "1,25 m",
-        "1,50 m"
-      ],
-      "richtig": 2,
-      "erklaerung": "Der Balken ist 1,25 m hoch, 5 m lang und nur 10 cm breit."
+      "erklaerung": "Mit dem Konterschwung holt man im Hang Schwung, zum Beispiel ganz am Anfang der Reck-Pflicht."
     },
     {
       "rubrik": "NW",
-      "frage": "DTB-Pflicht AK 11/12: Wie hoch ist der Mattenaufbau beim 1. Sprung (Überschlag) und beim Rondatsprung?",
+      "frage": "Wie viel ist in der Reck-Pflicht AK 11/12 der Vorschwung mit ½ Drehung (Teil 5) wert?",
       "antworten": [
-        "0,50 m",
-        "1,00 m",
-        "1,20 m",
-        "1,35 m"
+        "0,5 Punkte",
+        "1,0 Punkte",
+        "1,5 Punkte",
+        "2,0 Punkte"
       ],
       "richtig": 1,
-      "erklaerung": "Der Mattenaufbau ist 6,00 × 2,00 × 1,00 m groß – also 1 m hoch. Der Sprungtisch für den Überschlag ist 1,20 m hoch."
+      "erklaerung": "Teil 5 und Teil 6 sind jeweils ein Vorschwung mit ½ Drehung und Umgreifen in den Ristgriff – beide sind 1,0 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Zu wenig gegengedreht am Pilz",
-    "situation": "Ein Turner der AK 12 turnt am Pilz Teil 3: vier Kreis-Flanken mit Gegendrehen um 360°. Bei den Kreis-Flanken dreht er insgesamt nicht ganz herum – es fehlen etwa 45° bis zur vollen Gegendrehung.",
-    "frage": "Welcher Fehler wird für die fehlende Gegendrehung abgezogen?",
+    "titel": "Eine Riesenfelge zu viel",
+    "situation": "Ein Turner der AK 11 turnt am Reck Teil 4a: Abschwingen und zwei Riesenfelgen. Weil er so viel Schwung hat, turnt er aus Versehen noch eine dritte Riesenfelge und macht dann ganz normal mit Teil 5 weiter.",
+    "frage": "Was ziehen die Kampfrichter für die zusätzliche Riesenfelge ab?",
     "antworten": [
-      "Kein Abzug",
-      "Kleiner Fehler (0,1)",
-      "Mittlerer Fehler (0,3)",
-      "Großer Fehler (0,5)"
+      "Gar nichts – mehr ist besser",
+      "0,3 Punkte",
+      "0,5 Punkte wie bei einem Übungshalt",
+      "1,0 Punkte"
     ],
-    "richtig": 2,
-    "erklaerung": "In der Pflicht steht: fehlende Gegendrehung unter 30° ist ein kleiner, unter 60° ein mittlerer und unter 90° ein großer Fehler. 45° liegen zwischen 30° und 60° – also mittlerer Fehler, 0,3."
+    "richtig": 1,
+    "erklaerung": "In der Pflicht stehen bei den allgemeinen Abzügen: Eine zusätzliche Kreis-Flanke oder Riesenfelge kostet 0,3 Punkte. Zusatzteile bringen in der Pflicht also keinen Vorteil."
   },
   "lexikon": [
     {
@@ -1215,9 +1244,23 @@
     {
       "begriff": "Mindestalter",
       "erklaerung": "Das Alter, das man mindestens haben muss, um bei einem Wettkampf oder in einer Liga starten zu dürfen."
+    },
+    {
+      "begriff": "Maskottchen",
+      "erklaerung": "Eine Figur, die eine Mannschaft oder einen Wettkampf begleitet – oft ein lustiges Tier oder Wesen im Kostüm, das in der Halle die Fans anfeuert."
     }
   ],
   "quizGestellt": [
+    "Luigi Maskottchen Mascot Awards",
+    "It's Showtime 2027 Kuppelsaal 11. April",
+    "Berlin Team Masters sechste Auflage",
+    "Landeskadertest Samstag Athletische Tests",
+    "Allgäu 65:6 Hösbach-Großostheim",
+    "Schwarzmann Mehrkampf-Gold 1936 Berlin",
+    "Li Ning drei Gold 1984",
+    "Männer-Mehrkampf sechs Geräte",
+    "Konterschwung Bedeutung",
+    "Reck Vorschwung ½ Drehung 1,0 AK 11/12",
     "RSG-Liga Mindestalter 13",
     "Nachwuchspokal mindestens sechs Gymnastinnen",
     "Rendezvous Prädikate statt Plätze",
@@ -1507,19 +1550,10 @@
     "Oka Olympiasieger 2024",
     "Männer-Geräte Ringe",
     "Erleichterte Übung 8,0 AK 11/12",
-    "Pause Pferd Pilz 30 s AK 11/12",
-    "Swiss Cup Finale drei Zehntel",
-    "Siegerland schlägt Straubenhardt",
-    "Dakar Quali Männer Platz fünf",
-    "RSG Staffel A Leverkusen",
-    "DTL-Finale Ort Berlin",
-    "Comaneci erste 10 1976",
-    "Hambüchen Reck Gold 2016",
-    "Anzahl Geräte Frauen-Mehrkampf",
-    "Mehrkampf Bedeutung",
-    "Standbonus 0,20 AK 11/12"
+    "Pause Pferd Pilz 30 s AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Zusätzliche Riesenfelge Reck Abzug 0,3 AK 11/12",
     "Pilz Teil 3 Gegendrehung 45° fehlt mittel AK 11/12",
     "Boden Teil 4 Halt Grätschwinkelstütz über 1 s groß AK 11/12",
     "Pilz Thomasflanke Spreizwinkel unter 90° mittel AK 11/12",
