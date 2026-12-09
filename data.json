@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-08T05:38:19+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-08",
-  "gruss": "Guten Morgen! Heute stellen wir euch Luigi vor – das Maskottchen des Europäischen Turnverbands kann einen Preis gewinnen. Außerdem steht fest, wann die Berliner Showgruppen 2027 bei „It’s Showtime“ auftreten. Und am Freitag und Samstag geht es für viele Berliner Turner beim Landeskadertest um wichtige Punkte – viel Erfolg!",
-  "quizId": "2026-12-08",
+  "aktualisiert": "2026-12-09T05:38:20+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-09",
+  "gruss": "Guten Morgen! Die Bundesliga-Saison 2026 ist kaum vorbei, da steht schon fest, wer 2027 gegen wen turnt – Aufsteiger Exquisa Oberbayern startet im April in sein erstes Jahr in der 1. Bundesliga. Und für viele Berliner Turner wird es am Freitag und Samstag beim Landeskadertest ernst. Viel Erfolg!",
+  "quizId": "2026-12-09",
   "zahlDesTages": {
-    "zahl": "4",
-    "text": "Minuten darf die Musik bei „It’s Showtime“ 2027 in Berlin höchstens dauern. Das ist eine der neuen Regeln für den Show-Wettbewerb."
+    "zahl": "3",
+    "text": "Mannschaften wechseln für die Saison 2027 innerhalb ihrer Liga die Staffel – zum Beispiel turnt der TSV Monheim in der 2. Bundesliga wieder im Norden statt im Süden."
   },
   "turnerDerWoche": {
     "name": "Sanne Wevers",
@@ -77,6 +77,20 @@
     }
   },
   "news": [
+    {
+      "id": "2026-12-08-dtl-saison-2027",
+      "rubrik": "DTL",
+      "motiv": "kalender",
+      "datum": "2026-12-08",
+      "titel": "Neue Saison, neue Gegner: So turnt die Bundesliga 2027",
+      "teaser": "Die Deutsche Turnliga hat festgelegt, welche Männer-Mannschaften 2027 in welcher Staffel gegeneinander antreten.",
+      "text": [
+        "Nur drei Tage nach dem Aufstiegsfinale in Oberhausen hat die Deutsche Turnliga den Plan für die Saison 2027 der Männer vorgestellt. In der 1. Bundesliga ändert sich nur ein Team: Aufsteiger Exquisa Oberbayern nimmt den Platz des StTV Singen ein. Singen muss nach nur einem Jahr in der höchsten Liga zurück in die Südstaffel der 2. Bundesliga.",
+        "Die Erstligisten legen schon früh los. Exquisa Oberbayern feiert seine Premiere am 3. April beim TuS Vinnhorst. Am 8. Mai kommt der TV Schwäbisch Gmünd-Wetzgau zum ersten Heimwettkampf, eine Woche später geht es zum deutschen Meister KTV Straubenhardt. Am 23. Oktober gibt es dann die Neuauflage des DTL-Finales 2026: Der SC Cottbus empfängt Titelverteidiger Straubenhardt.",
+        "In der 2. und 3. Bundesliga geht es erst im September los. Dort wechseln einige Teams die Staffel: Der TSV Monheim turnt wieder im Norden, die Aufsteiger TG Allgäu und WTG Heckengäu kommen in den Süden und treffen schon am 9. Oktober direkt aufeinander. Neu in der 3. Bundesliga ist der TV Eschborn – er empfängt zum Start am 18. September gleich Nordmeister KTV Koblenz II."
+      ],
+      "quelle": "deutsche-turnliga.de"
+    },
     {
       "id": "2026-12-07-berlin-shows-2027",
       "rubrik": "BER",
@@ -237,20 +251,6 @@
         "Auch sein Sohn Naoya Tsukahara wurde ein erfolgreicher Turner. Der Weltturnverband schreibt, Mitsuo Tsukahara habe das Turnen verändert und überall auf der Welt beliebter gemacht."
       ],
       "quelle": "World Gymnastics (gymnastics.sport), en.wikipedia.org"
-    },
-    {
-      "id": "2026-11-19-its-showtime-2027",
-      "rubrik": "BER",
-      "motiv": "team",
-      "datum": "2026-11-19",
-      "titel": "It’s Showtime 2027: Termin und neue Regeln stehen fest",
-      "teaser": "Am 11. April 2027 treten Berliner Show- und Tanzgruppen im Kuppelsaal im Olympiapark gegeneinander an.",
-      "text": [
-        "Nicht nur bei Pflicht und Kür wird geturnt: Beim Wettbewerb „It’s Showtime“ zeigen Berliner Gruppen Shows mit Tanz, Akrobatik, Kostümen und Geschichten. Der Berliner Turn- und Freizeitsport-Bund hat jetzt den Termin für 2027 bekannt gegeben: Sonntag, 11. April, im Kuppelsaal im Olympiapark.",
-        "Den Termin zu finden war diesmal schwierig, weil die Osterferien und ein frühes Bundesfinale dazwischen lagen. Am selben Tag werden auch die Berliner Sieger bei den „Tuju-Stars“ und beim „Rendezvous der Besten“ ermittelt – das ist der Wettbewerb, dessen Bundesfinale gerade in Rodalben stattfand.",
-        "Neu sind ein paar Regeln: Es gibt nur noch zwei Kategorien, „Show & Dance“ mit Akrobatik und „Dance Fusion“ für Tanzgruppen aller Altersklassen. Die Musik darf höchstens vier Minuten lang sein, und eine Gruppe braucht mindestens vier Leute. So müssen Gruppen nicht mehr allein in ihrer Kategorie antreten."
-      ],
-      "quelle": "btfb.de"
     }
   ],
   "wettkaempfe": [
@@ -453,7 +453,7 @@
   ],
   "liga": {
     "titel": "Deutsche Turnliga 2026 – die Meister",
-    "info": "Die Saison ist zu Ende. Deutsche Mannschaftsmeister 2026: KTV Straubenhardt (Männer), MTV Stuttgart (Frauen) und TSV Schmiden (RSG). Beim Aufstiegsfinale am 5. Dezember in Oberhausen schaffte Exquisa Oberbayern den Sprung in die 1. Bundesliga. Unten die Duelle vom Aufstiegsfinale und vom DTL-Finale sowie die Endstände.",
+    "info": "Die Saison 2026 ist zu Ende. Deutsche Mannschaftsmeister: KTV Straubenhardt (Männer), MTV Stuttgart (Frauen) und TSV Schmiden (RSG). Beim Aufstiegsfinale am 5. Dezember in Oberhausen schaffte Exquisa Oberbayern den Sprung in die 1. Bundesliga. Die neue Saison der 1. Bundesliga Männer beginnt am 3. April 2027. Unten die Duelle vom Aufstiegsfinale und vom DTL-Finale sowie die Endstände.",
     "duelle": [
       {
         "liga": "Aufstieg 1. Bundesliga",
@@ -743,6 +743,13 @@
       "info": "Laut Terminkalender des DTB. Am 7. März folgt der Deutschland-Pokal im Tumbling und Doppel-Mini-Trampolin."
     },
     {
+      "name": "Saisonstart 1. Bundesliga Männer",
+      "von": "2027-04-03",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Laut Deutscher Turnliga: Aufsteiger Exquisa Oberbayern turnt zum Auftakt beim TuS Vinnhorst. Die 2. und 3. Bundesliga starten erst im September."
+    },
+    {
       "name": "It’s Showtime, Tuju-Stars und Rendezvous der Besten (Landesfinale)",
       "ort": "Berlin, Kuppelsaal im Olympiapark",
       "von": "2027-04-11",
@@ -819,138 +826,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "INT",
-      "frage": "Wer ist Luigi, der gerade bei den „Mascot Awards 2026“ im Finale steht?",
+      "rubrik": "DTL",
+      "frage": "Bei welchem Verein turnt Aufsteiger Exquisa Oberbayern am 3. April 2027 seinen ersten Wettkampf in der 1. Bundesliga?",
       "antworten": [
-        "Ein italienischer Weltmeister am Reck",
-        "Das Maskottchen des Europäischen Turnverbands",
-        "Ein neues Element am Pauschenpferd",
-        "Der Name des Pokals beim Turnier der Meister"
+        "KTV Straubenhardt",
+        "TuS Vinnhorst",
+        "SC Cottbus",
+        "KTV Koblenz"
       ],
       "richtig": 1,
-      "erklaerung": "Luigi ist das Maskottchen von European Gymnastics. Bis zum 20. Dezember können Fans online für ihn abstimmen."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Wo findet „It’s Showtime“ 2027 in Berlin statt?",
-      "antworten": [
-        "In der Uber Arena",
-        "Im Horst-Korber-Sportzentrum",
-        "Im Kuppelsaal im Olympiapark",
-        "In der Gretel-Bergmann-Sporthalle"
-      ],
-      "richtig": 2,
-      "erklaerung": "Am 11. April 2027 treten die Show- und Tanzgruppen im Kuppelsaal im Olympiapark auf."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Die wievielte Auflage des RSG-Turniers „Berlin Team Masters“ gibt es im Februar 2027?",
-      "antworten": [
-        "Die zweite",
-        "Die sechste",
-        "Die zehnte",
-        "Die fünfzigste"
-      ],
-      "richtig": 1,
-      "erklaerung": "Das Berlin Team Masters findet vom 19. bis 21. Februar 2027 zum sechsten Mal statt – mit Einzel, Gruppen und Team-Finale."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Was steht beim Berliner Landeskadertest am Samstag auf dem Programm?",
-      "antworten": [
-        "Die Kür an allen Geräten",
-        "Die Athletischen Tests",
-        "Ein Mannschaftswettkampf",
-        "Ein Showwettbewerb"
-      ],
-      "richtig": 1,
-      "erklaerung": "Am Freitag werden die Technischen Grundlagen geprüft, am Samstag folgen die Athletischen Tests."
+      "erklaerung": "Die Oberbayern starten auswärts beim TuS Vinnhorst. Ihren ersten Heimwettkampf turnen sie am 8. Mai gegen den TV Schwäbisch Gmünd-Wetzgau."
     },
     {
       "rubrik": "DTL",
-      "frage": "Mit welchem Ergebnis gewann die TG Allgäu beim Aufstiegsfinale gegen Hösbach-Großostheim?",
+      "frage": "Welche Mannschaft muss nach nur einem Jahr die 1. Bundesliga wieder verlassen?",
       "antworten": [
-        "37:33",
-        "42:24",
-        "65:6",
-        "36:31"
-      ],
-      "richtig": 2,
-      "erklaerung": "Die TG Allgäu gewann alle Geräte und siegte mit 65:6 Scorepunkten. Damit steigt sie in die 2. Bundesliga auf."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "In welcher Stadt wurde der Deutsche Alfred Schwarzmann 1936 Olympiasieger im Mehrkampf?",
-      "antworten": [
-        "Berlin",
-        "Paris",
-        "Amsterdam",
-        "London"
+        "StTV Singen",
+        "TSV Monheim",
+        "MTV Ludwigsburg",
+        "TG Allgäu"
       ],
       "richtig": 0,
-      "erklaerung": "Die Olympischen Spiele 1936 fanden in Berlin statt. Alfred Schwarzmann gewann dort Gold im Mehrkampf."
+      "erklaerung": "Der StTV Singen geht zurück in die Südstaffel der 2. Bundesliga. Seinen Platz in der 1. Bundesliga übernimmt Exquisa Oberbayern."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Am 23. Oktober 2027 gibt es eine Neuauflage des DTL-Finales 2026. Wer turnt gegeneinander?",
+      "antworten": [
+        "Vinnhorst gegen Wetzgau",
+        "Koblenz gegen Eschborn",
+        "SC Cottbus gegen KTV Straubenhardt",
+        "Allgäu gegen Heckengäu"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der SC Cottbus empfängt Titelverteidiger KTV Straubenhardt. Die beiden hatten auch das Finale 2026 bestritten."
+    },
+    {
+      "rubrik": "DTL",
+      "frage": "Welcher Verein ist 2027 neu in der 3. Bundesliga – als einziger Aufsteiger aus den unteren Ligen?",
+      "antworten": [
+        "USC München",
+        "TSG Sulzbach",
+        "MT Melsungen",
+        "TV Eschborn"
+      ],
+      "richtig": 3,
+      "erklaerung": "Der TV Eschborn schaffte den Aufstieg. Zum Start am 18. September empfängt er gleich Nordmeister KTV Koblenz II."
+    },
+    {
+      "rubrik": "BER",
+      "frage": "Wie heißt die Show des Feuerwerks der Turnkunst, die am 24. Januar 2027 in Berlin zu sehen ist?",
+      "antworten": [
+        "„hope“",
+        "„dream“",
+        "„flow“",
+        "„jump“"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Arena-Show heißt „hope“ und läuft zweimal in der Uber Arena – um 14 Uhr und um 19 Uhr."
     },
     {
       "rubrik": "INT",
-      "frage": "Wie viele Goldmedaillen gewann der Chinese Li Ning bei den Olympischen Spielen 1984 in Los Angeles?",
+      "frage": "Welcher Turner gewann bei den Olympischen Spielen 1980 in Moskau als Erster acht Medaillen bei einem einzigen Olympia?",
       "antworten": [
-        "Eine",
-        "Zwei",
-        "Fünf",
-        "Drei"
-      ],
-      "richtig": 3,
-      "erklaerung": "Li Ning gewann 1984 Gold am Boden, am Pauschenpferd und an den Ringen – also drei Goldmedaillen."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "An wie vielen Geräten turnen Männer im olympischen Mehrkampf?",
-      "antworten": [
-        "Vier",
-        "Fünf",
-        "Acht",
-        "Sechs"
-      ],
-      "richtig": 3,
-      "erklaerung": "Boden, Pauschenpferd, Ringe, Sprung, Barren und Reck – das sind sechs Geräte. Die Frauen turnen an vier."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Was ist ein Konterschwung?",
-      "antworten": [
-        "Ein Salto am Ende der Übung",
-        "Ein kleiner Gegenschwung im Hang, um Schwung zu holen",
-        "Ein Sprung über den Sprungtisch",
-        "Eine Drehung auf dem Schwebebalken"
+        "Nikolai Andrianow",
+        "Alexander Ditjatin",
+        "Eberhard Gienger",
+        "Li Ning"
       ],
       "richtig": 1,
-      "erklaerung": "Mit dem Konterschwung holt man im Hang Schwung, zum Beispiel ganz am Anfang der Reck-Pflicht."
+      "erklaerung": "Alexander Ditjatin aus der Sowjetunion holte 1980 bei jedem Gerät und im Mehrkampf eine Medaille – acht Stück, davon drei goldene."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Wer turnte 1976 in Montreal als Erste bei Olympia die perfekte Note 10,0?",
+      "antworten": [
+        "Olga Korbut",
+        "Simone Biles",
+        "Nadia Comăneci",
+        "Larissa Latynina"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die 14-jährige Rumänin Nadia Comăneci bekam am Stufenbarren die erste 10,0 der Olympia-Geschichte. Die Anzeigetafel konnte gar keine 10,00 zeigen – sie zeigte „1.00“."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "An wie vielen Geräten turnen die Frauen im Mehrkampf?",
+      "antworten": [
+        "Drei",
+        "Fünf",
+        "Sechs",
+        "Vier"
+      ],
+      "richtig": 3,
+      "erklaerung": "Die Frauen turnen Sprung, Stufenbarren, Schwebebalken und Boden. Die Männer haben sechs Geräte."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Wie entsteht im Turnen die Endnote einer Übung?",
+      "antworten": [
+        "Nur aus der Schwierigkeit",
+        "D-Note plus E-Note (minus eventuelle Sonderabzüge)",
+        "Aus der besten von drei Kampfrichter-Noten",
+        "Aus der Punktzahl mal zwei"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die D-Note zählt, wie schwierig die Übung ist. Die E-Note startet bei 10 Punkten und zeigt, wie sauber geturnt wurde. Beide zusammen ergeben die Endnote."
     },
     {
       "rubrik": "NW",
-      "frage": "Wie viel ist in der Reck-Pflicht AK 11/12 der Vorschwung mit ½ Drehung (Teil 5) wert?",
+      "frage": "Wie lange darf die Bodenübung in der DTB-Pflicht AK 11/12 höchstens dauern?",
       "antworten": [
-        "0,5 Punkte",
-        "1,0 Punkte",
-        "1,5 Punkte",
-        "2,0 Punkte"
+        "60 Sekunden",
+        "70 Sekunden",
+        "80 Sekunden",
+        "90 Sekunden"
       ],
-      "richtig": 1,
-      "erklaerung": "Teil 5 und Teil 6 sind jeweils ein Vorschwung mit ½ Drehung und Umgreifen in den Ristgriff – beide sind 1,0 Punkte wert."
+      "richtig": 2,
+      "erklaerung": "In der Pflicht AK 11/12 darf die Bodenübung höchstens 80 Sekunden dauern."
     }
   ],
   "kampfrichter": {
-    "titel": "Eine Riesenfelge zu viel",
-    "situation": "Ein Turner der AK 11 turnt am Reck Teil 4a: Abschwingen und zwei Riesenfelgen. Weil er so viel Schwung hat, turnt er aus Versehen noch eine dritte Riesenfelge und macht dann ganz normal mit Teil 5 weiter.",
-    "frage": "Was ziehen die Kampfrichter für die zusätzliche Riesenfelge ab?",
+    "titel": "Nur durchgeschwungen statt gehalten",
+    "situation": "Ein Turner der AK 12 turnt an den Ringen Teil 2. Er hebt die Beine in den Winkelstütz, bleibt dort aber nicht stehen, sondern schwingt sofort weiter zur Schweizeransatzposition. Ein Halt ist nicht zu erkennen.",
+    "frage": "Welchen Abzug gibt es für den Winkelstütz, der „– 2 s –“ gehalten werden muss?",
     "antworten": [
-      "Gar nichts – mehr ist besser",
-      "0,3 Punkte",
-      "0,5 Punkte wie bei einem Übungshalt",
-      "1,0 Punkte"
+      "Keinen, Hauptsache die Form stimmt",
+      "0,1 Punkte (kleiner Fehler)",
+      "0,3 Punkte (mittlerer Fehler)",
+      "0,5 Punkte (großer Fehler)"
     ],
-    "richtig": 1,
-    "erklaerung": "In der Pflicht stehen bei den allgemeinen Abzügen: Eine zusätzliche Kreis-Flanke oder Riesenfelge kostet 0,3 Punkte. Zusatzteile bringen in der Pflicht also keinen Vorteil."
+    "richtig": 3,
+    "erklaerung": "Halteteile muss man 2 Sekunden still halten. Zu kurz gehalten ist ein mittlerer Fehler (0,3), gar nicht gehalten ein großer Fehler (0,5)."
   },
   "lexikon": [
     {
@@ -1248,9 +1255,27 @@
     {
       "begriff": "Maskottchen",
       "erklaerung": "Eine Figur, die eine Mannschaft oder einen Wettkampf begleitet – oft ein lustiges Tier oder Wesen im Kostüm, das in der Halle die Fans anfeuert."
+    },
+    {
+      "begriff": "Staffel",
+      "erklaerung": "Eine Gruppe von Mannschaften innerhalb einer Liga, die gegeneinander turnen. In der 2. und 3. Bundesliga gibt es eine Nord- und eine Südstaffel."
+    },
+    {
+      "begriff": "Titelverteidiger",
+      "erklaerung": "Die Mannschaft oder der Sportler, der den Titel im letzten Jahr gewonnen hat und ihn nun wieder verteidigen möchte."
     }
   ],
   "quizGestellt": [
+    "Exquisa Erstligapremiere Vinnhorst 3. April",
+    "Singen Abstieg nach einem Jahr 1. BL",
+    "Cottbus Straubenhardt Neuauflage 23. Oktober 2027",
+    "Eschborn Aufsteiger 3. BL Start Koblenz II",
+    "Feuerwerk Show hope 24. Januar",
+    "Ditjatin acht Medaillen 1980 Moskau",
+    "Comăneci erste 10,0 1976 Montreal",
+    "Frauen-Mehrkampf vier Geräte",
+    "Endnote D plus E",
+    "Boden Pflicht höchstens 80 s AK 11/12",
     "Luigi Maskottchen Mascot Awards",
     "It's Showtime 2027 Kuppelsaal 11. April",
     "Berlin Team Masters sechste Auflage",
@@ -1540,19 +1565,10 @@
     "Olympia 2024 Paris",
     "Kleiner Fehler 0,1",
     "Übungshalt 0,5 AK 11/12",
-    "Pferd Pilz geteilt durch 2",
-    "Tag des Kinderturnens Motto",
-    "Tag des Kinderturnens 74.000",
-    "Braig Doppel-Mini Platz 14",
-    "Dakar eine Turnerin Team D",
-    "Dakar Teamfinale Montag",
-    "Uchimura Olympia-Gold 2012 2016",
-    "Oka Olympiasieger 2024",
-    "Männer-Geräte Ringe",
-    "Erleichterte Übung 8,0 AK 11/12",
-    "Pause Pferd Pilz 30 s AK 11/12"
+    "Pferd Pilz geteilt durch 2"
   ],
   "kampfrichterGestellt": [
+    "Ringe Winkelstütz gar nicht gehalten großer Fehler 0,5 AK 11/12",
     "Zusätzliche Riesenfelge Reck Abzug 0,3 AK 11/12",
     "Pilz Teil 3 Gegendrehung 45° fehlt mittel AK 11/12",
     "Boden Teil 4 Halt Grätschwinkelstütz über 1 s groß AK 11/12",
