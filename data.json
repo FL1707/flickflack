@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-10T05:38:38+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-10",
-  "gruss": "Guten Morgen! Heute geht es viel um Berlin: Die RSG-Gruppen vom Bundesstützpunkt haben 2026 gleich drei deutsche Meistertitel geholt, und ein junger Turner vom SC Berlin hat sich am Pauschenpferd bis in den Nationalkader geturnt. Und für alle, die morgen und übermorgen beim Landeskadertest antreten: Toi, toi, toi!",
-  "quizId": "2026-12-10",
+  "aktualisiert": "2026-12-11T05:50:00+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-11",
+  "gruss": "Guten Morgen! Heute Nachmittag beginnt in Hohenschönhausen der Berliner Landeskadertest – erst die Technik, morgen die Athletik. Außerdem hat der deutsche Sport einen neuen Chef, und im European Club Cup laufen die letzten Videos der Gruppenphase. Allen, die heute turnen: Toi, toi, toi!",
+  "quizId": "2026-12-11",
   "zahlDesTages": {
-    "zahl": "14,475",
-    "text": "Punkte – so hoch war die beste Einzelnote in Runde zwei des European Club Cup. Geturnt wurde sie am Sprung, gefilmt in der eigenen Halle."
+    "zahl": "5",
+    "text": "Jahre alt sind die jüngsten Turner beim Berliner Landeskadertest. Die AK 5 und 6 machen am Samstagmorgen als Erste den Athletiktest."
   },
   "turnerDerWoche": {
     "name": "Sanne Wevers",
@@ -77,6 +77,21 @@
     }
   },
   "news": [
+    {
+      "id": "2026-12-11-berlin-landeskadertest",
+      "rubrik": "BER",
+      "motiv": "zahlen",
+      "datum": "2026-12-11",
+      "titel": "Zwei Tage Prüfung: Der Berliner Landeskadertest beginnt",
+      "teaser": "Heute zeigen die Berliner Turner ihre Technik, morgen geht es um Kraft, Schnelligkeit und Beweglichkeit.",
+      "text": [
+        "Heute und morgen ist im Sportforum Berlin in Hohenschönhausen viel los. Der Berliner Turn- und Freizeitsport-Bund (BTFB) veranstaltet dort den Landeskadernominierungstest im Gerätturnen männlich. Das ist eine Art große Prüfung: Wer hier gut abschneidet, kann für 2027 in den Berliner Landeskader kommen.",
+        "Am Freitagnachmittag sind die Turner der AK 9 bis 17 dran. Sie werden bei den „Technischen Grundlagen“ geprüft – also bei wichtigen Grundelementen, die jeder gute Turner sauber beherrschen sollte. Die Prüfung dauert von 15:30 bis 19 Uhr.",
+        "Am Samstag folgen die Athletischen Tests. Morgens starten die Jüngsten, die AK 5 und 6. Für sie geht es um den Berliner Kaderschulungskreis. Ab 14 Uhr sind die AK 7 bis 18 an der Reihe. Jede Altersklasse bekommt eine eigene Siegerehrung: Die besten drei erhalten Pokale und Medaillen, alle anderen eine Urkunde.",
+        "Der Test ist nicht nur für den Kader wichtig. Weil alle nach denselben Aufgaben geprüft werden, sehen Trainer genau, wie sich Kraft und Körpergefühl entwickeln. So können sie das Training passend planen."
+      ],
+      "quelle": "Berliner Turn- und Freizeitsport-Bund"
+    },
     {
       "id": "2026-12-09-european-club-cup-runde-2",
       "rubrik": "INT",
@@ -177,6 +192,20 @@
       "quelle": "deutsche-turnliga.de"
     },
     {
+      "id": "2026-12-05-dosb-neuer-praesident",
+      "rubrik": "DE",
+      "motiv": "team",
+      "datum": "2026-12-05",
+      "titel": "Neuer Chef für den deutschen Sport: Michael Mronz führt den DOSB",
+      "teaser": "Der Deutsche Olympische Sportbund hat ein neues Präsidium gewählt – der Turner-Bund gratuliert.",
+      "text": [
+        "Alle großen Sportverbände in Deutschland gehören zu einem gemeinsamen Dachverband: dem Deutschen Olympischen Sportbund, kurz DOSB. Auch der Deutsche Turner-Bund ist dabei. Beim Verbandstag am 5. Dezember wurde dort ein neues Präsidium gewählt. Neuer Präsident ist Michael Mronz.",
+        "Sein Vorgänger Thomas Weikert hat den DOSB fünf Jahre lang geführt und ist nicht noch einmal angetreten. DTB-Präsident Alfons Hölzl bedankte sich im Namen der Sportverbände bei ihm.",
+        "Auf das neue Team warten viele Aufgaben: Die Vereine sollen gestärkt werden, Ehrenamtliche wie Trainer und Kampfrichter mehr Unterstützung bekommen, und Kinder sollen sicher Sport treiben können. Außerdem möchte Deutschland sich darum bewerben, wieder einmal Olympische Spiele auszurichten."
+      ],
+      "quelle": "Deutscher Turner-Bund"
+    },
+    {
       "id": "2026-12-05-rendezvous-berlin-gruppen",
       "rubrik": "BER",
       "motiv": "team",
@@ -220,34 +249,6 @@
         "Für München ist das ein trauriger Abschied: Der Verein war 1969 schon bei der allerersten Saison der Turn-Bundesliga dabei. Jetzt turnt er wieder auf Landesebene."
       ],
       "quelle": "deutsche-turnliga.de"
-    },
-    {
-      "id": "2026-12-03-turnier-der-meister-50",
-      "rubrik": "INT",
-      "motiv": "medaille",
-      "datum": "2026-12-03",
-      "titel": "Zum 50. Mal: Das Turnier der Meister feiert Jubiläum",
-      "teaser": "Vom 25. bis 28. Februar 2027 kommen die besten Turnerinnen und Turner der Welt zum 50. Turnier der Meister nach Cottbus.",
-      "text": [
-        "Das Turnier der Meister in Cottbus gibt es schon sehr lange. Im Februar 2027 findet es zum 50. Mal statt. Der Deutsche Turner-Bund (DTB) hat jetzt angekündigt, dass es zum Jubiläum besondere Aktionen für die Zuschauer geben soll.",
-        "Das Turnier ist ein Weltcup. Dort wird nicht im Mehrkampf geturnt, sondern an den einzelnen Geräten. Wer an einem Gerät am besten ist, gewinnt. Der DTB nennt das Turnier eine der wichtigsten Stationen im internationalen Turnkalender.",
-        "Geturnt wird vom 25. bis 28. Februar in der Lausitz-Arena in Cottbus. Seit dem 3. Dezember gibt es Eintrittskarten. Für Berliner Turnfans ist Cottbus nicht weit weg – ein guter Ausflug, um die Weltstars einmal live zu sehen."
-      ],
-      "quelle": "dtb.de"
-    },
-    {
-      "id": "2026-12-03-finals-stuttgart-25-titel",
-      "rubrik": "DE",
-      "motiv": "kalender",
-      "datum": "2026-12-03",
-      "titel": "25 Meistertitel in einer Halle: Die Finals 2027 in Stuttgart",
-      "teaser": "Bei den Finals 2027 in Stuttgart werden in der Porsche-Arena 25 Deutsche Meistertitel im Turnen, in der RSG und im Trampolin vergeben.",
-      "text": [
-        "Die Deutschen Meisterschaften im Turnen finden 2027 wieder bei den Finals statt. Das ist ein großes Sportfest, bei dem viele Sportarten gleichzeitig ihre Deutschen Meister suchen. 2027 sind es 18 Sportarten, und alle treffen sich in Stuttgart.",
-        "Die Finals dauern vom 29. Juli bis 1. August. Die Turnwettkämpfe finden in der Porsche-Arena statt. Dort werden insgesamt 25 Deutsche Meistertitel vergeben – im Gerätturnen, in der Rhythmischen Sportgymnastik und im Trampolinturnen.",
-        "Es geht um Titel im Mehrkampf und an den einzelnen Geräten. Seit dem 3. Dezember gibt es dafür schon Eintrittskarten – über ein halbes Jahr vorher."
-      ],
-      "quelle": "dtb.de"
     }
   ],
   "wettkaempfe": [
@@ -823,138 +824,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "INT",
-      "frage": "Wie hoch war die beste Einzelnote in Runde zwei des European Club Cup der Männer?",
+      "rubrik": "DE",
+      "frage": "Wer wurde am 5. Dezember zum neuen Präsidenten des Deutschen Olympischen Sportbunds (DOSB) gewählt?",
       "antworten": [
-        "13,475 Punkte",
-        "14,475 Punkte",
-        "15,125 Punkte",
-        "12,950 Punkte"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die Note gab es am Sprung. Geturnt wird in der eigenen Halle, ein internationales Kampfgericht bewertet die Videos."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Wie viele Vereine kommen nach der Gruppenphase des European Club Cup ins Viertelfinale?",
-      "antworten": [
-        "Vier",
-        "Sechs",
-        "Acht",
-        "Neun"
+        "Thomas Weikert",
+        "Alfons Hölzl",
+        "Michael Mronz",
+        "Eberhard Gienger"
       ],
       "richtig": 2,
-      "erklaerung": "Nach Runde drei (Videos bis 13. Dezember) kommen die acht besten Vereine ins Viertelfinale. Die besten vier turnen Ende Januar das Final 4."
+      "erklaerung": "Michael Mronz folgt auf Thomas Weikert, der den DOSB fünf Jahre lang geführt hat. Alfons Hölzl ist Präsident des Deutschen Turner-Bunds."
     },
     {
       "rubrik": "BER",
-      "frage": "In wie vielen Altersklassen wurden Berliner RSG-Gruppen 2026 Deutsche Meisterinnen?",
+      "frage": "Welche Altersklassen machen beim Berliner Landeskadertest am Samstagmorgen als Erste den Athletiktest?",
       "antworten": [
-        "In drei",
-        "In einer",
-        "In zwei",
-        "In vier"
-      ],
-      "richtig": 0,
-      "erklaerung": "Die Gruppen der Schülerinnen, Juniorinnen und Seniorinnen vom Berliner Bundesstützpunkt gewannen alle ihren Titel."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "An welchem Gerät wurde ein 13-jähriger Turner vom SC Berlin 2026 Deutscher Jugendmeister der AK 13–14?",
-      "antworten": [
-        "Reck",
-        "Ringe",
-        "Barren",
-        "Pauschenpferd"
-      ],
-      "richtig": 3,
-      "erklaerung": "Am Pauschenpferd holte er Gold, im Mehrkampf wurde er Zweiter. Für 2027 hat er sich einen Platz im Nationalkader erturnt."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Wie viele Gruppen bekamen beim Rendezvous der Besten in Rodalben die Auszeichnung „DTB-Showgruppe 2026“?",
-      "antworten": [
-        "15",
-        "16",
-        "12",
-        "33"
+        "AK 9 und 10",
+        "AK 5 und 6",
+        "AK 13 und 14",
+        "AK 17 und 18"
       ],
       "richtig": 1,
-      "erklaerung": "Normalerweise sind es 15 – diesmal überzeugten gleich 16 Gruppen die Jury. Insgesamt waren 33 Gruppen aus zwölf Landesturnverbänden am Start."
+      "erklaerung": "Für die AK 5 und 6 geht es um den Berliner Kaderschulungskreis. Ab 14 Uhr sind dann die AK 7 bis 18 dran."
+    },
+    {
+      "rubrik": "BER",
+      "frage": "Was wird beim Berliner Landeskadertest am Freitag geprüft?",
+      "antworten": [
+        "Die Technischen Grundlagen",
+        "Nur der Sprung",
+        "Eine Kür am Reck",
+        "Ein Länderkampf"
+      ],
+      "richtig": 0,
+      "erklaerung": "Am Freitag zeigen die AK 9 bis 17 die Technischen Grundlagen, am Samstag folgen die Athletischen Tests."
     },
     {
       "rubrik": "INT",
-      "frage": "Wie viele olympische Goldmedaillen gewann die tschechoslowakische Turnerin Věra Čáslavská?",
+      "frage": "Bis wann werden die Übungen der dritten Runde im European Club Cup der Männer gefilmt?",
       "antworten": [
-        "Drei",
-        "Fünf",
-        "Sieben",
-        "Neun"
+        "Bis 31. Dezember",
+        "Bis 1. Dezember",
+        "Bis 28. Januar",
+        "Bis 13. Dezember"
+      ],
+      "richtig": 3,
+      "erklaerung": "Danach steht fest, welche acht Vereine ins Viertelfinale kommen. Das Final 4 wird Ende Januar ebenfalls online geturnt."
+    },
+    {
+      "rubrik": "TRA",
+      "frage": "Um welche Disziplin geht es beim Felsing-Pokal am 12. Dezember?",
+      "antworten": [
+        "Synchronturnen",
+        "Doppel-Mini-Trampolin",
+        "Tumbling",
+        "Rhythmische Sportgymnastik"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Felsing-Pokal steht im DTB-Terminkalender als Qualifikationswettkampf im Doppel-Mini-Trampolin."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Wie viele olympische Medaillen gewann die sowjetische Turnerin Larissa Latynina insgesamt?",
+      "antworten": [
+        "12",
+        "15",
+        "18",
+        "21"
       ],
       "richtig": 2,
-      "erklaerung": "Sie gewann 1964 in Tokio drei und 1968 in Mexiko-Stadt vier Goldmedaillen – darunter beide Male den Mehrkampf."
+      "erklaerung": "Latynina gewann bei den Spielen 1956, 1960 und 1964 insgesamt 18 Medaillen, davon neun goldene."
     },
     {
       "rubrik": "INT",
-      "frage": "In welchen Jahren wurde der Japaner Kōhei Uchimura Olympiasieger im Mehrkampf?",
+      "frage": "Wer wurde 2000 in Sydney Olympiasieger im Mehrkampf der Männer?",
       "antworten": [
-        "2008 und 2012",
-        "2012 und 2016",
-        "2016 und 2020",
-        "2004 und 2008"
-      ],
-      "richtig": 1,
-      "erklaerung": "Uchimura gewann den olympischen Mehrkampf 2012 in London und 2016 in Rio de Janeiro."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Was ist ein Rondat?",
-      "antworten": [
-        "Ein Rad mit Vierteldrehung, bei dem man mit beiden Füßen gleichzeitig landet",
-        "Ein Salto vorwärts mit gestreckten Beinen",
-        "Ein Handstand mit gegrätschten Beinen",
-        "Eine Rolle rückwärts durch den Handstand"
+        "Alexei Nemow",
+        "Kōhei Uchimura",
+        "Paul Hamm",
+        "Li Ning"
       ],
       "richtig": 0,
-      "erklaerung": "Beim Rondat landest du mit beiden Füßen gleichzeitig und schaust zurück in die Richtung, aus der du gekommen bist. Danach folgt oft ein Flick-Flack."
+      "erklaerung": "Der Russe Alexei Nemow gewann in Sydney den Mehrkampf und dazu Gold am Reck. Paul Hamm siegte 2004, Uchimura 2012 und 2016."
+    },
+    {
+      "rubrik": "TRA",
+      "frage": "Wie viele Elemente zeigt man bei einem Durchgang am Doppel-Mini-Trampolin?",
+      "antworten": [
+        "Eins",
+        "Zwei",
+        "Fünf",
+        "Zehn"
+      ],
+      "richtig": 1,
+      "erklaerung": "Nach dem Anlauf springt man auf das kleine Trampolin und zeigt zwei Elemente – das zweite ist der Abgang auf die Landematte."
     },
     {
       "rubrik": "DE",
-      "frage": "Welchen Ausgangswert hat in der DTB-Pflicht die erleichterte Übung?",
+      "frage": "Was ist eine Riesenfelge?",
       "antworten": [
-        "7,0 Punkte",
-        "8,0 Punkte",
-        "9,0 Punkte",
-        "10,0 Punkte"
+        "Ein Salto vom Barren",
+        "Ein Handstand auf den Ringen",
+        "Eine ganze Umdrehung um die Reckstange mit gestrecktem Körper",
+        "Eine Drehung auf dem Pauschenpferd"
       ],
-      "richtig": 1,
-      "erklaerung": "Die erleichterte Übung startet bei 8,0 Punkten. Welche Übung du turnst, muss vorher dem Kampfgericht gesagt werden. Am Sprung gibt es keine erleichterte Übung."
+      "richtig": 2,
+      "erklaerung": "Bei der Riesenfelge schwingt der Turner mit gestreckten Armen und gestrecktem Körper einmal ganz um die Stange – durch den Handstand."
     },
     {
       "rubrik": "NW",
-      "frage": "Wie lange darf in der DTB-Pflicht AK 11/12 die Pause zwischen Pauschenpferd und Turnpilz höchstens sein?",
+      "frage": "Welches Element ist Teil 5 der Bodenpflicht in der AK 11/12?",
       "antworten": [
-        "60 Sekunden",
-        "2 Minuten",
-        "10 Sekunden",
-        "30 Sekunden"
+        "Standwaage seitlings",
+        "Salto vorwärts gehockt",
+        "Kopfkippe",
+        "Felgrolle durch den Handstand"
       ],
       "richtig": 3,
-      "erklaerung": "Pferd und Pilz turnst du direkt hintereinander. Die Pause darf höchstens 30 Sekunden lang sein."
+      "erklaerung": "Teil 5 ist die Felgrolle durch den Handstand mit Abbücken und Aufrichten. Sie ist 0,4 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Pferd und Pilz – eine gemeinsame Note",
-    "situation": "Ein Turner der AK 11 turnt die Pflicht am Pauschenpferd und bekommt 9,60 Punkte. Direkt danach turnt er am Turnpilz – mit Bonusteil – und bekommt dort 10,20 Punkte.",
-    "frage": "Welche Wertung zählt für ihn insgesamt am Gerät Pauschenpferd/Pilz?",
+    "titel": "Tschechenkehre statt Kreis-Flanke – was bringt das?",
+    "situation": "Ein Turner der AK 12 turnt die Pflicht am Pauschenpferd. In Teil 5 zeigt er nicht die fünf Kreis-Flanken (5a), sondern die Variante 5b mit der Tschechenkehre-Verbindung. Er turnt sie sauber, ohne großen Fehler und ohne Sturz.",
+    "frage": "Um wie viel ist Teil 5b in seiner Pferd-Note mehr wert als Teil 5a?",
     "antworten": [
-      "19,80 Punkte",
-      "9,60 Punkte",
-      "9,90 Punkte",
-      "10,20 Punkte"
+      "0,5 Punkte",
+      "1,0 Punkte",
+      "1,7 Punkte",
+      "0,7 Punkte"
     ],
-    "richtig": 2,
-    "erklaerung": "Pferd und Pilz zählen jeweils nur als halbes Gerät. Beide Noten werden zusammengezählt und durch 2 geteilt: (9,60 + 10,20) : 2 = 9,90. Deshalb ist ein Bonusteil dort auch 1,0 statt 0,5 Punkte wert."
+    "richtig": 1,
+    "erklaerung": "5a: fünf Kreis-Flanken zu je 0,7 = 3,5 Punkte. 5b: vier Kreis-Flanken (2,8) plus Tschechenkehre-Verbindung (1,7) = 4,5 Punkte. Das ist 1,0 mehr – so viel ist ein Bonusteil am Pferd wert. Weil das Pferd nur als halbes Gerät zählt, bringt es in der gemeinsamen Pferd/Pilz-Note 0,5 Punkte."
   },
   "lexikon": [
     {
@@ -1268,9 +1269,35 @@
     {
       "begriff": "Viertelfinale",
       "erklaerung": "Die Runde vor dem Halbfinale: Acht Teilnehmer treten an, nur die Hälfte kommt weiter."
+    },
+    {
+      "begriff": "DOSB",
+      "erklaerung": "Der Deutsche Olympische Sportbund: der Dachverband aller großen Sportverbände in Deutschland. Auch der Deutsche Turner-Bund gehört dazu."
+    },
+    {
+      "begriff": "Kaderschulungskreis",
+      "erklaerung": "Eine Fördergruppe für sehr junge Talente (in Berlin AK 5 und 6), bevor sie alt genug für den Landeskader sind."
+    },
+    {
+      "begriff": "Technische Grundlagen",
+      "erklaerung": "Wichtige Grundelemente, die jeder Nachwuchsturner sauber können soll. Bei Kadertests werden sie nach festen Vorgaben geprüft."
+    },
+    {
+      "begriff": "Riesenfelge",
+      "erklaerung": "Eine ganze Umdrehung um die Reckstange mit gestreckten Armen und gestrecktem Körper, durch den Handstand."
     }
   ],
   "quizGestellt": [
+    "DOSB Präsident Mronz 2026",
+    "Landeskadertest AK 5-6 Kaderschulungskreis",
+    "Landeskadertest Freitag Technische Grundlagen",
+    "European Club Cup Runde 3 bis 13. Dezember",
+    "Felsing-Pokal Doppel-Mini-Trampolin",
+    "Latynina 18 Olympia-Medaillen",
+    "Nemow Mehrkampf-Gold 2000 Sydney",
+    "Doppel-Mini-Trampolin zwei Elemente",
+    "Riesenfelge Bedeutung",
+    "Boden Teil 5 Felgrolle AK 11/12",
     "European Club Cup Sprung 14,475",
     "European Club Cup acht Vereine Viertelfinale",
     "Berliner RSG-Gruppen drei Titel 2026",
@@ -1560,19 +1587,10 @@
     "Tsukahara Namensgeber",
     "Großer Fehler 0,5",
     "RSG vier Handgeräte",
-    "Kreis-Flanke Wert 0,7 AK 11/12",
-    "Smirnov Mehrkampf-Gold Dakar",
-    "Csuka Reserve Mehrkampffinale",
-    "DTB Nummer 2 hinter DFB",
-    "Reflect Berlin ein Gerätepunkt",
-    "Aufstiegswettkampf Oberhausen",
-    "Scherbo sechs Gold 1992",
-    "Gienger-Salto Reck",
-    "D-Note Bedeutung",
-    "Gerätepunkte zwei pro Gerät",
-    "Boden Bonus-Salto 1,9 AK 11/12"
+    "Kreis-Flanke Wert 0,7 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Pferd 5b Tschechenkehre Mehrwert 1,0 AK 11/12",
     "Pferd Pilz Endwertung 9,90 AK 11/12",
     "Ringe Winkelstütz gar nicht gehalten großer Fehler 0,5 AK 11/12",
     "Zusätzliche Riesenfelge Reck Abzug 0,3 AK 11/12",
