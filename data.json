@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-11T05:50:00+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-11",
-  "gruss": "Guten Morgen! Heute Nachmittag beginnt in Hohenschönhausen der Berliner Landeskadertest – erst die Technik, morgen die Athletik. Außerdem hat der deutsche Sport einen neuen Chef, und im European Club Cup laufen die letzten Videos der Gruppenphase. Allen, die heute turnen: Toi, toi, toi!",
-  "quizId": "2026-12-11",
+  "aktualisiert": "2026-12-12T05:37:49+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-12",
+  "gruss": "Guten Morgen! Heute ist der zweite Tag des Berliner Landeskadertests – jetzt sind die Athletischen Tests dran. Außerdem könnt ihr bei der Wahl zur Turnerin und zum Turner des Jahres mitmachen. Allen, die heute springen, sprinten und klettern: Toi, toi, toi!",
+  "quizId": "2026-12-12",
   "zahlDesTages": {
-    "zahl": "5",
-    "text": "Jahre alt sind die jüngsten Turner beim Berliner Landeskadertest. Die AK 5 und 6 machen am Samstagmorgen als Erste den Athletiktest."
+    "zahl": "12",
+    "text": "Athletinnen und Athleten aus dem Turn-Team Deutschland stehen zur Wahl als Turnerin und Turner des Jahres 2026 – sechs Frauen und sechs Männer."
   },
   "turnerDerWoche": {
     "name": "Sanne Wevers",
@@ -78,12 +78,41 @@
   },
   "news": [
     {
+      "id": "2026-12-11-turner-des-jahres-wahl",
+      "rubrik": "DE",
+      "motiv": "medaille",
+      "datum": "2026-12-11",
+      "titel": "Wer wird Turnerin und Turner des Jahres 2026?",
+      "teaser": "Zwölf Sportlerinnen und Sportler aus dem Turn-Team Deutschland stehen zur Wahl – und auch Fans dürfen abstimmen.",
+      "text": [
+        "Der Deutsche Turner-Bund (DTB) sucht wieder die Turnerin und den Turner des Jahres. Eine Fachjury hat dafür zwölf Athletinnen und Athleten ausgewählt. Sie kommen aus dem Gerätturnen, der Rhythmischen Sportgymnastik und dem Trampolinturnen und sind 2026 durch tolle Erfolge oder große Fortschritte aufgefallen.",
+        "Bei den Frauen sind Helen Kevric, Lea Quaas, Pauline Schäfer-Betz, Karina Schönmaier, Silja Stöhr und Darja Varfolomeev nominiert. Bei den Männern stehen Timo Eder, Artur Sahakyan, Matthias Schuldt, Radomyr Stelmakh, Adrian Thomson und Fabian Vogel zur Wahl.",
+        "Abgestimmt wird in zwei Gruppen: Turnjournalistinnen und -journalisten auf der einen Seite, Turnfans auf der anderen. Beide Ergebnisse zählen genau gleich viel – halb und halb. Wer am Ende den höchsten Anteil der Stimmen hat, gewinnt und wird bei einer Feier ausgezeichnet."
+      ],
+      "quelle": "Deutscher Turner-Bund"
+    },
+    {
+      "id": "2026-12-11-kochan-gymnasts-story",
+      "rubrik": "DE",
+      "motiv": "team",
+      "datum": "2026-12-11",
+      "titel": "Zwischen Turnhalle und Kinderzimmer: Lucas Kochans Jahr",
+      "teaser": "Erst rückte er kurzfristig ins EM-Team, dann ging es zur WM – und zu Hause wartet die Familie.",
+      "text": [
+        "Der DTB hat die letzte Folge seiner Video-Serie „A Gymnast’s Story“ veröffentlicht. Darin geht es um Lucas Kochan aus dem Turn-Team Deutschland. Angefangen hat er mit neun Jahren in Cottbus – heute turnt er international ganz vorne mit.",
+        "2026 war für ihn ein besonderes Jahr: Er rückte kurzfristig ins deutsche Team für die Europameisterschaften in Zagreb nach und half dort der Mannschaft. Danach wurde er auch für die Weltmeisterschaften in Rotterdam ausgewählt.",
+        "Neben bis zu 30 Trainingsstunden pro Woche ist Lucas auch Familienvater. Kinder in die Kita bringen, Haustiere versorgen, Haushalt – das alles muss gut geplant sein. Sein großes Ziel sind die Olympischen Spiele 2028 in Los Angeles.",
+        "Mit dieser Folge endet die Serie. Alle Episoden kann man weiter auf dem YouTube-Kanal des DTB anschauen."
+      ],
+      "quelle": "Deutscher Turner-Bund"
+    },
+    {
       "id": "2026-12-11-berlin-landeskadertest",
       "rubrik": "BER",
       "motiv": "zahlen",
       "datum": "2026-12-11",
       "titel": "Zwei Tage Prüfung: Der Berliner Landeskadertest beginnt",
-      "teaser": "Heute zeigen die Berliner Turner ihre Technik, morgen geht es um Kraft, Schnelligkeit und Beweglichkeit.",
+      "teaser": "Gestern zeigten die Berliner Turner ihre Technik, heute geht es um Kraft, Schnelligkeit und Beweglichkeit.",
       "text": [
         "Heute und morgen ist im Sportforum Berlin in Hohenschönhausen viel los. Der Berliner Turn- und Freizeitsport-Bund (BTFB) veranstaltet dort den Landeskadernominierungstest im Gerätturnen männlich. Das ist eine Art große Prüfung: Wer hier gut abschneidet, kann für 2027 in den Berliner Landeskader kommen.",
         "Am Freitagnachmittag sind die Turner der AK 9 bis 17 dran. Sie werden bei den „Technischen Grundlagen“ geprüft – also bei wichtigen Grundelementen, die jeder gute Turner sauber beherrschen sollte. Die Prüfung dauert von 15:30 bis 19 Uhr.",
@@ -206,21 +235,6 @@
       "quelle": "Deutscher Turner-Bund"
     },
     {
-      "id": "2026-12-05-rendezvous-berlin-gruppen",
-      "rubrik": "BER",
-      "motiv": "team",
-      "datum": "2026-12-05",
-      "titel": "Showbühne in Rodalben: Drei Gruppen aus Berlin und Brandenburg dabei",
-      "teaser": "Beim Bundesfinale „Rendezvous der Besten“ zeigten die besten Showgruppen Deutschlands ihre Vorführungen.",
-      "text": [
-        "Am Samstag war in Rodalben in der Pfalz das Bundesfinale „Rendezvous der Besten“. Das ist der wichtigste Show-Wettbewerb im Deutschen Turner-Bund. Über 30 Gruppen mit rund 900 Turnerinnen, Turnern, Tänzerinnen und Akrobaten waren dabei. Sie zeigten Vorführungen mit Turnen, Tanz, Akrobatik, Rope-Skipping oder Trampolin – jede mit einer eigenen Geschichte.",
-        "Berlin und Brandenburg wurden von drei Gruppen vertreten: Reverse vom SC Siemensstadt, Floatix vom TSV Tempelhof-Mariendorf und dem Showteam des TSV Falkensee.",
-        "Beim Rendezvous gibt es keine Plätze wie bei einem normalen Wettkampf. Die Gruppen bekommen Punkte (höchstens 100) und daraus ein Prädikat, zum Beispiel „sehr gut“ oder „hervorragend“. Neu war in diesem Jahr: Sechs speziell geschulte Wertungsrichter und eine prominente Person bewerteten die Shows, und Ideen und Kreativität zählten mehr als früher.",
-        "Am Abend wurden die herausragendsten Vorführungen noch einmal in einer großen Show gezeigt. Eine vollständige Ergebnisliste haben DTB und BTFB noch nicht veröffentlicht – wir tragen sie nach."
-      ],
-      "quelle": "dtb.de, btfb.de, Osthessen News"
-    },
-    {
       "id": "2026-12-05-exquisa-aufstieg",
       "rubrik": "DTL",
       "motiv": "reck",
@@ -232,21 +246,6 @@
         "Lange sah es gut aus für Ludwigsburg. Nach drei Geräten führten die Schwaben mit 20:13 Scorepunkten. Doch am Sprung holte Oberbayern 11:2 und drehte das Spiel. Vor dem letzten Gerät, dem Reck, stand es 29:28 für die Bayern.",
         "Am Reck ging es hin und her. Zwei Duelle vor Schluss führte Ludwigsburg wieder, dann stand es 33:33. Im allerletzten Duell holte der Ukrainer Sviatoslav Shved vier Scorepunkte für Oberbayern. Endstand: 37:33!",
         "Besonders stark war Nationalturner Timo Eder aus Ludwigsburg: Er gewann alle sechs Duelle und holte 20 Scorepunkte. Trotzdem reichte es nicht. Spannend: Ludwigsburg gewann sogar mehr Gerätepunkte (7:5). Beim Scoresystem zählt aber, wie hoch man die Duelle gewinnt."
-      ],
-      "quelle": "deutsche-turnliga.de"
-    },
-    {
-      "id": "2026-12-05-aufstieg-2-3-bundesliga",
-      "rubrik": "DTL",
-      "motiv": "team",
-      "datum": "2026-12-05",
-      "titel": "Allgäu und Heckengäu steigen auf – München verlässt die Liga",
-      "teaser": "Beim Supersamstag fielen auch die Entscheidungen für die 2. und 3. Bundesliga, mit Jubel und Tränen.",
-      "text": [
-        "Die TG Allgäu hat ihre perfekte Saison gekrönt: Gegen den TV Hösbach-Großostheim gewannen die Allgäuer alle Geräte und siegten mit 65:6. Damit haben sie alle acht Wettkämpfe der Saison gewonnen und sind wieder in der 2. Bundesliga.",
-        "Auch die WTG Heckengäu steigt in die 2. Bundesliga auf. Sie besiegte die zweite Mannschaft der KTV Koblenz knapp mit 36:31. Koblenz II hat trotzdem noch eine Chance: Durch einen Sieg im „Sudden Death“ um Platz drei sind sie erster Nachrücker. Zieht sich ein Team zurück, dürfen sie aufsteigen.",
-        "In der Qualifikation zur 3. Bundesliga zählte die Gesamtpunktzahl. Der TV Eschborn (247,95 Punkte) und die MT Melsungen (246,85) holten die beiden Plätze. Der USC München (244,60) fehlten nur 2,25 Punkte.",
-        "Für München ist das ein trauriger Abschied: Der Verein war 1969 schon bei der allerersten Saison der Turn-Bundesliga dabei. Jetzt turnt er wieder auf Landesebene."
       ],
       "quelle": "deutsche-turnliga.de"
     }
@@ -825,137 +824,136 @@
   "quiz": [
     {
       "rubrik": "DE",
-      "frage": "Wer wurde am 5. Dezember zum neuen Präsidenten des Deutschen Olympischen Sportbunds (DOSB) gewählt?",
+      "frage": "Wie viele Athletinnen und Athleten stehen zur Wahl als Turnerin und Turner des Jahres 2026?",
       "antworten": [
-        "Thomas Weikert",
-        "Alfons Hölzl",
-        "Michael Mronz",
-        "Eberhard Gienger"
-      ],
-      "richtig": 2,
-      "erklaerung": "Michael Mronz folgt auf Thomas Weikert, der den DOSB fünf Jahre lang geführt hat. Alfons Hölzl ist Präsident des Deutschen Turner-Bunds."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Welche Altersklassen machen beim Berliner Landeskadertest am Samstagmorgen als Erste den Athletiktest?",
-      "antworten": [
-        "AK 9 und 10",
-        "AK 5 und 6",
-        "AK 13 und 14",
-        "AK 17 und 18"
-      ],
-      "richtig": 1,
-      "erklaerung": "Für die AK 5 und 6 geht es um den Berliner Kaderschulungskreis. Ab 14 Uhr sind dann die AK 7 bis 18 dran."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Was wird beim Berliner Landeskadertest am Freitag geprüft?",
-      "antworten": [
-        "Die Technischen Grundlagen",
-        "Nur der Sprung",
-        "Eine Kür am Reck",
-        "Ein Länderkampf"
-      ],
-      "richtig": 0,
-      "erklaerung": "Am Freitag zeigen die AK 9 bis 17 die Technischen Grundlagen, am Samstag folgen die Athletischen Tests."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Bis wann werden die Übungen der dritten Runde im European Club Cup der Männer gefilmt?",
-      "antworten": [
-        "Bis 31. Dezember",
-        "Bis 1. Dezember",
-        "Bis 28. Januar",
-        "Bis 13. Dezember"
-      ],
-      "richtig": 3,
-      "erklaerung": "Danach steht fest, welche acht Vereine ins Viertelfinale kommen. Das Final 4 wird Ende Januar ebenfalls online geturnt."
-    },
-    {
-      "rubrik": "TRA",
-      "frage": "Um welche Disziplin geht es beim Felsing-Pokal am 12. Dezember?",
-      "antworten": [
-        "Synchronturnen",
-        "Doppel-Mini-Trampolin",
-        "Tumbling",
-        "Rhythmische Sportgymnastik"
-      ],
-      "richtig": 1,
-      "erklaerung": "Der Felsing-Pokal steht im DTB-Terminkalender als Qualifikationswettkampf im Doppel-Mini-Trampolin."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Wie viele olympische Medaillen gewann die sowjetische Turnerin Larissa Latynina insgesamt?",
-      "antworten": [
+        "8",
+        "10",
         "12",
-        "15",
-        "18",
-        "21"
+        "16"
       ],
       "richtig": 2,
-      "erklaerung": "Latynina gewann bei den Spielen 1956, 1960 und 1964 insgesamt 18 Medaillen, davon neun goldene."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Wer wurde 2000 in Sydney Olympiasieger im Mehrkampf der Männer?",
-      "antworten": [
-        "Alexei Nemow",
-        "Kōhei Uchimura",
-        "Paul Hamm",
-        "Li Ning"
-      ],
-      "richtig": 0,
-      "erklaerung": "Der Russe Alexei Nemow gewann in Sydney den Mehrkampf und dazu Gold am Reck. Paul Hamm siegte 2004, Uchimura 2012 und 2016."
-    },
-    {
-      "rubrik": "TRA",
-      "frage": "Wie viele Elemente zeigt man bei einem Durchgang am Doppel-Mini-Trampolin?",
-      "antworten": [
-        "Eins",
-        "Zwei",
-        "Fünf",
-        "Zehn"
-      ],
-      "richtig": 1,
-      "erklaerung": "Nach dem Anlauf springt man auf das kleine Trampolin und zeigt zwei Elemente – das zweite ist der Abgang auf die Landematte."
+      "erklaerung": "Eine Fachjury hat sechs Frauen und sechs Männer nominiert – zusammen zwölf."
     },
     {
       "rubrik": "DE",
-      "frage": "Was ist eine Riesenfelge?",
+      "frage": "Wer stimmt bei der Wahl zur Turnerin und zum Turner des Jahres ab?",
       "antworten": [
-        "Ein Salto vom Barren",
-        "Ein Handstand auf den Ringen",
-        "Eine ganze Umdrehung um die Reckstange mit gestrecktem Körper",
-        "Eine Drehung auf dem Pauschenpferd"
+        "Nur die Trainer",
+        "Turnjournalisten und Turnfans",
+        "Nur die Kampfrichter",
+        "Nur die Athleten selbst"
+      ],
+      "richtig": 1,
+      "erklaerung": "Journalisten und Fans wählen getrennt. Beide Ergebnisse zählen gleich viel – halb und halb."
+    },
+    {
+      "rubrik": "RSG",
+      "frage": "Darja Varfolomeev ist für die Wahl zur Turnerin des Jahres nominiert. In welcher Sportart startet sie?",
+      "antworten": [
+        "Trampolin",
+        "Gerätturnen",
+        "Rhythmische Sportgymnastik",
+        "Tumbling"
       ],
       "richtig": 2,
-      "erklaerung": "Bei der Riesenfelge schwingt der Turner mit gestreckten Armen und gestrecktem Körper einmal ganz um die Stange – durch den Handstand."
+      "erklaerung": "Darja Varfolomeev ist Gymnastin in der Rhythmischen Sportgymnastik und turnt in der Bundesliga für den TSV Schmiden."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "In welcher Stadt hat Lucas Kochan mit neun Jahren mit dem Turnen angefangen?",
+      "antworten": [
+        "Berlin",
+        "Cottbus",
+        "Halle",
+        "Stuttgart"
+      ],
+      "richtig": 1,
+      "erklaerung": "Lucas Kochans Turnkarriere begann in Cottbus. Das erzählt die letzte Folge von „A Gymnast’s Story“."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Wo fanden die Europameisterschaften statt, für die Lucas Kochan 2026 kurzfristig ins deutsche Team nachrückte?",
+      "antworten": [
+        "Zagreb",
+        "Rotterdam",
+        "Antalya",
+        "Rimini"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Männer-EM 2026 war in Zagreb (Kroatien). Rotterdam war danach der Ort der Weltmeisterschaften."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Wer gewann bei den Olympischen Spielen 2016 in Rio de Janeiro Gold am Reck?",
+      "antworten": [
+        "Epke Zonderland",
+        "Kohei Uchimura",
+        "Fabian Hambüchen",
+        "Zou Kai"
+      ],
+      "richtig": 2,
+      "erklaerung": "Fabian Hambüchen holte 2016 in Rio Olympia-Gold am Reck – nach Bronze 2008 und Silber 2012. Damit hatte er alle drei Medaillenfarben."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Welcher Turner gewann 2008 in Peking Olympia-Gold am Reck?",
+      "antworten": [
+        "Zou Kai",
+        "Yang Wei",
+        "Fabian Hambüchen",
+        "Igor Cassina"
+      ],
+      "richtig": 0,
+      "erklaerung": "Zou Kai aus China wurde 2008 in Peking Olympiasieger am Reck. Fabian Hambüchen gewann dort Bronze."
     },
     {
       "rubrik": "NW",
-      "frage": "Welches Element ist Teil 5 der Bodenpflicht in der AK 11/12?",
+      "frage": "Was ist ein Kurbet?",
       "antworten": [
-        "Standwaage seitlings",
-        "Salto vorwärts gehockt",
-        "Kopfkippe",
-        "Felgrolle durch den Handstand"
+        "Ein Griff am Reck",
+        "Ein schnelles Zusammenschnappen aus dem Handstand, damit man mit Schwung abspringt",
+        "Eine Rolle rückwärts durch den Handstand",
+        "Ein Halteteil an den Ringen"
       ],
-      "richtig": 3,
-      "erklaerung": "Teil 5 ist die Felgrolle durch den Handstand mit Abbücken und Aufrichten. Sie ist 0,4 Punkte wert."
+      "richtig": 1,
+      "erklaerung": "Beim Kurbet werden die Beine aus dem Handstand kräftig zum Boden geschnellt. Das braucht man zum Beispiel nach dem Rondat und beim Rondatsprung."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Wie viele Punkte bringt in der DTB-Pflicht der Standbonus nach Abgang oder Sprung?",
+      "antworten": [
+        "0,1",
+        "0,2",
+        "0,5",
+        "1,0"
+      ],
+      "richtig": 1,
+      "erklaerung": "Für einen sicheren Stand gibt es 0,20 Punkte extra: Füße geschlossen (höchstens fußbreit offen) und Oberkörper aufrecht."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Wie viel ist beim Rondatsprung der AK 11/12 der Flick-Flack am Ende (Teil 4) wert?",
+      "antworten": [
+        "1,0 Punkte",
+        "2,0 Punkte",
+        "3,0 Punkte",
+        "4,0 Punkte"
+      ],
+      "richtig": 1,
+      "erklaerung": "Teil 4, der Flick-Flack in den Stand, ist 2,0 Punkte wert. Rondat aufs Brett bringt 1,0, der Sprungüberschlag rückwärts 3,0 und der Kurbet 4,0 – zusammen 10,0."
     }
   ],
   "kampfrichter": {
-    "titel": "Tschechenkehre statt Kreis-Flanke – was bringt das?",
-    "situation": "Ein Turner der AK 12 turnt die Pflicht am Pauschenpferd. In Teil 5 zeigt er nicht die fünf Kreis-Flanken (5a), sondern die Variante 5b mit der Tschechenkehre-Verbindung. Er turnt sie sauber, ohne großen Fehler und ohne Sturz.",
-    "frage": "Um wie viel ist Teil 5b in seiner Pferd-Note mehr wert als Teil 5a?",
+    "titel": "Reicht ein A-Teil an den Ringen?",
+    "situation": "Ein Turner der AK 12 turnt bei den Deutschen Jugendmeisterschaften an den Ringen seine Kür. Als Schwungelement zeigt er nur ein einfaches Element mit Schwierigkeit A, das er sauber turnt.",
+    "frage": "Hat er damit die Anforderung an ein Schwungelement in der AK 12 erfüllt?",
     "antworten": [
-      "0,5 Punkte",
-      "1,0 Punkte",
-      "1,7 Punkte",
-      "0,7 Punkte"
+      "Ja, in der AK 12 reicht ein Schwungelement mit Schwierigkeit A",
+      "Nein, es muss mindestens ein B-Teil sein",
+      "Nein, es muss mindestens ein C-Teil sein"
     ],
-    "richtig": 1,
-    "erklaerung": "5a: fünf Kreis-Flanken zu je 0,7 = 3,5 Punkte. 5b: vier Kreis-Flanken (2,8) plus Tschechenkehre-Verbindung (1,7) = 4,5 Punkte. Das ist 1,0 mehr – so viel ist ein Bonusteil am Pferd wert. Weil das Pferd nur als halbes Gerät zählt, bringt es in der gemeinsamen Pferd/Pilz-Note 0,5 Punkte."
+    "richtig": 0,
+    "erklaerung": "Laut den Kür-Regeln für die AK 12 reicht an den Ringen ein Schwungelement mit Schwierigkeit A. Bewertet wird sonst nach dem Code de Pointage mit den Anforderungen für Junioren."
   },
   "lexikon": [
     {
@@ -1285,9 +1283,27 @@
     {
       "begriff": "Riesenfelge",
       "erklaerung": "Eine ganze Umdrehung um die Reckstange mit gestreckten Armen und gestrecktem Körper, durch den Handstand."
+    },
+    {
+      "begriff": "Turn-Team Deutschland",
+      "erklaerung": "Die besten Turnerinnen und Turner, Gymnastinnen und Trampolinturner, die für Deutschland bei großen internationalen Wettkämpfen starten."
+    },
+    {
+      "begriff": "Fachjury",
+      "erklaerung": "Eine Gruppe von Expertinnen und Experten, die etwas beurteilt oder auswählt – zum Beispiel die Kandidaten für eine Wahl."
     }
   ],
   "quizGestellt": [
+    "Turner des Jahres 2026 zwölf Nominierte",
+    "Turner des Jahres Wahl 50:50 Journalisten Fans",
+    "Varfolomeev nominiert Turnerin des Jahres RSG",
+    "Kochan Turnbeginn Cottbus",
+    "Kochan EM Zagreb nachgerückt",
+    "Hambüchen Reck-Gold 2016 Rio",
+    "Zou Kai Reck-Gold 2008 Peking",
+    "Kurbet Bedeutung",
+    "Standbonus Wert 0,2 Punkte",
+    "Rondatsprung Flick-Flack 2,0 AK 11/12",
     "DOSB Präsident Mronz 2026",
     "Landeskadertest AK 5-6 Kaderschulungskreis",
     "Landeskadertest Freitag Technische Grundlagen",
@@ -1577,19 +1593,10 @@
     "Hambüchen WM Reck 2007",
     "RSG Rangpunkte Tagessieg 8",
     "Synchron Trampolin Bedeutung",
-    "Sprung Anlauf 25 m AK 11/12",
-    "China Mixed-Team-Gold Dakar",
-    "Mixed-Team Turnerin und Turner",
-    "Online Club Cup Videos",
-    "Rendezvous der Besten Rodalben",
-    "Rendezvous 34 Showgruppen",
-    "Wecker Reck-Gold 1996",
-    "Tsukahara Namensgeber",
-    "Großer Fehler 0,5",
-    "RSG vier Handgeräte",
-    "Kreis-Flanke Wert 0,7 AK 11/12"
+    "Sprung Anlauf 25 m AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Kür AK 12 Ringe Schwungelement A reicht",
     "Pferd 5b Tschechenkehre Mehrwert 1,0 AK 11/12",
     "Pferd Pilz Endwertung 9,90 AK 11/12",
     "Ringe Winkelstütz gar nicht gehalten großer Fehler 0,5 AK 11/12",
