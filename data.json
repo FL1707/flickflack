@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-12T05:37:49+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-12",
-  "gruss": "Guten Morgen! Heute ist der zweite Tag des Berliner Landeskadertests – jetzt sind die Athletischen Tests dran. Außerdem könnt ihr bei der Wahl zur Turnerin und zum Turner des Jahres mitmachen. Allen, die heute springen, sprinten und klettern: Toi, toi, toi!",
-  "quizId": "2026-12-12",
+  "aktualisiert": "2026-12-13T05:39:16+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-13",
+  "gruss": "Guten Morgen und einen schönen dritten Advent! Heute endet die dritte Runde im European Club Cup – danach steht fest, welche acht Vereine ins Viertelfinale kommen. Außerdem stellen wir euch die Akrobatik-EM 2027 in Italien vor, für die es jetzt Tickets gibt.",
+  "quizId": "2026-12-13",
   "zahlDesTages": {
-    "zahl": "12",
-    "text": "Athletinnen und Athleten aus dem Turn-Team Deutschland stehen zur Wahl als Turnerin und Turner des Jahres 2026 – sechs Frauen und sechs Männer."
+    "zahl": "13",
+    "text": "Heute, am 13. Dezember, endet die dritte Runde des European Club Cup der Männer. Bis dahin müssen alle Vereine ihre Übungen auf Video aufgenommen haben."
   },
   "turnerDerWoche": {
     "name": "Sanne Wevers",
@@ -221,33 +221,18 @@
       "quelle": "deutsche-turnliga.de"
     },
     {
-      "id": "2026-12-05-dosb-neuer-praesident",
-      "rubrik": "DE",
+      "id": "2026-12-04-akro-em-pesaro",
+      "rubrik": "INT",
       "motiv": "team",
-      "datum": "2026-12-05",
-      "titel": "Neuer Chef für den deutschen Sport: Michael Mronz führt den DOSB",
-      "teaser": "Der Deutsche Olympische Sportbund hat ein neues Präsidium gewählt – der Turner-Bund gratuliert.",
+      "datum": "2026-12-04",
+      "titel": "Menschenpyramiden und Würfe: Akrobatik-EM 2027 in Italien",
+      "teaser": "Im März 2027 treffen sich Europas beste Sportakrobaten im italienischen Pesaro – jetzt gibt es Tickets.",
       "text": [
-        "Alle großen Sportverbände in Deutschland gehören zu einem gemeinsamen Dachverband: dem Deutschen Olympischen Sportbund, kurz DOSB. Auch der Deutsche Turner-Bund ist dabei. Beim Verbandstag am 5. Dezember wurde dort ein neues Präsidium gewählt. Neuer Präsident ist Michael Mronz.",
-        "Sein Vorgänger Thomas Weikert hat den DOSB fünf Jahre lang geführt und ist nicht noch einmal angetreten. DTB-Präsident Alfons Hölzl bedankte sich im Namen der Sportverbände bei ihm.",
-        "Auf das neue Team warten viele Aufgaben: Die Vereine sollen gestärkt werden, Ehrenamtliche wie Trainer und Kampfrichter mehr Unterstützung bekommen, und Kinder sollen sicher Sport treiben können. Außerdem möchte Deutschland sich darum bewerben, wieder einmal Olympische Spiele auszurichten."
+        "Kennt ihr Sportakrobatik? Dort turnt man nicht an Geräten, sondern mit Partnern: zu zweit, zu dritt oder zu viert. Einer steht unten und trägt, oben werden Handstände gezeigt, Partner werden in die Luft geworfen und wieder gefangen – alles zu Musik.",
+        "Die Europameisterschaften 2027 in dieser Sportart finden in Pesaro statt, einer Stadt an der Küste Italiens. Geturnt wird in der Vitrifrigo Arena. Der Europäische Turnverband hat jetzt den Ticketverkauf gestartet.",
+        "Zuerst sind vom 18. bis 21. März die jüngeren Altersklassen dran, also der Nachwuchs. Vom 24. bis 28. März folgen die Junioren und die Erwachsenen. Dann geht es um die Europameistertitel."
       ],
-      "quelle": "Deutscher Turner-Bund"
-    },
-    {
-      "id": "2026-12-05-exquisa-aufstieg",
-      "rubrik": "DTL",
-      "motiv": "reck",
-      "datum": "2026-12-05",
-      "titel": "Krimi bis zum letzten Duell: Oberbayern steigt in die 1. Bundesliga auf",
-      "teaser": "Exquisa Oberbayern hat den MTV Ludwigsburg mit 37:33 besiegt und turnt nächste Saison zum ersten Mal in der 1. Bundesliga.",
-      "text": [
-        "Am Samstag ging es in Oberhausen um den letzten freien Platz in der 1. Bundesliga. Die beiden Meister der 2. Bundesliga traten gegeneinander an: der MTV Ludwigsburg, der in der Saison jeden Wettkampf gewonnen hatte, und Exquisa Oberbayern.",
-        "Lange sah es gut aus für Ludwigsburg. Nach drei Geräten führten die Schwaben mit 20:13 Scorepunkten. Doch am Sprung holte Oberbayern 11:2 und drehte das Spiel. Vor dem letzten Gerät, dem Reck, stand es 29:28 für die Bayern.",
-        "Am Reck ging es hin und her. Zwei Duelle vor Schluss führte Ludwigsburg wieder, dann stand es 33:33. Im allerletzten Duell holte der Ukrainer Sviatoslav Shved vier Scorepunkte für Oberbayern. Endstand: 37:33!",
-        "Besonders stark war Nationalturner Timo Eder aus Ludwigsburg: Er gewann alle sechs Duelle und holte 20 Scorepunkte. Trotzdem reichte es nicht. Spannend: Ludwigsburg gewann sogar mehr Gerätepunkte (7:5). Beim Scoresystem zählt aber, wie hoch man die Duelle gewinnt."
-      ],
-      "quelle": "deutsche-turnliga.de"
+      "quelle": "European Gymnastics"
     }
   ],
   "wettkaempfe": [
@@ -666,22 +651,6 @@
   },
   "termine": [
     {
-      "name": "Berliner Landeskadernominierungstest Gerätturnen männlich",
-      "ort": "Berlin, Sportforum Hohenschönhausen",
-      "von": "2026-12-11",
-      "bis": "2026-12-12",
-      "ebene": "berlin",
-      "sparte": "Turnen",
-      "info": "Freitag Technische Grundlagen (AK 9–17), Samstag Athletische Tests (AK 5–18)."
-    },
-    {
-      "name": "Felsing-Pokal (Qualifikation Doppel-Mini-Trampolin)",
-      "von": "2026-12-12",
-      "ebene": "national",
-      "sparte": "Trampolin",
-      "info": "Laut DTB-Terminkalender ein angemeldeter Qualifikationswettkampf im Doppel-Mini-Trampolin."
-    },
-    {
       "name": "Online-Vorstellung der neuen P-Stufen Gerätturnen weiblich",
       "von": "2027-01-23",
       "ebene": "national",
@@ -738,6 +707,15 @@
       "ebene": "national",
       "sparte": "Trampolin",
       "info": "Laut Terminkalender des DTB. Am 7. März folgt der Deutschland-Pokal im Tumbling und Doppel-Mini-Trampolin."
+    },
+    {
+      "name": "Europameisterschaften Sportakrobatik",
+      "ort": "Pesaro (Italien), Vitrifrigo Arena",
+      "von": "2027-03-18",
+      "bis": "2027-03-28",
+      "ebene": "international",
+      "sparte": "Turnen",
+      "info": "Akrobatik mit Partnern. Laut Europäischem Turnverband: 18.–21. März Nachwuchs, 24.–28. März Junioren und Erwachsene."
     },
     {
       "name": "Saisonstart 1. Bundesliga Männer",
@@ -823,137 +801,137 @@
   ],
   "quiz": [
     {
-      "rubrik": "DE",
-      "frage": "Wie viele Athletinnen und Athleten stehen zur Wahl als Turnerin und Turner des Jahres 2026?",
+      "rubrik": "INT",
+      "frage": "In welcher Stadt finden die Europameisterschaften 2027 in der Sportakrobatik statt?",
       "antworten": [
-        "8",
-        "10",
-        "12",
-        "16"
-      ],
-      "richtig": 2,
-      "erklaerung": "Eine Fachjury hat sechs Frauen und sechs Männer nominiert – zusammen zwölf."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Wer stimmt bei der Wahl zur Turnerin und zum Turner des Jahres ab?",
-      "antworten": [
-        "Nur die Trainer",
-        "Turnjournalisten und Turnfans",
-        "Nur die Kampfrichter",
-        "Nur die Athleten selbst"
-      ],
-      "richtig": 1,
-      "erklaerung": "Journalisten und Fans wählen getrennt. Beide Ergebnisse zählen gleich viel – halb und halb."
-    },
-    {
-      "rubrik": "RSG",
-      "frage": "Darja Varfolomeev ist für die Wahl zur Turnerin des Jahres nominiert. In welcher Sportart startet sie?",
-      "antworten": [
-        "Trampolin",
-        "Gerätturnen",
-        "Rhythmische Sportgymnastik",
-        "Tumbling"
-      ],
-      "richtig": 2,
-      "erklaerung": "Darja Varfolomeev ist Gymnastin in der Rhythmischen Sportgymnastik und turnt in der Bundesliga für den TSV Schmiden."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "In welcher Stadt hat Lucas Kochan mit neun Jahren mit dem Turnen angefangen?",
-      "antworten": [
-        "Berlin",
-        "Cottbus",
-        "Halle",
-        "Stuttgart"
-      ],
-      "richtig": 1,
-      "erklaerung": "Lucas Kochans Turnkarriere begann in Cottbus. Das erzählt die letzte Folge von „A Gymnast’s Story“."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Wo fanden die Europameisterschaften statt, für die Lucas Kochan 2026 kurzfristig ins deutsche Team nachrückte?",
-      "antworten": [
-        "Zagreb",
-        "Rotterdam",
-        "Antalya",
-        "Rimini"
+        "Pesaro (Italien)",
+        "Jerewan (Armenien)",
+        "Lissabon (Portugal)",
+        "Baku (Aserbaidschan)"
       ],
       "richtig": 0,
-      "erklaerung": "Die Männer-EM 2026 war in Zagreb (Kroatien). Rotterdam war danach der Ort der Weltmeisterschaften."
+      "erklaerung": "Die Akrobatik-EM 2027 ist in Pesaro an der italienischen Küste. Geturnt wird in der Vitrifrigo Arena."
     },
     {
       "rubrik": "INT",
-      "frage": "Wer gewann bei den Olympischen Spielen 2016 in Rio de Janeiro Gold am Reck?",
+      "frage": "Wer ist bei der Akrobatik-EM 2027 in Pesaro zuerst an der Reihe?",
       "antworten": [
-        "Epke Zonderland",
-        "Kohei Uchimura",
-        "Fabian Hambüchen",
-        "Zou Kai"
+        "Die Erwachsenen",
+        "Die jüngeren Altersklassen (Nachwuchs)",
+        "Nur die Junioren",
+        "Alle gleichzeitig"
       ],
-      "richtig": 2,
-      "erklaerung": "Fabian Hambüchen holte 2016 in Rio Olympia-Gold am Reck – nach Bronze 2008 und Silber 2012. Damit hatte er alle drei Medaillenfarben."
+      "richtig": 1,
+      "erklaerung": "Vom 18. bis 21. März turnt der Nachwuchs, vom 24. bis 28. März folgen Junioren und Erwachsene."
     },
     {
       "rubrik": "INT",
-      "frage": "Welcher Turner gewann 2008 in Peking Olympia-Gold am Reck?",
+      "frage": "Wie viele Vereine turnten in der zweiten Runde des European Club Cup der Männer mit?",
       "antworten": [
-        "Zou Kai",
-        "Yang Wei",
-        "Fabian Hambüchen",
-        "Igor Cassina"
+        "Vier",
+        "Sechs",
+        "Neun",
+        "Zwölf"
+      ],
+      "richtig": 2,
+      "erklaerung": "In Runde zwei waren neun Vereine aus sechs Ländern dabei. Geturnt wurde per Video in der eigenen Halle."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Welches große Ziel hat Nationalturner Lucas Kochan?",
+      "antworten": [
+        "Die WM 2027 als Trainer",
+        "Die Olympischen Spiele 2028 in Los Angeles",
+        "Ein eigenes Element am Ringe",
+        "Die Bundesliga-Meisterschaft mit Cottbus"
+      ],
+      "richtig": 1,
+      "erklaerung": "Das erzählt er in der DTB-Videoserie „A Gymnast’s Story“: Sein großes Ziel sind die Olympischen Spiele 2028 in Los Angeles."
+    },
+    {
+      "rubrik": "BER",
+      "frage": "Wo zeigen Berliner und Brandenburger Vorführgruppen am 20. Februar 2027 ihre Shows bei den „Bewegungshorizonten“?",
+      "antworten": [
+        "In der Uber Arena",
+        "Im Horst-Korber-Sportzentrum",
+        "Im Kuppelsaal im Olympiapark",
+        "Im Sportforum Hohenschönhausen"
+      ],
+      "richtig": 2,
+      "erklaerung": "Neu ist der Kuppelsaal im Olympiapark – dort trainieren sonst die Gymnastinnen des Bundesstützpunkts."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Wie viele Goldmedaillen gewann Witali Scherbo bei den Olympischen Spielen 1992 in Barcelona?",
+      "antworten": [
+        "Drei",
+        "Vier",
+        "Fünf",
+        "Sechs"
+      ],
+      "richtig": 3,
+      "erklaerung": "Witali Scherbo gewann 1992 in Barcelona sechs Goldmedaillen bei denselben Spielen – eine der größten Leistungen der Turngeschichte."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Bei welchen Olympischen Spielen wurde Andreas Wecker Olympiasieger am Reck?",
+      "antworten": [
+        "1988 in Seoul",
+        "1992 in Barcelona",
+        "1996 in Atlanta",
+        "2000 in Sydney"
+      ],
+      "richtig": 2,
+      "erklaerung": "Andreas Wecker holte 1996 in Atlanta Olympia-Gold am Reck."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Was bedeutet „Halbgerät“ in der DTB-Pflicht?",
+      "antworten": [
+        "Eine Übung, die nur zur Hälfte zählt",
+        "Ein Gerät, das nur halb so hoch ist",
+        "Eine Übung, die man nur halb turnen muss",
+        "Ein Gerät nur für die AK 11"
       ],
       "richtig": 0,
-      "erklaerung": "Zou Kai aus China wurde 2008 in Peking Olympiasieger am Reck. Fabian Hambüchen gewann dort Bronze."
+      "erklaerung": "Pferd und Pilz werden zusammengezählt und durch 2 geteilt – genauso die zwei Sprünge. Jede Übung zählt also nur halb."
     },
     {
       "rubrik": "NW",
-      "frage": "Was ist ein Kurbet?",
+      "frage": "Was ist eine Endorolle?",
       "antworten": [
-        "Ein Griff am Reck",
-        "Ein schnelles Zusammenschnappen aus dem Handstand, damit man mit Schwung abspringt",
-        "Eine Rolle rückwärts durch den Handstand",
-        "Ein Halteteil an den Ringen"
+        "Eine Rolle rückwärts mit geschlossenen Beinen",
+        "Eine Rolle vorwärts mit gegrätschten Beinen",
+        "Ein Salto am Ende der Übung",
+        "Eine Drehung am Reck"
       ],
       "richtig": 1,
-      "erklaerung": "Beim Kurbet werden die Beine aus dem Handstand kräftig zum Boden geschnellt. Das braucht man zum Beispiel nach dem Rondat und beim Rondatsprung."
+      "erklaerung": "Die Endorolle ist eine Rolle vorwärts mit gegrätschten Beinen. In der Boden-Pflicht drückst du dich danach in den Handstand."
     },
     {
       "rubrik": "NW",
-      "frage": "Wie viele Punkte bringt in der DTB-Pflicht der Standbonus nach Abgang oder Sprung?",
+      "frage": "Wie lange musst du die Standwaage seitlings in der Boden-Pflicht AK 11/12 halten?",
       "antworten": [
-        "0,1",
-        "0,2",
-        "0,5",
-        "1,0"
+        "1 Sekunde",
+        "2 Sekunden",
+        "3 Sekunden",
+        "5 Sekunden"
       ],
       "richtig": 1,
-      "erklaerung": "Für einen sicheren Stand gibt es 0,20 Punkte extra: Füße geschlossen (höchstens fußbreit offen) und Oberkörper aufrecht."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Wie viel ist beim Rondatsprung der AK 11/12 der Flick-Flack am Ende (Teil 4) wert?",
-      "antworten": [
-        "1,0 Punkte",
-        "2,0 Punkte",
-        "3,0 Punkte",
-        "4,0 Punkte"
-      ],
-      "richtig": 1,
-      "erklaerung": "Teil 4, der Flick-Flack in den Stand, ist 2,0 Punkte wert. Rondat aufs Brett bringt 1,0, der Sprungüberschlag rückwärts 3,0 und der Kurbet 4,0 – zusammen 10,0."
+      "erklaerung": "In Teil 7 steht „– 2 s –“: Die Standwaage seitlings mit Handfassung von innen wird 2 Sekunden gehalten. Sie ist 0,2 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Reicht ein A-Teil an den Ringen?",
-    "situation": "Ein Turner der AK 12 turnt bei den Deutschen Jugendmeisterschaften an den Ringen seine Kür. Als Schwungelement zeigt er nur ein einfaches Element mit Schwierigkeit A, das er sauber turnt.",
-    "frage": "Hat er damit die Anforderung an ein Schwungelement in der AK 12 erfüllt?",
+    "titel": "Noch eine Matte unter das Reck?",
+    "situation": "Ein Turner der AK 12 turnt bei einem Wettkampf seine Kür am Reck. Darin zeigt er ein Flugelement, bei dem er die Stange loslässt und wieder fasst. Sein Trainer legt dafür vorher eine zusätzliche 10 Zentimeter dicke Matte unter das Reck.",
+    "frage": "Ist diese Zusatzmatte in der Kür der AK 12 erlaubt?",
     "antworten": [
-      "Ja, in der AK 12 reicht ein Schwungelement mit Schwierigkeit A",
-      "Nein, es muss mindestens ein B-Teil sein",
-      "Nein, es muss mindestens ein C-Teil sein"
+      "Ja, für Flugelemente ist am Reck eine weitere 10-cm-Matte erlaubt",
+      "Nein, Zusatzmatten gibt es nur am Pauschenpferd",
+      "Nein, Zusatzmatten sind in der Kür ganz verboten"
     ],
     "richtig": 0,
-    "erklaerung": "Laut den Kür-Regeln für die AK 12 reicht an den Ringen ein Schwungelement mit Schwierigkeit A. Bewertet wird sonst nach dem Code de Pointage mit den Anforderungen für Junioren."
+    "erklaerung": "Laut den Kür-Regeln für die AK 12 darf am Reck eine weitere 10-cm-Matte für Flugelemente liegen. Auch an anderen Geräten gibt es Zusatzmatten: am Barren 10 cm Weichmatte für den Abgang, am Pferd bis 20 cm als Absprunghilfe."
   },
   "lexikon": [
     {
@@ -1291,9 +1269,23 @@
     {
       "begriff": "Fachjury",
       "erklaerung": "Eine Gruppe von Expertinnen und Experten, die etwas beurteilt oder auswählt – zum Beispiel die Kandidaten für eine Wahl."
+    },
+    {
+      "begriff": "Sportakrobatik",
+      "erklaerung": "Turnen mit Partnern statt an Geräten: Zu zweit, zu dritt oder zu viert zeigen die Sportler Pyramiden, Würfe und Handstände – alles zu Musik."
     }
   ],
   "quizGestellt": [
+    "Akro-EM 2027 Pesaro",
+    "Akro-EM Nachwuchs zuerst 18.–21. März",
+    "European Club Cup Runde 2 neun Vereine",
+    "Kochan Ziel Olympia 2028 Los Angeles",
+    "Bewegungshorizonte Kuppelsaal 20. Februar",
+    "Scherbo sechs Gold 1992 Barcelona",
+    "Wecker Reck-Gold 1996 Atlanta",
+    "Halbgerät Bedeutung",
+    "Endorolle Bedeutung",
+    "Boden Teil 7 Standwaage 2 s AK 11/12",
     "Turner des Jahres 2026 zwölf Nominierte",
     "Turner des Jahres Wahl 50:50 Journalisten Fans",
     "Varfolomeev nominiert Turnerin des Jahres RSG",
@@ -1583,19 +1575,10 @@
     "Trampolin olympisch seit 2000",
     "Trampolin ToF Flugzeit",
     "Trampolin HD Mitte Tuch",
-    "Reck Teil 4a zwei Riesenfelgen AK 11/12",
-    "Trampolin Nachwuchs Nanjing",
-    "Straubenhardt gegen Koblenz",
-    "Frauen-Bundesliga Esslingen",
-    "RSG-Finale Leverkusen Schmiden",
-    "Landeskadertest Hohenschönhausen",
-    "Thomasflanke Kurt Thomas",
-    "Hambüchen WM Reck 2007",
-    "RSG Rangpunkte Tagessieg 8",
-    "Synchron Trampolin Bedeutung",
-    "Sprung Anlauf 25 m AK 11/12"
+    "Reck Teil 4a zwei Riesenfelgen AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Kür AK 12 Reck Zusatzmatte 10 cm Flugelemente erlaubt",
     "Kür AK 12 Ringe Schwungelement A reicht",
     "Pferd 5b Tschechenkehre Mehrwert 1,0 AK 11/12",
     "Pferd Pilz Endwertung 9,90 AK 11/12",
