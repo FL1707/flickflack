@@ -1,82 +1,98 @@
 {
-  "aktualisiert": "2026-12-13T05:39:16+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-13",
-  "gruss": "Guten Morgen und einen schönen dritten Advent! Heute endet die dritte Runde im European Club Cup – danach steht fest, welche acht Vereine ins Viertelfinale kommen. Außerdem stellen wir euch die Akrobatik-EM 2027 in Italien vor, für die es jetzt Tickets gibt.",
-  "quizId": "2026-12-13",
+  "aktualisiert": "2026-12-14T05:40:27+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-14",
+  "gruss": "Guten Morgen und einen guten Start in die Woche! Unser neuer Turner der Woche ist Timo Eder – er steht auch auf der Liste für die Wahl zum Turner des Jahres. Gestern ist die dritte Runde im European Club Cup zu Ende gegangen; die Ergebnisse bringen wir, sobald sie feststehen.",
+  "quizId": "2026-12-14",
   "zahlDesTages": {
-    "zahl": "13",
-    "text": "Heute, am 13. Dezember, endet die dritte Runde des European Club Cup der Männer. Bis dahin müssen alle Vereine ihre Übungen auf Video aufgenommen haben."
+    "zahl": "14",
+    "text": "Platz 14 im Mehrkampf erreichte Timo Eder bei der WM 2026 in Rotterdam – kein deutscher Turner war dort besser."
   },
   "turnerDerWoche": {
-    "name": "Sanne Wevers",
-    "land": "Niederlande · Topsport Noord Heerenveen",
+    "name": "Timo Eder",
+    "land": "Deutschland · MTV Ludwigsburg",
     "sparte": "Gerätturnen",
-    "text": "Sie war 2016 Olympiasiegerin am Schwebebalken und eine der elegantesten Balkenturnerinnen der Welt. Bei der Heim-WM in Rotterdam hat sie sich jetzt vom Leistungssport verabschiedet – der Weltturnverband hat ihr gerade einen Rückblick gewidmet.",
+    "text": "Er ist einer von sechs Männern, die zum Turner des Jahres 2026 gewählt werden können. Bei der WM in Rotterdam war er im Mehrkampf der beste Deutsche.",
     "profil": {
-      "geboren": "1991-09-17",
-      "geburtsort": "Leeuwarden (Niederlande)",
-      "nation": "Niederlande",
-      "verein": "Topsport Noord Heerenveen",
-      "trainer": "Vincent Wevers (ihr Vater)",
+      "geboren": "2005-06-11",
+      "geburtsort": "Ludwigsburg",
+      "nation": "Deutschland",
+      "verein": "MTV Ludwigsburg",
+      "trainer": "Thomas Andergassen und Jörg Schwaiger",
       "sparte": "Gerätturnen",
-      "paradegeraet": "Schwebebalken",
+      "paradegeraet": "Boden und Pauschenpferd",
       "erfolge": [
-        "Olympiasiegerin am Schwebebalken 2016 in Rio de Janeiro",
-        "WM-Silber am Schwebebalken 2015 in Glasgow",
-        "Europameisterin am Schwebebalken 2018 in Glasgow und 2023 in Antalya",
-        "EM-Bronze am Stufenbarren 2015 in Montpellier",
-        "EM-Bronze mit der niederländischen Mannschaft 2018 und 2023",
-        "Niederländische Sportlerin des Jahres 2016"
+        "Europameister im Mixed-Wettbewerb 2025 in Leipzig (zusammen mit Karina Schönmaier)",
+        "EM-Bronze am Barren 2025 in Leipzig",
+        "Deutscher Meister im Mehrkampf und am Boden 2025 in Dresden",
+        "Silber am Boden bei der Junioren-WM 2023 in Antalya",
+        "Teilnahme an den Olympischen Spielen 2024 in Paris",
+        "Platz 14 im Mehrkampf bei der WM 2026 in Rotterdam – bester Deutscher"
       ],
       "fakten": [
-        "Sie hat eine Zwillingsschwester: Lieke Wevers ist sechs Minuten jünger und turnte ebenfalls im Nationalteam.",
-        "Am Schwebebalken gibt es ein Element mit ihrem Namen: eine doppelte Drehung auf einem Bein, bei der das andere Bein die ganze Zeit waagerecht nach vorn gestreckt bleibt.",
-        "2016 wurde sie die erste niederländische Turnerin, die bei Olympia Gold in einer Einzelwertung gewann.",
-        "Bei der Abschlussfeier der Olympischen Spiele in Rio trug sie die Fahne der Niederlande.",
-        "Ihre erste Weltmeisterschaft turnte sie 2007 in Stuttgart."
+        "Mit drei Jahren hat er beim MTV Ludwigsburg mit dem Turnen angefangen.",
+        "Mit neun Jahren wechselte er ans Kunst-Turn-Forum in Stuttgart. Dort trainiert er rund 25 Stunden pro Woche – und hilft manchmal selbst beim Training der jüngeren Turner.",
+        "In der Olympia-Qualifikation 2024 turnte er überraschend die höchste Mehrkampf-Punktzahl (82,675). Dadurch kam er ins Olympiateam für Paris.",
+        "Bei der WM 2026 zeigte er zum ersten Mal international einen neuen Sprung mit dreifacher Schraube.",
+        "Beim Aufstiegsfinale der Bundesliga 2026 gewann er für Ludwigsburg alle sechs seiner Duelle."
       ],
       "stationen": [
         {
-          "zeit": "2004",
-          "text": "Erster großer Wettkampf: Junioren-EM in Amsterdam"
+          "zeit": "Mit 9 Jahren",
+          "text": "Wechsel vom MTV Ludwigsburg ans Kunst-Turn-Forum Stuttgart"
         },
         {
-          "zeit": "2007",
-          "text": "Erste Weltmeisterschaft in Stuttgart"
-        },
-        {
-          "zeit": "2010",
-          "text": "Bei der WM in Rotterdam zeigt sie ihr neues Element – es bekommt ihren Namen"
-        },
-        {
-          "zeit": "2016",
-          "text": "Olympiasiegerin am Schwebebalken in Rio de Janeiro"
+          "zeit": "2018",
+          "text": "Deutscher Jugendmeister im Mehrkampf"
         },
         {
           "zeit": "2023",
-          "text": "Zweiter Europameistertitel am Balken in Antalya"
+          "text": "Silber am Boden bei der Junioren-WM und erste Medaille bei den Deutschen Meisterschaften der Großen"
+        },
+        {
+          "zeit": "2024",
+          "text": "Olympische Spiele in Paris"
+        },
+        {
+          "zeit": "2025",
+          "text": "Deutscher Mehrkampfmeister und Europameister im Mixed"
         },
         {
           "zeit": "2026",
-          "text": "Abschied vom Leistungssport bei der Heim-WM in Rotterdam"
+          "text": "WM in Rotterdam und Nominierung zum Turner des Jahres"
         }
       ],
       "bild": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/2015_European_Artistic_Gymnastics_Championships_-_Balance_beam_-_Sanne_Wevers_08.jpg/500px-2015_European_Artistic_Gymnastics_Championships_-_Balance_beam_-_Sanne_Wevers_08.jpg",
-        "seite": "https://commons.wikimedia.org/wiki/File:2015_European_Artistic_Gymnastics_Championships_-_Balance_beam_-_Sanne_Wevers_08.jpg",
-        "autor": "Pierre-Yves Beaudouin",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Timo_Eder_at_the_2026_Swiss_Cup_artistic_gymnastics_competition_in_Zurich_Switzerland_01.jpg/500px-Timo_Eder_at_the_2026_Swiss_Cup_artistic_gymnastics_competition_in_Zurich_Switzerland_01.jpg",
+        "seite": "https://commons.wikimedia.org/wiki/File:Timo_Eder_at_the_2026_Swiss_Cup_artistic_gymnastics_competition_in_Zurich_Switzerland_01.jpg",
+        "autor": "Quejaytee",
         "lizenz": "CC BY-SA 4.0",
         "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "hinweis": "Am Schwebebalken bei der EM in Montpellier, 19. April 2015"
+        "hinweis": "Am Pauschenpferd beim Swiss Cup in Zürich, 7. November 2026"
       },
       "quellen": [
-        "en.wikipedia.org",
-        "gymnastics.sport",
+        "de.wikipedia.org",
+        "dtb.de",
+        "deutsche-turnliga.de",
         "commons.wikimedia.org"
       ]
     }
   },
   "news": [
+    {
+      "id": "2026-12-10-langenegger-schweiz",
+      "rubrik": "INT",
+      "motiv": "ringe",
+      "datum": "2026-12-10",
+      "titel": "Mehr Schwierigkeit, weniger Wackler: Ein Schweizer plant 2027",
+      "teaser": "Florian Langenegger hat mit der Schweiz EM-Bronze gewonnen – jetzt will er schwerere Übungen turnen.",
+      "text": [
+        "Florian Langenegger aus der Schweiz hatte ein starkes Jahr. Bei der Europameisterschaft in Zagreb holte er mit der Schweizer Mannschaft Bronze und wurde im Mehrkampf Zehnter. Bei der WM in Rotterdam turnte er auf Platz 16 im Mehrkampf.",
+        "Die Schweizer Mannschaft wurde bei der WM Fünfte. Bis zu einer Medaille fehlte ihr weniger als ein Punkt. Die größte Baustelle des Teams sind laut Langenegger die Ringe.",
+        "Für 2027 hat der 23-Jährige einen Plan: Er will neue Elemente lernen und so seine D-Note erhöhen – und trotzdem so sicher turnen wie bisher. Das wichtigste Ziel ist die WM im Herbst 2027 in Chengdu (China). Dort werden die letzten Mannschafts-Startplätze für die Olympischen Spiele 2028 in Los Angeles vergeben.",
+        "Neben dem Training studiert Langenegger. Er trainiert im Schweizer Leistungszentrum in Magglingen."
+      ],
+      "quelle": "International Gymnast Magazine"
+    },
     {
       "id": "2026-12-11-turner-des-jahres-wahl",
       "rubrik": "DE",
@@ -202,35 +218,6 @@
         "Bei großen Turn-Wettkämpfen in Europa ist er oft dabei: Luigi, das Maskottchen des Europäischen Turnverbands. Er tanzt mit den Fans, jubelt den Turnerinnen und Turnern zu und sorgt in der Halle für gute Laune.",
         "Jetzt ist Luigi selbst im Finale – und zwar bei den „Mascot Awards 2026“. Das ist ein Wettbewerb, bei dem die beliebtesten Maskottchen ausgezeichnet werden. Veranstalter ist eine „Ruhmeshalle der Maskottchen“ in den USA. Der Hauptpreis heißt „Golden Reggy“.",
         "Ob Luigi gewinnt, entscheiden auch die Fans: Bis zum 20. Dezember kann man online abstimmen, sogar zweimal am Tag. Frag am besten deine Eltern, ob ihr gemeinsam mitmachen wollt."
-      ],
-      "quelle": "European Gymnastics"
-    },
-    {
-      "id": "2026-12-06-rsg-nachwuchspokal-bilanz",
-      "rubrik": "NW",
-      "motiv": "rsg",
-      "datum": "2026-12-06",
-      "titel": "Keine Spur von schüchtern: Der RSG-Nachwuchspokal soll bleiben",
-      "teaser": "Nach der Premiere in Berlin zieht die Deutsche Turnliga eine positive Bilanz – alle fünf Teams wollen 2027 wieder antreten.",
-      "text": [
-        "Beim DTL-Finale in Berlin gab es Ende November zum ersten Mal den Nachwuchspokal in der Rhythmischen Sportgymnastik. Dort turnten Mannschaften mit Gymnastinnen der Altersklassen 11 und 12. Den Pokal gewann das Team Schwaben vor dem Nachwuchsteam Berlin.",
-        "Warum gibt es den neuen Wettkampf? In den RSG-Bundesligen darf man erst ab 13 Jahren mitturnen. Für die AK 11 und 12 fehlte deshalb ein Mannschaftswettkampf. Die Leiterin der RSG-Liga, Birgit Beiße, war begeistert, wie mutig die Mädchen auf der großen Fläche auftraten.",
-        "Eine wichtige Regel: Bei acht Übungen mussten mindestens sechs verschiedene Gymnastinnen eingesetzt werden. So sammeln viele Mädchen Wettkampferfahrung – und lernen, nicht nur für sich, sondern für ihr Team zu turnen.",
-        "Alle fünf Mannschaften wollen 2027 wieder dabei sein. Einen Wunsch hat die Liga noch: mehr Zuschauer in der Halle. Denn Applaus von der Tribüne kann kein Livestream ersetzen."
-      ],
-      "quelle": "deutsche-turnliga.de"
-    },
-    {
-      "id": "2026-12-04-akro-em-pesaro",
-      "rubrik": "INT",
-      "motiv": "team",
-      "datum": "2026-12-04",
-      "titel": "Menschenpyramiden und Würfe: Akrobatik-EM 2027 in Italien",
-      "teaser": "Im März 2027 treffen sich Europas beste Sportakrobaten im italienischen Pesaro – jetzt gibt es Tickets.",
-      "text": [
-        "Kennt ihr Sportakrobatik? Dort turnt man nicht an Geräten, sondern mit Partnern: zu zweit, zu dritt oder zu viert. Einer steht unten und trägt, oben werden Handstände gezeigt, Partner werden in die Luft geworfen und wieder gefangen – alles zu Musik.",
-        "Die Europameisterschaften 2027 in dieser Sportart finden in Pesaro statt, einer Stadt an der Küste Italiens. Geturnt wird in der Vitrifrigo Arena. Der Europäische Turnverband hat jetzt den Ticketverkauf gestartet.",
-        "Zuerst sind vom 18. bis 21. März die jüngeren Altersklassen dran, also der Nachwuchs. Vom 24. bis 28. März folgen die Junioren und die Erwachsenen. Dann geht es um die Europameistertitel."
       ],
       "quelle": "European Gymnastics"
     }
@@ -801,137 +788,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "INT",
-      "frage": "In welcher Stadt finden die Europameisterschaften 2027 in der Sportakrobatik statt?",
+      "rubrik": "DE",
+      "frage": "Für welchen Verein turnt Timo Eder in der Bundesliga?",
       "antworten": [
-        "Pesaro (Italien)",
-        "Jerewan (Armenien)",
-        "Lissabon (Portugal)",
-        "Baku (Aserbaidschan)"
-      ],
-      "richtig": 0,
-      "erklaerung": "Die Akrobatik-EM 2027 ist in Pesaro an der italienischen Küste. Geturnt wird in der Vitrifrigo Arena."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Wer ist bei der Akrobatik-EM 2027 in Pesaro zuerst an der Reihe?",
-      "antworten": [
-        "Die Erwachsenen",
-        "Die jüngeren Altersklassen (Nachwuchs)",
-        "Nur die Junioren",
-        "Alle gleichzeitig"
+        "KTV Straubenhardt",
+        "MTV Ludwigsburg",
+        "SC Cottbus",
+        "TG Saar"
       ],
       "richtig": 1,
-      "erklaerung": "Vom 18. bis 21. März turnt der Nachwuchs, vom 24. bis 28. März folgen Junioren und Erwachsene."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Wie viele Vereine turnten in der zweiten Runde des European Club Cup der Männer mit?",
-      "antworten": [
-        "Vier",
-        "Sechs",
-        "Neun",
-        "Zwölf"
-      ],
-      "richtig": 2,
-      "erklaerung": "In Runde zwei waren neun Vereine aus sechs Ländern dabei. Geturnt wurde per Video in der eigenen Halle."
+      "erklaerung": "Timo Eder kommt aus Ludwigsburg und turnt seit 2021 für den MTV Ludwigsburg in der Deutschen Turnliga."
     },
     {
       "rubrik": "DE",
-      "frage": "Welches große Ziel hat Nationalturner Lucas Kochan?",
+      "frage": "Mit wem gewann Timo Eder 2025 in Leipzig EM-Gold im Mixed-Wettbewerb?",
       "antworten": [
-        "Die WM 2027 als Trainer",
-        "Die Olympischen Spiele 2028 in Los Angeles",
-        "Ein eigenes Element am Ringe",
-        "Die Bundesliga-Meisterschaft mit Cottbus"
-      ],
-      "richtig": 1,
-      "erklaerung": "Das erzählt er in der DTB-Videoserie „A Gymnast’s Story“: Sein großes Ziel sind die Olympischen Spiele 2028 in Los Angeles."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Wo zeigen Berliner und Brandenburger Vorführgruppen am 20. Februar 2027 ihre Shows bei den „Bewegungshorizonten“?",
-      "antworten": [
-        "In der Uber Arena",
-        "Im Horst-Korber-Sportzentrum",
-        "Im Kuppelsaal im Olympiapark",
-        "Im Sportforum Hohenschönhausen"
-      ],
-      "richtig": 2,
-      "erklaerung": "Neu ist der Kuppelsaal im Olympiapark – dort trainieren sonst die Gymnastinnen des Bundesstützpunkts."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Wie viele Goldmedaillen gewann Witali Scherbo bei den Olympischen Spielen 1992 in Barcelona?",
-      "antworten": [
-        "Drei",
-        "Vier",
-        "Fünf",
-        "Sechs"
+        "Helen Kevric",
+        "Pauline Schäfer-Betz",
+        "Elisabeth Seitz",
+        "Karina Schönmaier"
       ],
       "richtig": 3,
-      "erklaerung": "Witali Scherbo gewann 1992 in Barcelona sechs Goldmedaillen bei denselben Spielen – eine der größten Leistungen der Turngeschichte."
+      "erklaerung": "Timo Eder und Karina Schönmaier wurden 2025 Europameister im Mixed – der Wettbewerb wurde bei einer EM zum ersten Mal ausgetragen."
     },
     {
-      "rubrik": "DE",
-      "frage": "Bei welchen Olympischen Spielen wurde Andreas Wecker Olympiasieger am Reck?",
+      "rubrik": "INT",
+      "frage": "Welchen Platz erreichte Timo Eder im Mehrkampf der WM 2026 in Rotterdam?",
       "antworten": [
-        "1988 in Seoul",
-        "1992 in Barcelona",
-        "1996 in Atlanta",
-        "2000 in Sydney"
-      ],
-      "richtig": 2,
-      "erklaerung": "Andreas Wecker holte 1996 in Atlanta Olympia-Gold am Reck."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Was bedeutet „Halbgerät“ in der DTB-Pflicht?",
-      "antworten": [
-        "Eine Übung, die nur zur Hälfte zählt",
-        "Ein Gerät, das nur halb so hoch ist",
-        "Eine Übung, die man nur halb turnen muss",
-        "Ein Gerät nur für die AK 11"
+        "Platz 14",
+        "Platz 3",
+        "Platz 8",
+        "Platz 24"
       ],
       "richtig": 0,
-      "erklaerung": "Pferd und Pilz werden zusammengezählt und durch 2 geteilt – genauso die zwei Sprünge. Jede Übung zählt also nur halb."
+      "erklaerung": "Timo Eder wurde 14. und war damit der beste deutsche Turner im Mehrkampf-Finale."
     },
     {
-      "rubrik": "NW",
-      "frage": "Was ist eine Endorolle?",
+      "rubrik": "INT",
+      "frage": "Welche Medaille holte die Schweizer Männer-Mannschaft bei der EM 2026 in Zagreb?",
       "antworten": [
-        "Eine Rolle rückwärts mit geschlossenen Beinen",
-        "Eine Rolle vorwärts mit gegrätschten Beinen",
-        "Ein Salto am Ende der Übung",
-        "Eine Drehung am Reck"
+        "Gold",
+        "Silber",
+        "Bronze",
+        "Keine Medaille"
       ],
-      "richtig": 1,
-      "erklaerung": "Die Endorolle ist eine Rolle vorwärts mit gegrätschten Beinen. In der Boden-Pflicht drückst du dich danach in den Handstand."
+      "richtig": 2,
+      "erklaerung": "Die Schweiz gewann in Zagreb Mannschafts-Bronze. Florian Langenegger war dabei und wurde außerdem Zehnter im Mehrkampf."
     },
     {
-      "rubrik": "NW",
-      "frage": "Wie lange musst du die Standwaage seitlings in der Boden-Pflicht AK 11/12 halten?",
+      "rubrik": "INT",
+      "frage": "An welchem Gerät müssen sich die Schweizer Turner laut Florian Langenegger am meisten verbessern?",
       "antworten": [
-        "1 Sekunde",
-        "2 Sekunden",
-        "3 Sekunden",
-        "5 Sekunden"
+        "Boden",
+        "Sprung",
+        "Reck",
+        "Ringe"
+      ],
+      "richtig": 3,
+      "erklaerung": "Langenegger sagt, die größte Baustelle der Schweizer Mannschaft sind die Ringe."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Welcher Deutsche wurde 2007 in Stuttgart Weltmeister am Reck?",
+      "antworten": [
+        "Fabian Hambüchen",
+        "Andreas Wecker",
+        "Marcel Nguyen",
+        "Eberhard Gienger"
+      ],
+      "richtig": 0,
+      "erklaerung": "Fabian Hambüchen wurde 2007 bei der Heim-WM in Stuttgart Weltmeister am Reck. 2016 wurde er dann auch Olympiasieger."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Nach welchem Turner ist die Thomasflanke benannt, die du am Pilz turnst?",
+      "antworten": [
+        "Nach einem Japaner",
+        "Nach Kurt Thomas aus den USA",
+        "Nach einem Schweizer Trainer",
+        "Nach einem deutschen Kampfrichter"
       ],
       "richtig": 1,
-      "erklaerung": "In Teil 7 steht „– 2 s –“: Die Standwaage seitlings mit Handfassung von innen wird 2 Sekunden gehalten. Sie ist 0,2 Punkte wert."
+      "erklaerung": "Die Thomasflanke ist eine Kreis-Flanke mit gegrätschten Beinen. Sie ist nach dem US-Amerikaner Kurt Thomas benannt."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was zeigt die D-Note an?",
+      "antworten": [
+        "Wie sauber die Übung geturnt wurde",
+        "Wie lange die Übung gedauert hat",
+        "Wie schwierig die Elemente der Übung sind",
+        "Wie gut die Landung war"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die D-Note ist die Schwierigkeitsnote. Sauberkeit und Landung bewertet die E-Note."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Wie viel wird in der E-Note für einen Sturz abgezogen?",
+      "antworten": [
+        "0,3 Punkte",
+        "1,0 Punkte",
+        "0,5 Punkte",
+        "2,0 Punkte"
+      ],
+      "richtig": 1,
+      "erklaerung": "Für einen Sturz gibt es 1,0 Punkte Abzug. Kleine Fehler kosten 0,1, mittlere 0,3 und große 0,5."
+    },
+    {
+      "rubrik": "Pflicht",
+      "frage": "Wie hoch muss der Rückschwung in der Ringe-Pflicht der AK 11/12 vor dem Felgumschwung sein?",
+      "antworten": [
+        "Genau waagerecht",
+        "30° über waagerecht",
+        "Bis in den Handstand",
+        "Höhe spielt keine Rolle"
+      ],
+      "richtig": 1,
+      "erklaerung": "In Teil 6 steht: Rückschwung 30° über waagerecht. Ist er zu niedrig, gibt es Abzug."
     }
   ],
   "kampfrichter": {
-    "titel": "Noch eine Matte unter das Reck?",
-    "situation": "Ein Turner der AK 12 turnt bei einem Wettkampf seine Kür am Reck. Darin zeigt er ein Flugelement, bei dem er die Stange loslässt und wieder fasst. Sein Trainer legt dafür vorher eine zusätzliche 10 Zentimeter dicke Matte unter das Reck.",
-    "frage": "Ist diese Zusatzmatte in der Kür der AK 12 erlaubt?",
+    "titel": "Ein Teil an den Ringen vergessen",
+    "situation": "Ein Turner der AK 11/12 turnt seine Pflichtübung an den Ringen. Nach dem Drücker in den Handstand vergisst er Teil 4: Er senkt sich nicht über den Stütz zum Strecksturzhang ab, sondern turnt gleich weiter. Alles andere zeigt er sauber.",
+    "frage": "Wie viel wird für das fehlende Teil abgezogen?",
     "antworten": [
-      "Ja, für Flugelemente ist am Reck eine weitere 10-cm-Matte erlaubt",
-      "Nein, Zusatzmatten gibt es nur am Pauschenpferd",
-      "Nein, Zusatzmatten sind in der Kür ganz verboten"
+      "0,5 Punkte – ein großer Fehler",
+      "0,8 Punkte – der Wert des Teils",
+      "1,1 Punkte – Wert plus 0,3 Zusatzabzug",
+      "Die ganze Übung zählt nicht"
     ],
-    "richtig": 0,
-    "erklaerung": "Laut den Kür-Regeln für die AK 12 darf am Reck eine weitere 10-cm-Matte für Flugelemente liegen. Auch an anderen Geräten gibt es Zusatzmatten: am Barren 10 cm Weichmatte für den Abgang, am Pferd bis 20 cm als Absprunghilfe."
+    "richtig": 1,
+    "erklaerung": "Lässt ein Turner ein Element weg, wird nur dessen Wert abgezogen. Das Senken zum Strecksturzhang ist 0,8 Punkte wert. Einen Zusatzabzug von 0,3 gibt es nur, wenn eine Kreis-Flanke (Pferd/Pilz) oder eine Riesenfelge (Reck) fehlt."
   },
   "lexikon": [
     {
@@ -1276,6 +1264,16 @@
     }
   ],
   "quizGestellt": [
+    "Eder Verein MTV Ludwigsburg",
+    "Eder Schönmaier Mixed-Gold EM 2025",
+    "Eder WM Rotterdam Platz 14",
+    "Schweiz Mannschafts-Bronze EM 2026 Zagreb",
+    "Langenegger Schweiz Baustelle Ringe",
+    "Hambüchen Reck-Weltmeister 2007 Stuttgart",
+    "Thomasflanke Kurt Thomas",
+    "D-Note Bedeutung",
+    "Sturz Abzug 1,0",
+    "Ringe Rückschwung 30° AK 11/12",
     "Akro-EM 2027 Pesaro",
     "Akro-EM Nachwuchs zuerst 18.–21. März",
     "European Club Cup Runde 2 neun Vereine",
@@ -1565,19 +1563,10 @@
     "Schäfer Schwebebalken",
     "Gerätepunkte 6:6 Scorepunkte entscheiden",
     "Schwebebalken 10 cm breit",
-    "Boden Anlauf drei Schritte AK 11/12",
-    "Nanjing AK 11/12 Mädchen 90 Starterinnen",
-    "Nanjing AK 11/12 Mädchen Doppelsieg China",
-    "Stuttgart vier Punkte vor Chemnitz",
-    "Chemnitz höchste Gesamtpunktzahl Frauen",
-    "3. BL Nord Unentschieden beide weiter",
-    "Yang Wei Mehrkampf-Gold 2008",
-    "Trampolin olympisch seit 2000",
-    "Trampolin ToF Flugzeit",
-    "Trampolin HD Mitte Tuch",
-    "Reck Teil 4a zwei Riesenfelgen AK 11/12"
+    "Boden Anlauf drei Schritte AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Ringe Senken Strecksturzhang weggelassen 0,8 AK 11/12",
     "Kür AK 12 Reck Zusatzmatte 10 cm Flugelemente erlaubt",
     "Kür AK 12 Ringe Schwungelement A reicht",
     "Pferd 5b Tschechenkehre Mehrwert 1,0 AK 11/12",
