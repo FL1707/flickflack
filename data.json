@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-14T05:40:27+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-14",
-  "gruss": "Guten Morgen und einen guten Start in die Woche! Unser neuer Turner der Woche ist Timo Eder – er steht auch auf der Liste für die Wahl zum Turner des Jahres. Gestern ist die dritte Runde im European Club Cup zu Ende gegangen; die Ergebnisse bringen wir, sobald sie feststehen.",
-  "quizId": "2026-12-14",
+  "aktualisiert": "2026-12-15T05:39:48+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-15",
+  "gruss": "Guten Morgen! Heute geht es um Parkour: Die Deutsche Turnjugend testet neue Stationen, die bald bei den Bundesjugendspielen in der Schule dabei sein sollen. Die Ergebnisse der dritten Runde im European Club Cup sind noch nicht veröffentlicht – wir bringen sie, sobald sie feststehen.",
+  "quizId": "2026-12-15",
   "zahlDesTages": {
-    "zahl": "14",
-    "text": "Platz 14 im Mehrkampf erreichte Timo Eder bei der WM 2026 in Rotterdam – kein deutscher Turner war dort besser."
+    "zahl": "59",
+    "text": "59 Lehrkräfte und Fachleute haben in Gotha neue Parkour-Stationen für die Bundesjugendspiele ausprobiert."
   },
   "turnerDerWoche": {
     "name": "Timo Eder",
@@ -79,19 +79,19 @@
   },
   "news": [
     {
-      "id": "2026-12-10-langenegger-schweiz",
-      "rubrik": "INT",
-      "motiv": "ringe",
-      "datum": "2026-12-10",
-      "titel": "Mehr Schwierigkeit, weniger Wackler: Ein Schweizer plant 2027",
-      "teaser": "Florian Langenegger hat mit der Schweiz EM-Bronze gewonnen – jetzt will er schwerere Übungen turnen.",
+      "id": "2026-12-14-parkour-bundesjugendspiele",
+      "rubrik": "NW",
+      "motiv": "sprung",
+      "datum": "2026-12-14",
+      "titel": "Springen, klettern, balancieren: Parkour soll in die Bundesjugendspiele",
+      "teaser": "Die Deutsche Turnjugend entwickelt einen Parkour-Wettbewerb für die Schule – Lehrkräfte haben ihn jetzt getestet.",
       "text": [
-        "Florian Langenegger aus der Schweiz hatte ein starkes Jahr. Bei der Europameisterschaft in Zagreb holte er mit der Schweizer Mannschaft Bronze und wurde im Mehrkampf Zehnter. Bei der WM in Rotterdam turnte er auf Platz 16 im Mehrkampf.",
-        "Die Schweizer Mannschaft wurde bei der WM Fünfte. Bis zu einer Medaille fehlte ihr weniger als ein Punkt. Die größte Baustelle des Teams sind laut Langenegger die Ringe.",
-        "Für 2027 hat der 23-Jährige einen Plan: Er will neue Elemente lernen und so seine D-Note erhöhen – und trotzdem so sicher turnen wie bisher. Das wichtigste Ziel ist die WM im Herbst 2027 in Chengdu (China). Dort werden die letzten Mannschafts-Startplätze für die Olympischen Spiele 2028 in Los Angeles vergeben.",
-        "Neben dem Training studiert Langenegger. Er trainiert im Schweizer Leistungszentrum in Magglingen."
+        "Bei den Bundesjugendspielen kennst du vielleicht Laufen, Werfen und Springen oder auch Turnen. Bald könnte noch etwas Neues dazukommen: Parkour. Dabei überwindet man Hindernisse mit Sprüngen, Rollen, Klettern und Balancieren – möglichst geschickt und flüssig.",
+        "Die Deutsche Turnjugend arbeitet an einem eigenen Parkour-Wettbewerb für Schulen. Es gibt Bewegungsaufgaben aus sechs Kategorien und dazu Stationskarten, auf denen jede Aufgabe erklärt ist. An Schulen in ganz Deutschland werden sie gerade ausprobiert.",
+        "Ende November trafen sich in Gotha (Thüringen) 59 Teilnehmende, vor allem Lehrkräfte. Sie bauten die Stationen auf, probierten die Aufgaben selbst aus und sprachen über Anleitung, Sicherheit und Bewertung. Es gab Stationen für die Klassen 1 bis 4 und für die Klassen 5 bis 10. Das Material kam sehr gut an – viele wollen es an ihrer Schule weiter testen.",
+        "Jetzt wird alles noch einmal überarbeitet. Anfang 2027 will die Turnjugend mit dem zuständigen Ministerium sprechen, damit Parkour offiziell in die Bundesjugendspiele aufgenommen werden kann."
       ],
-      "quelle": "International Gymnast Magazine"
+      "quelle": "Deutscher Turner-Bund (dtb.de)"
     },
     {
       "id": "2026-12-11-turner-des-jahres-wahl",
@@ -136,6 +136,21 @@
         "Der Test ist nicht nur für den Kader wichtig. Weil alle nach denselben Aufgaben geprüft werden, sehen Trainer genau, wie sich Kraft und Körpergefühl entwickeln. So können sie das Training passend planen."
       ],
       "quelle": "Berliner Turn- und Freizeitsport-Bund"
+    },
+    {
+      "id": "2026-12-10-langenegger-schweiz",
+      "rubrik": "INT",
+      "motiv": "ringe",
+      "datum": "2026-12-10",
+      "titel": "Mehr Schwierigkeit, weniger Wackler: Ein Schweizer plant 2027",
+      "teaser": "Florian Langenegger hat mit der Schweiz EM-Bronze gewonnen – jetzt will er schwerere Übungen turnen.",
+      "text": [
+        "Florian Langenegger aus der Schweiz hatte ein starkes Jahr. Bei der Europameisterschaft in Zagreb holte er mit der Schweizer Mannschaft Bronze und wurde im Mehrkampf Zehnter. Bei der WM in Rotterdam turnte er auf Platz 16 im Mehrkampf.",
+        "Die Schweizer Mannschaft wurde bei der WM Fünfte. Bis zu einer Medaille fehlte ihr weniger als ein Punkt. Die größte Baustelle des Teams sind laut Langenegger die Ringe.",
+        "Für 2027 hat der 23-Jährige einen Plan: Er will neue Elemente lernen und so seine D-Note erhöhen – und trotzdem so sicher turnen wie bisher. Das wichtigste Ziel ist die WM im Herbst 2027 in Chengdu (China). Dort werden die letzten Mannschafts-Startplätze für die Olympischen Spiele 2028 in Los Angeles vergeben.",
+        "Neben dem Training studiert Langenegger. Er trainiert im Schweizer Leistungszentrum in Magglingen."
+      ],
+      "quelle": "International Gymnast Magazine"
     },
     {
       "id": "2026-12-09-european-club-cup-runde-2",
@@ -192,34 +207,6 @@
         "In der 2. und 3. Bundesliga geht es erst im September los. Dort wechseln einige Teams die Staffel: Der TSV Monheim turnt wieder im Norden, die Aufsteiger TG Allgäu und WTG Heckengäu kommen in den Süden und treffen schon am 9. Oktober direkt aufeinander. Neu in der 3. Bundesliga ist der TV Eschborn – er empfängt zum Start am 18. September gleich Nordmeister KTV Koblenz II."
       ],
       "quelle": "deutsche-turnliga.de"
-    },
-    {
-      "id": "2026-12-07-berlin-shows-2027",
-      "rubrik": "BER",
-      "motiv": "kalender",
-      "datum": "2026-12-07",
-      "titel": "Turn-Shows und Gymnastik: Das kommt 2027 nach Berlin",
-      "teaser": "Im Januar und Februar gibt es in Berlin gleich drei große Turn-Termine zum Zuschauen.",
-      "text": [
-        "Wer gerne zuschaut, sollte sich den 24. Januar 2027 merken: Dann kommt das Feuerwerk der Turnkunst nach Berlin. Die Arena-Show heißt diesmal „hope“ und ist zweimal in der Uber Arena zu sehen – um 14 Uhr und um 19 Uhr. Beim Feuerwerk zeigen Turner und Artisten Akrobatik ohne Wertung, also eine reine Show.",
-        "Vom 19. bis 21. Februar 2027 folgt das Berlin Team Masters im Horst-Korber-Sportzentrum. Dort turnen Gymnastinnen der Rhythmischen Sportgymnastik aus Deutschland und anderen Ländern – im Einzel, in Gruppen und zum Schluss im traditionellen Team-Finale. Es ist schon die sechste Auflage.",
-        "Am 20. Februar zeigen außerdem Vorführgruppen aus Berliner und Brandenburger Vereinen ihre Shows bei den „Bewegungshorizonten“. Neu ist der Ort: der Kuppelsaal im Olympiapark, wo sonst die Gymnastinnen des Bundesstützpunkts trainieren."
-      ],
-      "quelle": "btfb.de"
-    },
-    {
-      "id": "2026-12-07-luigi-maskottchen",
-      "rubrik": "INT",
-      "motiv": "medaille",
-      "datum": "2026-12-07",
-      "titel": "Daumen drücken für Luigi: Turn-Maskottchen im Finale",
-      "teaser": "Luigi, das Maskottchen des Europäischen Turnverbands, ist für einen Preis für die besten Maskottchen nominiert.",
-      "text": [
-        "Bei großen Turn-Wettkämpfen in Europa ist er oft dabei: Luigi, das Maskottchen des Europäischen Turnverbands. Er tanzt mit den Fans, jubelt den Turnerinnen und Turnern zu und sorgt in der Halle für gute Laune.",
-        "Jetzt ist Luigi selbst im Finale – und zwar bei den „Mascot Awards 2026“. Das ist ein Wettbewerb, bei dem die beliebtesten Maskottchen ausgezeichnet werden. Veranstalter ist eine „Ruhmeshalle der Maskottchen“ in den USA. Der Hauptpreis heißt „Golden Reggy“.",
-        "Ob Luigi gewinnt, entscheiden auch die Fans: Bis zum 20. Dezember kann man online abstimmen, sogar zweimal am Tag. Frag am besten deine Eltern, ob ihr gemeinsam mitmachen wollt."
-      ],
-      "quelle": "European Gymnastics"
     }
   ],
   "wettkaempfe": [
@@ -788,138 +775,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "DE",
-      "frage": "Für welchen Verein turnt Timo Eder in der Bundesliga?",
+      "rubrik": "NW",
+      "frage": "In welcher Stadt haben Lehrkräfte die neuen Parkour-Stationen für die Bundesjugendspiele getestet?",
       "antworten": [
-        "KTV Straubenhardt",
-        "MTV Ludwigsburg",
-        "SC Cottbus",
-        "TG Saar"
+        "Berlin",
+        "Gotha",
+        "Cottbus",
+        "Frankfurt"
       ],
       "richtig": 1,
-      "erklaerung": "Timo Eder kommt aus Ludwigsburg und turnt seit 2021 für den MTV Ludwigsburg in der Deutschen Turnliga."
+      "erklaerung": "Die Fortbildung fand am 26. November 2026 in Gotha in Thüringen statt. Knapp 60 Teilnehmende probierten dort die Stationen aus."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Aus wie vielen Kategorien bestehen die Bewegungsaufgaben im neuen Parkour-Wettbewerb der Deutschen Turnjugend?",
+      "antworten": [
+        "drei",
+        "vier",
+        "sechs",
+        "zehn"
+      ],
+      "richtig": 2,
+      "erklaerung": "Es gibt Bewegungsaufgaben aus sechs Kategorien, dazu passende Stationskarten."
     },
     {
       "rubrik": "DE",
-      "frage": "Mit wem gewann Timo Eder 2025 in Leipzig EM-Gold im Mixed-Wettbewerb?",
+      "frage": "Wie viele Stunden pro Woche trainiert Lucas Kochan laut der DTB-Serie „A Gymnast’s Story“ bis zu?",
       "antworten": [
-        "Helen Kevric",
-        "Pauline Schäfer-Betz",
-        "Elisabeth Seitz",
-        "Karina Schönmaier"
-      ],
-      "richtig": 3,
-      "erklaerung": "Timo Eder und Karina Schönmaier wurden 2025 Europameister im Mixed – der Wettbewerb wurde bei einer EM zum ersten Mal ausgetragen."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Welchen Platz erreichte Timo Eder im Mehrkampf der WM 2026 in Rotterdam?",
-      "antworten": [
-        "Platz 14",
-        "Platz 3",
-        "Platz 8",
-        "Platz 24"
-      ],
-      "richtig": 0,
-      "erklaerung": "Timo Eder wurde 14. und war damit der beste deutsche Turner im Mehrkampf-Finale."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Welche Medaille holte die Schweizer Männer-Mannschaft bei der EM 2026 in Zagreb?",
-      "antworten": [
-        "Gold",
-        "Silber",
-        "Bronze",
-        "Keine Medaille"
+        "10",
+        "20",
+        "30",
+        "50"
       ],
       "richtig": 2,
-      "erklaerung": "Die Schweiz gewann in Zagreb Mannschafts-Bronze. Florian Langenegger war dabei und wurde außerdem Zehnter im Mehrkampf."
+      "erklaerung": "Lucas Kochan trainiert bis zu 30 Stunden pro Woche – und ist nebenbei auch noch Familienvater."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Aus welchen Sportarten kommen die Nominierten für die Wahl zur Turnerin und zum Turner des Jahres 2026?",
+      "antworten": [
+        "Nur Gerätturnen",
+        "Gerätturnen und Trampolin",
+        "Gerätturnen, RSG und Trampolinturnen",
+        "Gerätturnen, RSG und Parkour"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die zwölf Nominierten kommen aus dem Gerätturnen, der Rhythmischen Sportgymnastik und dem Trampolinturnen."
+    },
+    {
+      "rubrik": "BER",
+      "frage": "Wo fand der Berliner Landeskadernominierungstest im Gerätturnen männlich statt?",
+      "antworten": [
+        "Im Sportforum Berlin in Hohenschönhausen",
+        "Im Olympiastadion",
+        "In der Uber Arena",
+        "Im Horst-Korber-Sportzentrum"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der BTFB veranstaltete den Test am 11. und 12. Dezember im Sportforum Berlin in Hohenschönhausen."
     },
     {
       "rubrik": "INT",
-      "frage": "An welchem Gerät müssen sich die Schweizer Turner laut Florian Langenegger am meisten verbessern?",
+      "frage": "Wer wurde 2008 in Peking Olympiasieger im Mehrkampf der Männer?",
       "antworten": [
-        "Boden",
-        "Sprung",
-        "Reck",
-        "Ringe"
-      ],
-      "richtig": 3,
-      "erklaerung": "Langenegger sagt, die größte Baustelle der Schweizer Mannschaft sind die Ringe."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Welcher Deutsche wurde 2007 in Stuttgart Weltmeister am Reck?",
-      "antworten": [
+        "Kohei Uchimura",
+        "Yang Wei",
         "Fabian Hambüchen",
-        "Andreas Wecker",
-        "Marcel Nguyen",
-        "Eberhard Gienger"
+        "Li Ning"
+      ],
+      "richtig": 1,
+      "erklaerung": "Yang Wei aus China gewann 2008 vor heimischem Publikum in Peking Gold im Mehrkampf. Silber holte Kohei Uchimura aus Japan."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Wo wurde Daiki Hashimoto aus Japan Olympiasieger im Mehrkampf?",
+      "antworten": [
+        "2016 in Rio de Janeiro",
+        "2021 in Tokio",
+        "2012 in London",
+        "2024 in Paris"
+      ],
+      "richtig": 1,
+      "erklaerung": "Daiki Hashimoto gewann die Mehrkampf-Goldmedaille bei den Olympischen Spielen in Tokio, die wegen der Corona-Pandemie erst 2021 stattfanden."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Wofür reiben sich Turner Magnesia an die Hände?",
+      "antworten": [
+        "Damit die Hände schöner aussehen",
+        "Damit die Hände trocken bleiben und besser greifen",
+        "Damit die Hände wärmer werden",
+        "Damit die Kampfrichter die Hände besser sehen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Magnesia ist ein weißes Pulver. Es nimmt Schweiß auf, so bleiben die Hände trocken und rutschen nicht so leicht vom Gerät."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Was ist der Kammgriff am Reck?",
+      "antworten": [
+        "Die Hände greifen von unten, die Handflächen zeigen zu dir",
+        "Die Hände greifen von oben, die Handrücken zeigen zu dir",
+        "Eine Hand greift von oben, die andere von unten",
+        "Man hängt nur an einer Hand"
       ],
       "richtig": 0,
-      "erklaerung": "Fabian Hambüchen wurde 2007 bei der Heim-WM in Stuttgart Weltmeister am Reck. 2016 wurde er dann auch Olympiasieger."
+      "erklaerung": "Beim Kammgriff (auch Untergriff) greifen die Hände von unten an die Stange, die Handflächen zeigen zu dir. Beim Ristgriff ist es umgekehrt."
     },
     {
-      "rubrik": "Geschichte",
-      "frage": "Nach welchem Turner ist die Thomasflanke benannt, die du am Pilz turnst?",
+      "rubrik": "NW",
+      "frage": "Wie viele Punkte ist der Schweizer (Handstand gegrätscht, 2 s halten) in der Barren-Pflicht der AK 11/12 wert?",
       "antworten": [
-        "Nach einem Japaner",
-        "Nach Kurt Thomas aus den USA",
-        "Nach einem Schweizer Trainer",
-        "Nach einem deutschen Kampfrichter"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die Thomasflanke ist eine Kreis-Flanke mit gegrätschten Beinen. Sie ist nach dem US-Amerikaner Kurt Thomas benannt."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Was zeigt die D-Note an?",
-      "antworten": [
-        "Wie sauber die Übung geturnt wurde",
-        "Wie lange die Übung gedauert hat",
-        "Wie schwierig die Elemente der Übung sind",
-        "Wie gut die Landung war"
+        "0,3",
+        "0,5",
+        "1,0",
+        "2,0"
       ],
       "richtig": 2,
-      "erklaerung": "Die D-Note ist die Schwierigkeitsnote. Sauberkeit und Landung bewertet die E-Note."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Wie viel wird in der E-Note für einen Sturz abgezogen?",
-      "antworten": [
-        "0,3 Punkte",
-        "1,0 Punkte",
-        "0,5 Punkte",
-        "2,0 Punkte"
-      ],
-      "richtig": 1,
-      "erklaerung": "Für einen Sturz gibt es 1,0 Punkte Abzug. Kleine Fehler kosten 0,1, mittlere 0,3 und große 0,5."
-    },
-    {
-      "rubrik": "Pflicht",
-      "frage": "Wie hoch muss der Rückschwung in der Ringe-Pflicht der AK 11/12 vor dem Felgumschwung sein?",
-      "antworten": [
-        "Genau waagerecht",
-        "30° über waagerecht",
-        "Bis in den Handstand",
-        "Höhe spielt keine Rolle"
-      ],
-      "richtig": 1,
-      "erklaerung": "In Teil 6 steht: Rückschwung 30° über waagerecht. Ist er zu niedrig, gibt es Abzug."
+      "erklaerung": "Teil 6 am Barren – Heben in den Handstand mit gegrätschten Beinen, 2 Sekunden halten – ist 1,0 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Ein Teil an den Ringen vergessen",
-    "situation": "Ein Turner der AK 11/12 turnt seine Pflichtübung an den Ringen. Nach dem Drücker in den Handstand vergisst er Teil 4: Er senkt sich nicht über den Stütz zum Strecksturzhang ab, sondern turnt gleich weiter. Alles andere zeigt er sauber.",
-    "frage": "Wie viel wird für das fehlende Teil abgezogen?",
+    "titel": "Bonus am Reck: Stalder mit großem Fehler",
+    "situation": "Ein Turner der AK 11/12 turnt am Reck das Bonusteil 4b: Riesenfelge, Stalder in den Handstand, Riesenfelge. Beim Stalder kommt er nicht richtig in den Handstand. Die Kampfrichter werten das als großen Fehler (0,5). Den Rest von Teil 4b turnt er sauber.",
+    "frage": "Was passiert mit dem Bonus und der Note?",
     "antworten": [
-      "0,5 Punkte – ein großer Fehler",
-      "0,8 Punkte – der Wert des Teils",
-      "1,1 Punkte – Wert plus 0,3 Zusatzabzug",
-      "Die ganze Übung zählt nicht"
+      "Nichts – der Bonus zählt trotzdem voll",
+      "Nur 0,5 Abzug für den großen Fehler, der Bonus bleibt",
+      "Der Bonus ist weg (0,5 weniger wert) und zusätzlich gibt es 0,5 Abzug für den großen Fehler",
+      "Der ganze Teil 4 zählt gar nicht"
     ],
-    "richtig": 1,
-    "erklaerung": "Lässt ein Turner ein Element weg, wird nur dessen Wert abgezogen. Das Senken zum Strecksturzhang ist 0,8 Punkte wert. Einen Zusatzabzug von 0,3 gibt es nur, wenn eine Kreis-Flanke (Pferd/Pilz) oder eine Riesenfelge (Reck) fehlt."
+    "richtig": 2,
+    "erklaerung": "Ein Bonusteil zählt nur voll, wenn kein großer Fehler (0,5) abgezogen wird und der Turner nicht stürzt. Sonst ist es 0,5 Punkte weniger wert – Teil 4b zählt dann wie 4a nur 1,0 statt 1,5. Der große Fehler wird außerdem ganz normal mit 0,5 abgezogen."
   },
   "lexikon": [
     {
@@ -1261,9 +1248,27 @@
     {
       "begriff": "Sportakrobatik",
       "erklaerung": "Turnen mit Partnern statt an Geräten: Zu zweit, zu dritt oder zu viert zeigen die Sportler Pyramiden, Würfe und Handstände – alles zu Musik."
+    },
+    {
+      "begriff": "Parkour",
+      "erklaerung": "Eine Sportart, bei der man Hindernisse mit Sprüngen, Rollen, Klettern und Balancieren möglichst flüssig überwindet."
+    },
+    {
+      "begriff": "Bundesjugendspiele",
+      "erklaerung": "Ein Sportwettbewerb an Schulen in ganz Deutschland. Es gibt ihn in Leichtathletik, Schwimmen und Turnen – alle Schülerinnen und Schüler machen mit."
     }
   ],
   "quizGestellt": [
+    "Parkour Bundesjugendspiele Fortbildung Gotha",
+    "Parkour Wettbewerb sechs Kategorien",
+    "Kochan bis zu 30 Trainingsstunden pro Woche",
+    "Turner des Jahres Nominierte drei Sparten",
+    "Landeskadertest Sportforum Hohenschönhausen",
+    "Yang Wei Olympia-Mehrkampf 2008 Peking",
+    "Hashimoto Olympia-Mehrkampf 2021 Tokio",
+    "Magnesia wofür",
+    "Kammgriff Bedeutung",
+    "Barren Teil 6 Schweizer 1,0 AK 11/12",
     "Eder Verein MTV Ludwigsburg",
     "Eder Schönmaier Mixed-Gold EM 2025",
     "Eder WM Rotterdam Platz 14",
@@ -1553,19 +1558,10 @@
     "Zou Jingyuan Barren Tokio",
     "Halteteil gar nicht gehalten 0,5",
     "Kür Sprung Weichmatte 3,6 AK 12",
-    "Rondatsprung Kurbet 4,0 AK 11/12",
-    "Mannheim gewinnt Frauen-Saison 2026",
-    "Steglitz Abstieg 1. BL Frauen",
-    "Nanjing Synchron AK 11/12 Bronze",
-    "Drei Männer-Teams 10 Punkte",
-    "3. BL Nord Staffelsieger Koblenz II",
-    "Hambüchen Silber 2012",
-    "Schäfer Schwebebalken",
-    "Gerätepunkte 6:6 Scorepunkte entscheiden",
-    "Schwebebalken 10 cm breit",
-    "Boden Anlauf drei Schritte AK 11/12"
+    "Rondatsprung Kurbet 4,0 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Reck 4b Stalder großer Fehler Bonus verloren AK 11/12",
     "Ringe Senken Strecksturzhang weggelassen 0,8 AK 11/12",
     "Kür AK 12 Reck Zusatzmatte 10 cm Flugelemente erlaubt",
     "Kür AK 12 Ringe Schwungelement A reicht",
