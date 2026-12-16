@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-15T05:39:48+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-15",
-  "gruss": "Guten Morgen! Heute geht es um Parkour: Die Deutsche Turnjugend testet neue Stationen, die bald bei den Bundesjugendspielen in der Schule dabei sein sollen. Die Ergebnisse der dritten Runde im European Club Cup sind noch nicht veröffentlicht – wir bringen sie, sobald sie feststehen.",
-  "quizId": "2026-12-15",
+  "aktualisiert": "2026-12-16T05:38:59+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-16",
+  "gruss": "Guten Morgen! Der Deutsche Turner-Bund hat seine Kaderliste für 2027 veröffentlicht – also, wer im nächsten Jahr zu den besten Turnerinnen, Turnern, Gymnastinnen und Trampolinturnern Deutschlands gehört. Ansonsten ist es eine ruhige Woche vor Weihnachten: Die Ergebnisse der dritten Runde im European Club Cup sind noch nicht veröffentlicht.",
+  "quizId": "2026-12-16",
   "zahlDesTages": {
-    "zahl": "59",
-    "text": "59 Lehrkräfte und Fachleute haben in Gotha neue Parkour-Stationen für die Bundesjugendspiele ausprobiert."
+    "zahl": "285",
+    "text": "285 Sportlerinnen und Sportler stehen 2027 in den Bundeskadern des DTB – im Gerätturnen, in der Rhythmischen Sportgymnastik und im Trampolinturnen zusammen."
   },
   "turnerDerWoche": {
     "name": "Timo Eder",
@@ -78,6 +78,21 @@
     }
   },
   "news": [
+    {
+      "id": "2026-12-15-kaderliste-2027",
+      "rubrik": "DE",
+      "motiv": "team",
+      "datum": "2026-12-15",
+      "titel": "Wer ist 2027 dabei? Die neue Kaderliste ist da",
+      "teaser": "Der Deutsche Turner-Bund hat festgelegt, wer im kommenden Jahr zu den Bundeskadern gehört – mit ganz viel Rhythmischer Sportgymnastik im Olympiakader.",
+      "text": [
+        "Jedes Jahr im Dezember legt der Deutsche Turner-Bund fest, wer im nächsten Jahr zum Bundeskader gehört. Für 2027 stehen jetzt die Listen im Gerätturnen, in der Rhythmischen Sportgymnastik und im Trampolinturnen fest. 2027 ist ein wichtiges Jahr: Dann beginnt die Jagd nach den Startplätzen für die Olympischen Spiele 2028 in Los Angeles.",
+        "Die höchste Stufe ist der Olympiakader. Dazu gehören diesmal sieben Sportlerinnen. Sechs davon kommen aus der Rhythmischen Sportgymnastik – weil die Gymnastinnen bei der Heim-WM in Frankfurt so stark waren. Angeführt wird die Gruppe von Olympiasiegerin Darja Varfolomeev. Sie hat schon einen Startplatz für Deutschland bei Olympia 2028 erturnt. Dazu kommen fünf Gymnastinnen der Nationalmannschaft Gruppe. Aus dem Gerätturnen ist Helen Kevric dabei, die bei der WM in Rotterdam Silber gewonnen hat.",
+        "Im Perspektivkader der Männer stehen 19 Turner, darunter Nils Dunkel, Timo Eder und Radomyr Stelmakh. Bei den Frauen gehören zum Beispiel Emma Malewski, Pauline Schäfer-Betz und Karina Schönmaier dazu. Im Trampolinturnen sind unter anderem Matthias Schuldt, Adrian Thomson, Fabian Vogel und Aurelia Eislöffel im Perspektivkader.",
+        "Darunter gibt es noch Nachwuchskader und Talentkader für jüngere Sportlerinnen und Sportler. Allein im Gerätturnen männlich sind es zusammen 80 Turner. Auch das Berliner Talent vom Pauschenpferd, über das wir letzte Woche berichtet haben, steht im Nachwuchskader."
+      ],
+      "quelle": "Deutscher Turner-Bund (dtb.de)"
+    },
     {
       "id": "2026-12-14-parkour-bundesjugendspiele",
       "rubrik": "NW",
@@ -775,138 +790,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "NW",
-      "frage": "In welcher Stadt haben Lehrkräfte die neuen Parkour-Stationen für die Bundesjugendspiele getestet?",
+      "rubrik": "DE",
+      "frage": "Welche Gerätturnerin gehört 2027 zum Olympiakader des Deutschen Turner-Bundes?",
       "antworten": [
-        "Berlin",
-        "Gotha",
-        "Cottbus",
-        "Frankfurt"
+        "Pauline Schäfer-Betz",
+        "Helen Kevric",
+        "Emma Malewski",
+        "Karina Schönmaier"
       ],
       "richtig": 1,
-      "erklaerung": "Die Fortbildung fand am 26. November 2026 in Gotha in Thüringen statt. Knapp 60 Teilnehmende probierten dort die Stationen aus."
+      "erklaerung": "Helen Kevric ist als einzige Gerätturnerin im Olympiakader – sie hat bei der WM 2026 in Rotterdam Silber gewonnen."
+    },
+    {
+      "rubrik": "RSG",
+      "frage": "Wie viele Gymnastinnen aus der Rhythmischen Sportgymnastik stehen 2027 im Olympiakader?",
+      "antworten": [
+        "Zwei",
+        "Vier",
+        "Sechs",
+        "Zehn"
+      ],
+      "richtig": 2,
+      "erklaerung": "Sechs: Olympiasiegerin Darja Varfolomeev und fünf Gymnastinnen der Nationalmannschaft Gruppe."
+    },
+    {
+      "rubrik": "RSG",
+      "frage": "Was hat Darja Varfolomeev für Deutschland schon geschafft?",
+      "antworten": [
+        "Einen Startplatz für die Olympischen Spiele 2028 erturnt",
+        "Die Deutsche Turnliga gegründet",
+        "Ein Element am Schwebebalken erfunden",
+        "Das Turnier der Meister gewonnen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut Deutschem Turner-Bund hat Darja Varfolomeev bereits einen Platz für Deutschland bei den Olympischen Spielen 2028 in Los Angeles erturnt."
     },
     {
       "rubrik": "NW",
-      "frage": "Aus wie vielen Kategorien bestehen die Bewegungsaufgaben im neuen Parkour-Wettbewerb der Deutschen Turnjugend?",
+      "frage": "Welchen Platz belegte das Turnteam Berlin-Halle im Finale der Nachwuchsbundesliga 2026?",
       "antworten": [
-        "drei",
-        "vier",
-        "sechs",
-        "zehn"
+        "Platz 1",
+        "Platz 2",
+        "Platz 3",
+        "Platz 4"
       ],
-      "richtig": 2,
-      "erklaerung": "Es gibt Bewegungsaufgaben aus sechs Kategorien, dazu passende Stationskarten."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Wie viele Stunden pro Woche trainiert Lucas Kochan laut der DTB-Serie „A Gymnast’s Story“ bis zu?",
-      "antworten": [
-        "10",
-        "20",
-        "30",
-        "50"
-      ],
-      "richtig": 2,
-      "erklaerung": "Lucas Kochan trainiert bis zu 30 Stunden pro Woche – und ist nebenbei auch noch Familienvater."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Aus welchen Sportarten kommen die Nominierten für die Wahl zur Turnerin und zum Turner des Jahres 2026?",
-      "antworten": [
-        "Nur Gerätturnen",
-        "Gerätturnen und Trampolin",
-        "Gerätturnen, RSG und Trampolinturnen",
-        "Gerätturnen, RSG und Parkour"
-      ],
-      "richtig": 2,
-      "erklaerung": "Die zwölf Nominierten kommen aus dem Gerätturnen, der Rhythmischen Sportgymnastik und dem Trampolinturnen."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Wo fand der Berliner Landeskadernominierungstest im Gerätturnen männlich statt?",
-      "antworten": [
-        "Im Sportforum Berlin in Hohenschönhausen",
-        "Im Olympiastadion",
-        "In der Uber Arena",
-        "Im Horst-Korber-Sportzentrum"
-      ],
-      "richtig": 0,
-      "erklaerung": "Der BTFB veranstaltete den Test am 11. und 12. Dezember im Sportforum Berlin in Hohenschönhausen."
+      "richtig": 3,
+      "erklaerung": "Das Turnteam Berlin-Halle wurde Vierter mit 202,55 Punkten. Gewonnen hat das Turnteam Nord."
     },
     {
       "rubrik": "INT",
-      "frage": "Wer wurde 2008 in Peking Olympiasieger im Mehrkampf der Männer?",
+      "frage": "Bei welchem Wettkampf werden 2027 laut Florian Langenegger die letzten Mannschafts-Startplätze für Olympia 2028 vergeben?",
       "antworten": [
-        "Kohei Uchimura",
-        "Yang Wei",
+        "EM in Jerewan",
+        "WM in Chengdu",
+        "Turnier der Meister in Cottbus",
+        "Gymnaestrada in Lissabon"
+      ],
+      "richtig": 1,
+      "erklaerung": "Bei der WM im Herbst 2027 in Chengdu (China) geht es um die letzten Mannschafts-Startplätze für Los Angeles 2028."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Wer wurde 2012 in London Olympiasieger am Reck?",
+      "antworten": [
         "Fabian Hambüchen",
-        "Li Ning"
+        "Kohei Uchimura",
+        "Epke Zonderland",
+        "Zou Kai"
       ],
-      "richtig": 1,
-      "erklaerung": "Yang Wei aus China gewann 2008 vor heimischem Publikum in Peking Gold im Mehrkampf. Silber holte Kohei Uchimura aus Japan."
+      "richtig": 2,
+      "erklaerung": "Epke Zonderland aus den Niederlanden gewann 2012 Reck-Gold. Fabian Hambüchen holte damals Silber."
     },
     {
       "rubrik": "INT",
-      "frage": "Wo wurde Daiki Hashimoto aus Japan Olympiasieger im Mehrkampf?",
+      "frage": "Wie viele Goldmedaillen gewann Simone Biles bei den Olympischen Spielen 2016 in Rio?",
       "antworten": [
-        "2016 in Rio de Janeiro",
-        "2021 in Tokio",
-        "2012 in London",
-        "2024 in Paris"
+        "Eine",
+        "Zwei",
+        "Drei",
+        "Vier"
       ],
-      "richtig": 1,
-      "erklaerung": "Daiki Hashimoto gewann die Mehrkampf-Goldmedaille bei den Olympischen Spielen in Tokio, die wegen der Corona-Pandemie erst 2021 stattfanden."
+      "richtig": 3,
+      "erklaerung": "Vier: mit der Mannschaft, im Mehrkampf, am Sprung und am Boden. Am Schwebebalken gab es dazu Bronze."
     },
     {
       "rubrik": "DE",
-      "frage": "Wofür reiben sich Turner Magnesia an die Hände?",
+      "frage": "Wie viel wird für einen mittleren Fehler abgezogen?",
       "antworten": [
-        "Damit die Hände schöner aussehen",
-        "Damit die Hände trocken bleiben und besser greifen",
-        "Damit die Hände wärmer werden",
-        "Damit die Kampfrichter die Hände besser sehen"
+        "0,1 Punkte",
+        "0,3 Punkte",
+        "0,5 Punkte",
+        "1,0 Punkte"
       ],
       "richtig": 1,
-      "erklaerung": "Magnesia ist ein weißes Pulver. Es nimmt Schweiß auf, so bleiben die Hände trocken und rutschen nicht so leicht vom Gerät."
+      "erklaerung": "Kleiner Fehler 0,1, mittlerer Fehler 0,3, großer Fehler 0,5 – ein Sturz kostet 1,0."
     },
     {
       "rubrik": "DE",
-      "frage": "Was ist der Kammgriff am Reck?",
+      "frage": "Was ist eine Stemme?",
       "antworten": [
-        "Die Hände greifen von unten, die Handflächen zeigen zu dir",
-        "Die Hände greifen von oben, die Handrücken zeigen zu dir",
-        "Eine Hand greift von oben, die andere von unten",
-        "Man hängt nur an einer Hand"
+        "Ein Sprung vom Trampolin",
+        "Aus dem Schwung drückst du dich mit gestreckten Armen in den Stütz",
+        "Ein Halteteil an den Ringen mit gestreckten Beinen",
+        "Eine Drehung um die Längsachse"
       ],
-      "richtig": 0,
-      "erklaerung": "Beim Kammgriff (auch Untergriff) greifen die Hände von unten an die Stange, die Handflächen zeigen zu dir. Beim Ristgriff ist es umgekehrt."
+      "richtig": 1,
+      "erklaerung": "Bei einer Stemme drückst du dich aus dem Schwung mit gestreckten Armen in den Stütz – zum Beispiel am Barren beim Stemmaufschwung."
     },
     {
       "rubrik": "NW",
-      "frage": "Wie viele Punkte ist der Schweizer (Handstand gegrätscht, 2 s halten) in der Barren-Pflicht der AK 11/12 wert?",
+      "frage": "Wie viele Konterschwünge darfst du am Anfang der Reck-Pflicht AK 11/12 zeigen, ohne Abzug zu bekommen?",
       "antworten": [
-        "0,3",
-        "0,5",
-        "1,0",
-        "2,0"
+        "Genau einen",
+        "Zwei",
+        "Drei",
+        "So viele du willst"
       ],
-      "richtig": 2,
-      "erklaerung": "Teil 6 am Barren – Heben in den Handstand mit gegrätschten Beinen, 2 Sekunden halten – ist 1,0 Punkte wert."
+      "richtig": 0,
+      "erklaerung": "Teil 1 beginnt im ruhigen Hang mit einem Konterschwung. „Mehr als ein Konterschwung“ steht bei den Fehlern."
     }
   ],
   "kampfrichter": {
-    "titel": "Bonus am Reck: Stalder mit großem Fehler",
-    "situation": "Ein Turner der AK 11/12 turnt am Reck das Bonusteil 4b: Riesenfelge, Stalder in den Handstand, Riesenfelge. Beim Stalder kommt er nicht richtig in den Handstand. Die Kampfrichter werten das als großen Fehler (0,5). Den Rest von Teil 4b turnt er sauber.",
-    "frage": "Was passiert mit dem Bonus und der Note?",
+    "titel": "Kür am Barren: Wie schwer ist die Stützkehre?",
+    "situation": "Ein Turner der AK 12 zeigt bei den Deutschen Jugendmeisterschaften in seiner Barren-Kür eine Stützkehre vorwärts in den Stütz. Er kommt dabei deutlich mehr als 45° über die Holme.",
+    "frage": "Mit welcher Schwierigkeit wird die Stützkehre in der AK 12 eingestuft?",
     "antworten": [
-      "Nichts – der Bonus zählt trotzdem voll",
-      "Nur 0,5 Abzug für den großen Fehler, der Bonus bleibt",
-      "Der Bonus ist weg (0,5 weniger wert) und zusätzlich gibt es 0,5 Abzug für den großen Fehler",
-      "Der ganze Teil 4 zählt gar nicht"
+      "A",
+      "B",
+      "C",
+      "Sie zählt gar nicht"
     ],
-    "richtig": 2,
-    "erklaerung": "Ein Bonusteil zählt nur voll, wenn kein großer Fehler (0,5) abgezogen wird und der Turner nicht stürzt. Sonst ist es 0,5 Punkte weniger wert – Teil 4b zählt dann wie 4a nur 1,0 statt 1,5. Der große Fehler wird außerdem ganz normal mit 0,5 abgezogen."
+    "richtig": 1,
+    "erklaerung": "Für die AK 12 gibt es am Barren zusätzliche Einstufungen: Eine Stützkehre vorwärts in den Stütz (mindestens 45°) zählt als B-Teil. Das Aufstemmen beim Rückschwung und der Moy in den Oberarmstütz sind jeweils A-Teile."
   },
   "lexikon": [
     {
@@ -1256,9 +1271,27 @@
     {
       "begriff": "Bundesjugendspiele",
       "erklaerung": "Ein Sportwettbewerb an Schulen in ganz Deutschland. Es gibt ihn in Leichtathletik, Schwimmen und Turnen – alle Schülerinnen und Schüler machen mit."
+    },
+    {
+      "begriff": "Olympiakader",
+      "erklaerung": "Die höchste Kaderstufe im deutschen Spitzensport. Dazu gehören Sportlerinnen und Sportler, die bei den nächsten Olympischen Spielen um Medaillen kämpfen können."
+    },
+    {
+      "begriff": "Perspektivkader",
+      "erklaerung": "Eine Kaderstufe für Sportlerinnen und Sportler, denen die Trainer in den nächsten Jahren große internationale Erfolge zutrauen."
     }
   ],
   "quizGestellt": [
+    "Olympiakader 2027 Kevric einzige Gerätturnerin",
+    "Olympiakader 2027 RSG sechs",
+    "Varfolomeev Olympia-Startplatz 2028 erturnt",
+    "NBL-Finale Berlin-Halle Platz vier",
+    "WM 2027 Chengdu Olympia-Mannschaftsplätze",
+    "Zonderland Reck-Gold 2012 London",
+    "Biles vier Gold 2016 Rio",
+    "Mittlerer Fehler 0,3",
+    "Stemme Bedeutung",
+    "Reck Teil 1 nur ein Konterschwung AK 11/12",
     "Parkour Bundesjugendspiele Fortbildung Gotha",
     "Parkour Wettbewerb sechs Kategorien",
     "Kochan bis zu 30 Trainingsstunden pro Woche",
@@ -1548,19 +1581,10 @@
     "Nguyen Silber Mehrkampf 2012",
     "RSG-Gruppe fünf Gymnastinnen",
     "Trampolin Übung zehn Sprünge",
-    "Pferd 5a fünf Kreis-Flanken AK 11/12",
-    "Braun Thomson Synchron Bronze Nanjing",
-    "China 18 Nachwuchs-Medaillen Nanjing",
-    "DMT Startplätze European Games 2027",
-    "EM 2027 Jerewan",
-    "Dauser Weltmeister Barren 2023",
-    "Dauser Element Barren",
-    "Zou Jingyuan Barren Tokio",
-    "Halteteil gar nicht gehalten 0,5",
-    "Kür Sprung Weichmatte 3,6 AK 12",
-    "Rondatsprung Kurbet 4,0 AK 11/12"
+    "Pferd 5a fünf Kreis-Flanken AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Kür AK 12 Barren Stützkehre vorwärts B",
     "Reck 4b Stalder großer Fehler Bonus verloren AK 11/12",
     "Ringe Senken Strecksturzhang weggelassen 0,8 AK 11/12",
     "Kür AK 12 Reck Zusatzmatte 10 cm Flugelemente erlaubt",
