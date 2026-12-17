@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-16T05:38:59+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-16",
-  "gruss": "Guten Morgen! Der Deutsche Turner-Bund hat seine Kaderliste für 2027 veröffentlicht – also, wer im nächsten Jahr zu den besten Turnerinnen, Turnern, Gymnastinnen und Trampolinturnern Deutschlands gehört. Ansonsten ist es eine ruhige Woche vor Weihnachten: Die Ergebnisse der dritten Runde im European Club Cup sind noch nicht veröffentlicht.",
-  "quizId": "2026-12-16",
+  "aktualisiert": "2026-12-17T05:38:27+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-17",
+  "gruss": "Guten Morgen! Im European Club Cup der Männer ist die Gruppenphase vorbei – jetzt stehen die acht Vereine für das Viertelfinale im Januar fest. Außerdem gibt es eine Neuigkeit aus dem Deutschen Turner-Bund: Sportdirektor Thomas Gutekunst hört im März 2027 auf.",
+  "quizId": "2026-12-17",
   "zahlDesTages": {
-    "zahl": "285",
-    "text": "285 Sportlerinnen und Sportler stehen 2027 in den Bundeskadern des DTB – im Gerätturnen, in der Rhythmischen Sportgymnastik und im Trampolinturnen zusammen."
+    "zahl": "14,350",
+    "text": "14,350 Punkte – so hoch war die beste Einzelnote in der dritten Runde des European Club Cups. Geturnt wurde sie am Sprung."
   },
   "turnerDerWoche": {
     "name": "Timo Eder",
@@ -78,6 +78,35 @@
     }
   },
   "news": [
+    {
+      "id": "2026-12-16-european-club-cup-runde-3",
+      "rubrik": "INT",
+      "motiv": "sprung",
+      "datum": "2026-12-16",
+      "titel": "Gruppenphase geschafft: Acht Vereine im Viertelfinale des European Club Cups",
+      "teaser": "Nach drei Online-Runden steht fest, welche Vereine im Januar um den Einzug ins Finale turnen.",
+      "text": [
+        "Beim neuen European Club Cup der Männer turnt jeder Verein in seiner eigenen Halle. Die Übungen werden gefilmt, und ein internationales Kampfgericht bewertet sie per Video. Jetzt ist die dritte und letzte Runde der Gruppenphase zu Ende. Neun Vereine aus sechs Ländern waren dabei.",
+        "Acht davon sind weiter: der Leeds Gymnastics Club aus England, drei Vereine aus Italien (aus Fermo, Carate und der Romagna), Olympique Antibes aus Frankreich, Oslo Turnforening aus Norwegen sowie die Vereine Gerpla und GK Motus-Salto.",
+        "Die beste Einzelnote der Runde gab es am Sprung: 14,350 Punkte für einen Turner aus Carate. Am Boden wurde es besonders spannend – zwei Turner bekamen genau dieselbe Note.",
+        "Jetzt machen die Vereine eine kleine Winterpause. Das Viertelfinale wird vom 11. bis 17. Januar geturnt, die Ergebnisse gibt es am 20. Januar. Die vier Sieger kommen ins „Final 4“ vom 28. bis 31. Januar."
+      ],
+      "quelle": "European Gymnastics"
+    },
+    {
+      "id": "2026-12-16-gutekunst-dtb",
+      "rubrik": "DE",
+      "motiv": "team",
+      "datum": "2026-12-16",
+      "titel": "Abschied im Frühjahr: DTB-Sportdirektor Thomas Gutekunst hört auf",
+      "teaser": "Der Mann, der beim Deutschen Turner-Bund den Leistungssport leitet, beendet seine Arbeit im März 2027 auf eigenen Wunsch.",
+      "text": [
+        "Thomas Gutekunst kam im Juli 2021 als Sportdirektor zum Deutschen Turner-Bund (DTB). Seit 2023 gehört er auch zum Vorstand. Er kümmert sich darum, dass die besten Turnerinnen, Turner, Gymnastinnen und Trampolinturner gute Bedingungen für ihr Training und ihre Wettkämpfe haben.",
+        "Jetzt hat der DTB mitgeteilt: Gutekunst hört im März 2027 auf. Er sagt, er habe sich aus persönlichen Gründen dafür entschieden. Wörtlich sagte er über die Entscheidung: „Sie ist mir nicht leichtgefallen.“",
+        "Bis März macht er seine Arbeit ganz normal weiter. Gemeinsam mit dem Präsidium will er dafür sorgen, dass die Übergabe an eine Nachfolgerin oder einen Nachfolger gut klappt. DTB-Präsident Alfons Hölzl bedankte sich für seinen großen Einsatz."
+      ],
+      "quelle": "Deutscher Turner-Bund (dtb.de)"
+    },
     {
       "id": "2026-12-15-kaderliste-2027",
       "rubrik": "DE",
@@ -166,20 +195,6 @@
         "Neben dem Training studiert Langenegger. Er trainiert im Schweizer Leistungszentrum in Magglingen."
       ],
       "quelle": "International Gymnast Magazine"
-    },
-    {
-      "id": "2026-12-09-european-club-cup-runde-2",
-      "rubrik": "INT",
-      "motiv": "sprung",
-      "datum": "2026-12-09",
-      "titel": "Turnen per Video: Runde zwei im European Club Cup ist geschafft",
-      "teaser": "Neun Vereine aus sechs Ländern haben ihre Übungen in der eigenen Halle gefilmt – jetzt läuft schon die letzte Runde der Gruppenphase.",
-      "text": [
-        "Beim neuen European Club Cup der Männer reist niemand zum Wettkampf. Jeder Verein turnt seine sechs Übungen in der eigenen Halle und nimmt sie auf Video auf. Ein internationales Kampfgericht schaut sich die Videos an und vergibt die Noten. Jetzt ist die zweite Runde zu Ende gegangen – mit neun Vereinen aus sechs Ländern.",
-        "In Runde zwei gewannen drei Vereine ihre Gruppe mit jeweils zwei Siegen: die italienischen Clubs aus Carate und Fermo sowie der Leeds Gymnastics Club aus England. Die höchste Einzelnote der Runde gab es am Sprung: 14,475 Punkte. Am Boden wurde es ganz knapp – zwei Turner bekamen genau dieselbe Note, nämlich 11,350.",
-        "Gerade läuft schon Runde drei: Bis zum 13. Dezember werden die Übungen gefilmt. Danach steht fest, welche acht Vereine ins Viertelfinale kommen. Das große Finale der besten vier, das „Final 4“, wird vom 28. bis 31. Januar 2027 ebenfalls online geturnt."
-      ],
-      "quelle": "European Gymnastics"
     },
     {
       "id": "2026-12-09-berlin-rsg-gruppen-titel",
@@ -640,6 +655,14 @@
   },
   "termine": [
     {
+      "name": "European Club Cup Turner – Viertelfinale (online)",
+      "von": "2027-01-11",
+      "bis": "2027-01-17",
+      "ebene": "international",
+      "sparte": "Turnen",
+      "info": "Acht Vereine turnen online in vier Duellen, bewertet per Video. Ergebnisse laut Europäischem Turnverband am 20. Januar."
+    },
+    {
       "name": "Online-Vorstellung der neuen P-Stufen Gerätturnen weiblich",
       "von": "2027-01-23",
       "ebene": "national",
@@ -790,138 +813,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "DE",
-      "frage": "Welche Gerätturnerin gehört 2027 zum Olympiakader des Deutschen Turner-Bundes?",
+      "rubrik": "INT",
+      "frage": "Wann wird das Viertelfinale im European Club Cup der Männer geturnt?",
       "antworten": [
-        "Pauline Schäfer-Betz",
-        "Helen Kevric",
-        "Emma Malewski",
-        "Karina Schönmaier"
+        "Noch vor Weihnachten",
+        "Vom 11. bis 17. Januar",
+        "Im März",
+        "Gar nicht – es geht direkt ins Finale"
       ],
       "richtig": 1,
-      "erklaerung": "Helen Kevric ist als einzige Gerätturnerin im Olympiakader – sie hat bei der WM 2026 in Rotterdam Silber gewonnen."
+      "erklaerung": "Nach einer kleinen Winterpause turnen die acht besten Vereine vom 11. bis 17. Januar. Die Ergebnisse gibt es am 20. Januar."
     },
     {
-      "rubrik": "RSG",
-      "frage": "Wie viele Gymnastinnen aus der Rhythmischen Sportgymnastik stehen 2027 im Olympiakader?",
+      "rubrik": "INT",
+      "frage": "An welchem Gerät gab es in Runde drei des European Club Cups die beste Einzelnote?",
       "antworten": [
-        "Zwei",
-        "Vier",
-        "Sechs",
-        "Zehn"
-      ],
-      "richtig": 2,
-      "erklaerung": "Sechs: Olympiasiegerin Darja Varfolomeev und fünf Gymnastinnen der Nationalmannschaft Gruppe."
-    },
-    {
-      "rubrik": "RSG",
-      "frage": "Was hat Darja Varfolomeev für Deutschland schon geschafft?",
-      "antworten": [
-        "Einen Startplatz für die Olympischen Spiele 2028 erturnt",
-        "Die Deutsche Turnliga gegründet",
-        "Ein Element am Schwebebalken erfunden",
-        "Das Turnier der Meister gewonnen"
-      ],
-      "richtig": 0,
-      "erklaerung": "Laut Deutschem Turner-Bund hat Darja Varfolomeev bereits einen Platz für Deutschland bei den Olympischen Spielen 2028 in Los Angeles erturnt."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Welchen Platz belegte das Turnteam Berlin-Halle im Finale der Nachwuchsbundesliga 2026?",
-      "antworten": [
-        "Platz 1",
-        "Platz 2",
-        "Platz 3",
-        "Platz 4"
+        "Reck",
+        "Ringe",
+        "Boden",
+        "Sprung"
       ],
       "richtig": 3,
-      "erklaerung": "Das Turnteam Berlin-Halle wurde Vierter mit 202,55 Punkten. Gewonnen hat das Turnteam Nord."
+      "erklaerung": "Am Sprung gab es 14,350 Punkte – die höchste Note der Runde."
     },
     {
-      "rubrik": "INT",
-      "frage": "Bei welchem Wettkampf werden 2027 laut Florian Langenegger die letzten Mannschafts-Startplätze für Olympia 2028 vergeben?",
+      "rubrik": "DE",
+      "frage": "Welche Aufgabe hatte Thomas Gutekunst, als er 2021 zum Deutschen Turner-Bund kam?",
       "antworten": [
-        "EM in Jerewan",
-        "WM in Chengdu",
-        "Turnier der Meister in Cottbus",
-        "Gymnaestrada in Lissabon"
+        "Sportdirektor",
+        "Bundestrainer am Reck",
+        "Hallensprecher",
+        "Kampfrichter-Chef"
       ],
-      "richtig": 1,
-      "erklaerung": "Bei der WM im Herbst 2027 in Chengdu (China) geht es um die letzten Mannschafts-Startplätze für Los Angeles 2028."
+      "richtig": 0,
+      "erklaerung": "Er wurde im Juli 2021 Sportdirektor und gehört seit 2023 zum Vorstand. Im März 2027 hört er auf eigenen Wunsch auf."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Welche Stufe ist die höchste in den Bundeskadern des DTB?",
+      "antworten": [
+        "Talentkader",
+        "Nachwuchskader",
+        "Olympiakader",
+        "Perspektivkader"
+      ],
+      "richtig": 2,
+      "erklaerung": "Ganz oben steht der Olympiakader. Darunter kommen der Perspektivkader und dann Nachwuchs- und Talentkader."
     },
     {
       "rubrik": "INT",
-      "frage": "Wer wurde 2012 in London Olympiasieger am Reck?",
+      "frage": "Für welche Olympischen Spiele beginnt 2027 die Jagd nach den Startplätzen?",
       "antworten": [
-        "Fabian Hambüchen",
+        "Paris 2024",
+        "Brisbane 2032",
+        "Mailand 2026",
+        "Los Angeles 2028"
+      ],
+      "richtig": 3,
+      "erklaerung": "Die nächsten Sommerspiele sind 2028 in Los Angeles. Die WM 2027 in Chengdu ist dafür eine wichtige Qualifikation."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Wer wurde 2004 in Athen Olympiasieger im Mehrkampf der Männer?",
+      "antworten": [
+        "Paul Hamm",
         "Kohei Uchimura",
-        "Epke Zonderland",
-        "Zou Kai"
+        "Fabian Hambüchen",
+        "Alexei Nemow"
       ],
-      "richtig": 2,
-      "erklaerung": "Epke Zonderland aus den Niederlanden gewann 2012 Reck-Gold. Fabian Hambüchen holte damals Silber."
+      "richtig": 0,
+      "erklaerung": "Paul Hamm aus den USA gewann 2004 in Athen Mehrkampf-Gold."
     },
     {
       "rubrik": "INT",
-      "frage": "Wie viele Goldmedaillen gewann Simone Biles bei den Olympischen Spielen 2016 in Rio?",
+      "frage": "Welcher Turner gewann bei Olympia 2016 in Rio und 2021 in Tokio Gold am Pauschenpferd?",
       "antworten": [
-        "Eine",
-        "Zwei",
-        "Drei",
-        "Vier"
+        "Krisztián Berki",
+        "Max Whitlock",
+        "Louis Smith",
+        "Marius Urzică"
       ],
-      "richtig": 3,
-      "erklaerung": "Vier: mit der Mannschaft, im Mehrkampf, am Sprung und am Boden. Am Schwebebalken gab es dazu Bronze."
+      "richtig": 1,
+      "erklaerung": "Max Whitlock aus Großbritannien gewann zweimal hintereinander olympisches Gold am Pauschenpferd."
     },
     {
       "rubrik": "DE",
-      "frage": "Wie viel wird für einen mittleren Fehler abgezogen?",
+      "frage": "Um welche Achse dreht sich dein Körper bei einem Salto rückwärts?",
       "antworten": [
-        "0,1 Punkte",
-        "0,3 Punkte",
-        "0,5 Punkte",
-        "1,0 Punkte"
+        "Um die Längsachse",
+        "Um gar keine Achse",
+        "Um die Querachse",
+        "Um die Pausche"
       ],
-      "richtig": 1,
-      "erklaerung": "Kleiner Fehler 0,1, mittlerer Fehler 0,3, großer Fehler 0,5 – ein Sturz kostet 1,0."
+      "richtig": 2,
+      "erklaerung": "Beim Salto drehst du dich um die Querachse – sie geht quer durch die Hüfte von links nach rechts. Um die Längsachse (Kopf bis Fuß) drehst du dich bei einer Schraube."
     },
     {
       "rubrik": "DE",
-      "frage": "Was ist eine Stemme?",
+      "frage": "Was ist eine Kür?",
       "antworten": [
-        "Ein Sprung vom Trampolin",
-        "Aus dem Schwung drückst du dich mit gestreckten Armen in den Stütz",
-        "Ein Halteteil an den Ringen mit gestreckten Beinen",
-        "Eine Drehung um die Längsachse"
+        "Eine Übung, die für alle Turner gleich ist",
+        "Eine Übung, die du dir selbst zusammenstellst",
+        "Die Siegerehrung",
+        "Das Einturnen vor dem Wettkampf"
       ],
       "richtig": 1,
-      "erklaerung": "Bei einer Stemme drückst du dich aus dem Schwung mit gestreckten Armen in den Stütz – zum Beispiel am Barren beim Stemmaufschwung."
+      "erklaerung": "In der Kür stellst du deine Übung selbst zusammen. In der Pflicht turnen alle die gleiche Übung. Kür gibt es ab der AK 12."
     },
     {
       "rubrik": "NW",
-      "frage": "Wie viele Konterschwünge darfst du am Anfang der Reck-Pflicht AK 11/12 zeigen, ohne Abzug zu bekommen?",
+      "frage": "Mit welchem Abgang endet die Barren-Pflicht der AK 11/12 (Normalübung)?",
       "antworten": [
-        "Genau einen",
-        "Zwei",
-        "Drei",
-        "So viele du willst"
+        "Salto rückwärts gestreckt in den Stand",
+        "Salto vorwärts gehockt",
+        "Wende",
+        "Felgabschwung"
       ],
       "richtig": 0,
-      "erklaerung": "Teil 1 beginnt im ruhigen Hang mit einem Konterschwung. „Mehr als ein Konterschwung“ steht bei den Fehlern."
+      "erklaerung": "Teil 9: Abschwingen, Salto rückwärts gestreckt in den Stand – 1,0 Punkte wert. In der erleichterten Übung ist der Salto gehockt."
     }
   ],
   "kampfrichter": {
-    "titel": "Kür am Barren: Wie schwer ist die Stützkehre?",
-    "situation": "Ein Turner der AK 12 zeigt bei den Deutschen Jugendmeisterschaften in seiner Barren-Kür eine Stützkehre vorwärts in den Stütz. Er kommt dabei deutlich mehr als 45° über die Holme.",
-    "frage": "Mit welcher Schwierigkeit wird die Stützkehre in der AK 12 eingestuft?",
+    "titel": "Rondatsprung: Darf am Ende noch ein Strecksprung kommen?",
+    "situation": "Ein Turner der AK 11 zeigt beim 2. Sprung (Rondatsprung) Rondat auf das Brett, Sprungüberschlag rückwärts auf den Mattenberg und Kurbet. Danach turnt er einen Flick-Flack und hängt noch einen Strecksprung zum Stand an.",
+    "frage": "Was passiert mit dem Strecksprung nach dem Flick-Flack?",
     "antworten": [
-      "A",
-      "B",
-      "C",
-      "Sie zählt gar nicht"
+      "Er kostet 0,3 Punkte Abzug, weil er nicht vorgeschrieben ist",
+      "Er ist erlaubt – kein Abzug dafür",
+      "Der ganze Sprung wird mit 0 Punkten gewertet",
+      "Er bringt 0,2 Punkte Bonus"
     ],
     "richtig": 1,
-    "erklaerung": "Für die AK 12 gibt es am Barren zusätzliche Einstufungen: Eine Stützkehre vorwärts in den Stütz (mindestens 45°) zählt als B-Teil. Das Aufstemmen beim Rückschwung und der Moy in den Oberarmstütz sind jeweils A-Teile."
+    "erklaerung": "In der DTB-Pflicht steht bei Teil 4: Flick-Flack in den Stand ODER Flick-Flack und Strecksprung zum Stand. Beides ist also erlaubt. Der Flick-Flack ist 2,0 Punkte wert – abgezogen wird nur für Fehler wie eine Abweichung von der Längsachse oder fehlenden Raumgewinn."
   },
   "lexikon": [
     {
@@ -1279,9 +1302,27 @@
     {
       "begriff": "Perspektivkader",
       "erklaerung": "Eine Kaderstufe für Sportlerinnen und Sportler, denen die Trainer in den nächsten Jahren große internationale Erfolge zutrauen."
+    },
+    {
+      "begriff": "Querachse",
+      "erklaerung": "Eine gedachte Linie quer durch die Hüfte, von links nach rechts. Um sie drehst du dich bei Rollen und Saltos."
+    },
+    {
+      "begriff": "Sportdirektor",
+      "erklaerung": "Leitet in einem Verband den Leistungssport: Er plant mit den Trainern, wie die besten Sportlerinnen und Sportler gefördert werden."
     }
   ],
   "quizGestellt": [
+    "European Club Cup Viertelfinale 11.–17. Januar",
+    "European Club Cup Runde 3 Sprung 14,350",
+    "Gutekunst Sportdirektor 2021",
+    "Bundeskader höchste Stufe Olympiakader",
+    "Olympia 2028 Los Angeles Startplätze ab 2027",
+    "Hamm Olympia-Mehrkampf 2004 Athen",
+    "Whitlock Pauschenpferd-Gold 2016 2021",
+    "Salto Querachse",
+    "Kür Bedeutung",
+    "Barren Abgang Salto rückwärts gestreckt AK 11/12",
     "Olympiakader 2027 Kevric einzige Gerätturnerin",
     "Olympiakader 2027 RSG sechs",
     "Varfolomeev Olympia-Startplatz 2028 erturnt",
@@ -1571,19 +1612,10 @@
     "Dogonadze Olympiasiegerin 2004",
     "Topscorer Bedeutung",
     "Deutscher Turntag Bedeutung",
-    "Ringe Schweizer 2,5 AK 11/12",
-    "Varfolomeev Schmiden DTL-Finale Berlin",
-    "Horst-Korber-Sportzentrum RSG-Finale",
-    "Berkheim Aufstieg 1. BL Frauen",
-    "Turn-WM 2027 Chengdu",
-    "RSG-EM 2027 Pamplona",
-    "RSG olympisch seit 1984",
-    "Nguyen Silber Mehrkampf 2012",
-    "RSG-Gruppe fünf Gymnastinnen",
-    "Trampolin Übung zehn Sprünge",
-    "Pferd 5a fünf Kreis-Flanken AK 11/12"
+    "Ringe Schweizer 2,5 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Rondatsprung Flick-Flack mit Strecksprung erlaubt AK 11/12",
     "Kür AK 12 Barren Stützkehre vorwärts B",
     "Reck 4b Stalder großer Fehler Bonus verloren AK 11/12",
     "Ringe Senken Strecksturzhang weggelassen 0,8 AK 11/12",
