@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-17T05:38:27+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-17",
-  "gruss": "Guten Morgen! Im European Club Cup der Männer ist die Gruppenphase vorbei – jetzt stehen die acht Vereine für das Viertelfinale im Januar fest. Außerdem gibt es eine Neuigkeit aus dem Deutschen Turner-Bund: Sportdirektor Thomas Gutekunst hört im März 2027 auf.",
-  "quizId": "2026-12-17",
+  "aktualisiert": "2026-12-18T05:40:44+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-18",
+  "gruss": "Guten Morgen! Der Weltverband World Gymnastics hat einen neuen Generalsekretär gefunden – er kommt aus dem Segelsport. Außerdem schauen wir nach Bremen, wo RSG-Gymnastinnen mit Livemusik eine Weihnachtsshow gezeigt haben.",
+  "quizId": "2026-12-18",
   "zahlDesTages": {
-    "zahl": "14,350",
-    "text": "14,350 Punkte – so hoch war die beste Einzelnote in der dritten Runde des European Club Cups. Geturnt wurde sie am Sprung."
+    "zahl": "185",
+    "text": "Mehr als 185 Menschen haben sich beim Weltverband World Gymnastics als neuer Generalsekretär beworben. Ausgewählt wurde Julien di Biase."
   },
   "turnerDerWoche": {
     "name": "Timo Eder",
@@ -79,6 +79,21 @@
   },
   "news": [
     {
+      "id": "2026-12-17-world-gymnastics-generalsekretaer",
+      "rubrik": "INT",
+      "motiv": "team",
+      "datum": "2026-12-17",
+      "titel": "Neuer Chef fürs Büro: World Gymnastics holt einen Segel-Experten",
+      "teaser": "Der Weltverband des Turnens hat einen neuen Generalsekretär – er fängt im März 2027 an.",
+      "text": [
+        "World Gymnastics ist der Weltverband des Turnens. Früher hieß er FIG. Er sitzt in Lausanne in der Schweiz und kümmert sich um alle Sparten: Gerätturnen, Rhythmische Sportgymnastik, Trampolin, Parkour und noch einige mehr. Er macht zum Beispiel die Regeln und vergibt die Weltmeisterschaften.",
+        "Der Präsident des Verbands ist Morinari Watanabe aus Japan. Die tägliche Arbeit im Büro leitet aber der Generalsekretär. Diesen Posten bekommt ab dem 8. März 2027 Julien di Biase. Er wurde aus mehr als 185 Bewerberinnen und Bewerbern ausgewählt.",
+        "Spannend: Di Biase kommt nicht aus dem Turnen, sondern aus dem Segeln. Seit 2018 leitet er bei SailGP mit, einer internationalen Segel-Liga mit schnellen Rennbooten. Vorher hat er beim America’s Cup gearbeitet, einer der berühmtesten Segelregatten der Welt. Er segelt auch selbst.",
+        "Er sagt, Turnen sei eine der Sportarten, die auf der ganzen Welt von Millionen Menschen betrieben werden – vom kleinen Verein bis zu Olympia. Darauf will er mit den Turnverbänden aufbauen."
+      ],
+      "quelle": "World Gymnastics"
+    },
+    {
       "id": "2026-12-16-european-club-cup-runde-3",
       "rubrik": "INT",
       "motiv": "sprung",
@@ -136,6 +151,21 @@
         "Jetzt wird alles noch einmal überarbeitet. Anfang 2027 will die Turnjugend mit dem zuständigen Ministerium sprechen, damit Parkour offiziell in die Bundesjugendspiele aufgenommen werden kann."
       ],
       "quelle": "Deutscher Turner-Bund (dtb.de)"
+    },
+    {
+      "id": "2026-12-12-bremen-rsg-weihnachtsshow",
+      "rubrik": "RSG",
+      "motiv": "rsg",
+      "datum": "2026-12-12",
+      "titel": "Bänder, Bälle und eine Big Band: RSG-Weihnachtsshow in Bremen",
+      "teaser": "Rund 40 Gymnastinnen haben in Bremen eine Show gezeigt – zum ersten Mal seit vier Jahren.",
+      "text": [
+        "In der Rhythmischen Sportgymnastik geht es meistens um Noten und Wettkämpfe. Beim Bundesstützpunkt in Bremen ging es zum Jahresende aber einmal nur um Spaß: Am 12. Dezember gab es dort eine Weihnachtsshow – zum ersten Mal seit vier Jahren.",
+        "Rund 40 Gymnastinnen aus fünf Bremer Vereinen waren dabei: Bremen 1860, TV Eiche Horn, Blumenthaler TV, TSV Lesum-Burgdamm und OSC Bremerhaven. Sie zeigten verschiedene Showprogramme mit ihren Handgeräten und durften auch schauspielern.",
+        "Das Besondere: Die Musik kam nicht vom Band, sondern live. Die Big Band der Musikschule Bremen spielte zu den Übungen.",
+        "Bei der Show wurden zwei Gymnastinnen geehrt, die 2027 zum Bundeskader gehören, und die Bremer Juniorengruppe. Sie hatte Ende November die Qualifikation für die Junioren-EM und -WM 2027 nur knapp verpasst. Wer die Show sehen will: Radio Weser TV zeigt am 8. Januar 2027 um 18 Uhr eine 45-minütige Sendung darüber."
+      ],
+      "quelle": "Bremer Turnverband"
     },
     {
       "id": "2026-12-11-turner-des-jahres-wahl",
@@ -197,20 +227,6 @@
       "quelle": "International Gymnast Magazine"
     },
     {
-      "id": "2026-12-09-berlin-rsg-gruppen-titel",
-      "rubrik": "BER",
-      "motiv": "rsg",
-      "datum": "2026-12-09",
-      "titel": "Dreimal Gold: Berlins RSG-Gruppen sind Deutsche Meister",
-      "teaser": "Schülerinnen, Juniorinnen und Seniorinnen vom Berliner Bundesstützpunkt haben 2026 alle ihren Gruppen-Wettkampf bei den Deutschen Meisterschaften gewonnen.",
-      "text": [
-        "In der Rhythmischen Sportgymnastik gibt es nicht nur Einzel-Übungen. Bei den Gruppen turnen fünf Gymnastinnen gemeinsam eine Übung – mit fliegenden Handgeräten, die sie sich zuwerfen. Genau darauf legt der Bundesstützpunkt in Berlin jetzt einen viel größeren Schwerpunkt.",
-        "Das hat sich gelohnt: 2026 wurden die Berliner Gruppen in allen drei Altersklassen Deutsche Meisterinnen – bei den Schülerinnen, den Juniorinnen und den Seniorinnen. Das erzählt Verbandstrainerin Adrienne Tettamanti im Magazin „BewegtBerlin“ des Berliner Turn- und Freizeitsport-Bundes. Besonders gern denkt sie an den Sieg der Seniorinnen-Gruppe bei den Deutschen Meisterschaften im Rahmen der „Finals“ zurück.",
-        "Warum sie diese Aufgabe übernommen hat? „Ich mag Herausforderungen“, sagt die Trainerin. Für 2027 wünscht sie sich, dass das Jahr mindestens so erfolgreich wird wie 2026. Außerdem war eine Berliner Juniorin bei der Junioren-Europameisterschaft als Ersatz-Gymnastin für zwei Handgeräte nominiert."
-      ],
-      "quelle": "btfb.de (BewegtBerlin)"
-    },
-    {
       "id": "2026-12-09-berlin-pferd-talent-nationalkader",
       "rubrik": "NW",
       "motiv": "pferd",
@@ -223,20 +239,6 @@
         "Am Turnen mag er besonders, dass es so abwechslungsreich ist und man immer neue Übungen lernen kann. Sein großer Traum: Weltmeister am Pauschenpferd werden – und bei Olympia nicht nur dabei sein, sondern gewinnen. Seine Trainingsgruppe und sein Trainer helfen ihm, wenn es mal schwierig wird."
       ],
       "quelle": "btfb.de (BewegtBerlin)"
-    },
-    {
-      "id": "2026-12-08-dtl-saison-2027",
-      "rubrik": "DTL",
-      "motiv": "kalender",
-      "datum": "2026-12-08",
-      "titel": "Neue Saison, neue Gegner: So turnt die Bundesliga 2027",
-      "teaser": "Die Deutsche Turnliga hat festgelegt, welche Männer-Mannschaften 2027 in welcher Staffel gegeneinander antreten.",
-      "text": [
-        "Nur drei Tage nach dem Aufstiegsfinale in Oberhausen hat die Deutsche Turnliga den Plan für die Saison 2027 der Männer vorgestellt. In der 1. Bundesliga ändert sich nur ein Team: Aufsteiger Exquisa Oberbayern nimmt den Platz des StTV Singen ein. Singen muss nach nur einem Jahr in der höchsten Liga zurück in die Südstaffel der 2. Bundesliga.",
-        "Die Erstligisten legen schon früh los. Exquisa Oberbayern feiert seine Premiere am 3. April beim TuS Vinnhorst. Am 8. Mai kommt der TV Schwäbisch Gmünd-Wetzgau zum ersten Heimwettkampf, eine Woche später geht es zum deutschen Meister KTV Straubenhardt. Am 23. Oktober gibt es dann die Neuauflage des DTL-Finales 2026: Der SC Cottbus empfängt Titelverteidiger Straubenhardt.",
-        "In der 2. und 3. Bundesliga geht es erst im September los. Dort wechseln einige Teams die Staffel: Der TSV Monheim turnt wieder im Norden, die Aufsteiger TG Allgäu und WTG Heckengäu kommen in den Süden und treffen schon am 9. Oktober direkt aufeinander. Neu in der 3. Bundesliga ist der TV Eschborn – er empfängt zum Start am 18. September gleich Nordmeister KTV Koblenz II."
-      ],
-      "quelle": "deutsche-turnliga.de"
     }
   ],
   "wettkaempfe": [
@@ -814,137 +816,137 @@
   "quiz": [
     {
       "rubrik": "INT",
-      "frage": "Wann wird das Viertelfinale im European Club Cup der Männer geturnt?",
+      "frage": "Wer wird ab März 2027 neuer Generalsekretär des Weltverbands World Gymnastics?",
       "antworten": [
-        "Noch vor Weihnachten",
-        "Vom 11. bis 17. Januar",
-        "Im März",
-        "Gar nicht – es geht direkt ins Finale"
+        "Morinari Watanabe",
+        "Julien di Biase",
+        "Thomas Gutekunst",
+        "Alfons Hölzl"
       ],
       "richtig": 1,
-      "erklaerung": "Nach einer kleinen Winterpause turnen die acht besten Vereine vom 11. bis 17. Januar. Die Ergebnisse gibt es am 20. Januar."
+      "erklaerung": "Julien di Biase leitet ab dem 8. März 2027 die tägliche Arbeit des Weltverbands. Morinari Watanabe ist und bleibt der Präsident."
     },
     {
       "rubrik": "INT",
-      "frage": "An welchem Gerät gab es in Runde drei des European Club Cups die beste Einzelnote?",
+      "frage": "Aus welcher Sportart kommt der neue Generalsekretär von World Gymnastics?",
       "antworten": [
-        "Reck",
-        "Ringe",
-        "Boden",
-        "Sprung"
-      ],
-      "richtig": 3,
-      "erklaerung": "Am Sprung gab es 14,350 Punkte – die höchste Note der Runde."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Welche Aufgabe hatte Thomas Gutekunst, als er 2021 zum Deutschen Turner-Bund kam?",
-      "antworten": [
-        "Sportdirektor",
-        "Bundestrainer am Reck",
-        "Hallensprecher",
-        "Kampfrichter-Chef"
-      ],
-      "richtig": 0,
-      "erklaerung": "Er wurde im Juli 2021 Sportdirektor und gehört seit 2023 zum Vorstand. Im März 2027 hört er auf eigenen Wunsch auf."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Welche Stufe ist die höchste in den Bundeskadern des DTB?",
-      "antworten": [
-        "Talentkader",
-        "Nachwuchskader",
-        "Olympiakader",
-        "Perspektivkader"
+        "Fußball",
+        "Tennis",
+        "Segeln",
+        "Skispringen"
       ],
       "richtig": 2,
-      "erklaerung": "Ganz oben steht der Olympiakader. Darunter kommen der Perspektivkader und dann Nachwuchs- und Talentkader."
+      "erklaerung": "Julien di Biase arbeitet seit 2018 bei der Segel-Liga SailGP und war vorher beim America’s Cup. Er segelt auch selbst."
     },
     {
       "rubrik": "INT",
-      "frage": "Für welche Olympischen Spiele beginnt 2027 die Jagd nach den Startplätzen?",
+      "frage": "Wie viele Bewerbungen gab es für den Posten des Generalsekretärs bei World Gymnastics?",
       "antworten": [
-        "Paris 2024",
-        "Brisbane 2032",
-        "Mailand 2026",
-        "Los Angeles 2028"
+        "Mehr als 185",
+        "Etwa 20",
+        "Etwa 50",
+        "Über 1000"
+      ],
+      "richtig": 0,
+      "erklaerung": "Julien di Biase wurde aus mehr als 185 Kandidatinnen und Kandidaten ausgewählt."
+    },
+    {
+      "rubrik": "RSG",
+      "frage": "Wer machte bei der RSG-Weihnachtsshow in Bremen die Musik?",
+      "antworten": [
+        "Ein DJ",
+        "Ein Kinderchor",
+        "Die Musik kam nur vom Band",
+        "Die Big Band der Musikschule Bremen"
       ],
       "richtig": 3,
-      "erklaerung": "Die nächsten Sommerspiele sind 2028 in Los Angeles. Die WM 2027 in Chengdu ist dafür eine wichtige Qualifikation."
+      "erklaerung": "Die Big Band der Musikschule Bremen spielte live zu den Showprogrammen der Gymnastinnen."
     },
     {
-      "rubrik": "INT",
-      "frage": "Wer wurde 2004 in Athen Olympiasieger im Mehrkampf der Männer?",
+      "rubrik": "RSG",
+      "frage": "Nach wie vielen Jahren gab es am Bundesstützpunkt Bremen wieder eine RSG-Weihnachtsshow?",
       "antworten": [
-        "Paul Hamm",
-        "Kohei Uchimura",
-        "Fabian Hambüchen",
-        "Alexei Nemow"
-      ],
-      "richtig": 0,
-      "erklaerung": "Paul Hamm aus den USA gewann 2004 in Athen Mehrkampf-Gold."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Welcher Turner gewann bei Olympia 2016 in Rio und 2021 in Tokio Gold am Pauschenpferd?",
-      "antworten": [
-        "Krisztián Berki",
-        "Max Whitlock",
-        "Louis Smith",
-        "Marius Urzică"
-      ],
-      "richtig": 1,
-      "erklaerung": "Max Whitlock aus Großbritannien gewann zweimal hintereinander olympisches Gold am Pauschenpferd."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Um welche Achse dreht sich dein Körper bei einem Salto rückwärts?",
-      "antworten": [
-        "Um die Längsachse",
-        "Um gar keine Achse",
-        "Um die Querachse",
-        "Um die Pausche"
+        "Nach einem Jahr",
+        "Nach zwei Jahren",
+        "Nach vier Jahren",
+        "Nach zehn Jahren"
       ],
       "richtig": 2,
-      "erklaerung": "Beim Salto drehst du dich um die Querachse – sie geht quer durch die Hüfte von links nach rechts. Um die Längsachse (Kopf bis Fuß) drehst du dich bei einer Schraube."
+      "erklaerung": "Am 12. Dezember 2026 zeigten rund 40 Gymnastinnen erstmals nach vier Jahren wieder eine Show."
     },
     {
-      "rubrik": "DE",
-      "frage": "Was ist eine Kür?",
+      "rubrik": "Geschichte",
+      "frage": "Seit wann ist Trampolinturnen bei Olympischen Spielen dabei?",
       "antworten": [
-        "Eine Übung, die für alle Turner gleich ist",
-        "Eine Übung, die du dir selbst zusammenstellst",
-        "Die Siegerehrung",
-        "Das Einturnen vor dem Wettkampf"
-      ],
-      "richtig": 1,
-      "erklaerung": "In der Kür stellst du deine Übung selbst zusammen. In der Pflicht turnen alle die gleiche Übung. Kür gibt es ab der AK 12."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Mit welchem Abgang endet die Barren-Pflicht der AK 11/12 (Normalübung)?",
-      "antworten": [
-        "Salto rückwärts gestreckt in den Stand",
-        "Salto vorwärts gehockt",
-        "Wende",
-        "Felgabschwung"
+        "Seit 2000 in Sydney",
+        "Seit 1972 in München",
+        "Seit 1996 in Atlanta",
+        "Seit 2012 in London"
       ],
       "richtig": 0,
-      "erklaerung": "Teil 9: Abschwingen, Salto rückwärts gestreckt in den Stand – 1,0 Punkte wert. In der erleichterten Übung ist der Salto gehockt."
+      "erklaerung": "Trampolinturnen ist seit den Spielen 2000 in Sydney olympisch. 2004 in Athen gewann die Deutsche Anna Dogonadze Gold."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Für welches Land gewann Arthur Zanetti 2012 in London Olympia-Gold an den Ringen?",
+      "antworten": [
+        "China",
+        "Brasilien",
+        "Italien",
+        "Japan"
+      ],
+      "richtig": 1,
+      "erklaerung": "Arthur Zanetti holte 2012 das erste olympische Turn-Gold für Brasilien – an den Ringen."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was ist in der DTB-Pflicht ein Bonusteil?",
+      "antworten": [
+        "Ein Teil, das man zusätzlich am Ende anhängen darf",
+        "Ein Teil, bei dem der Trainer helfen darf",
+        "Eine Pause zwischen zwei Geräten",
+        "Ein schwierigeres Teil statt eines normalen Teils, das mehr Punkte bringt"
+      ],
+      "richtig": 3,
+      "erklaerung": "Statt Teil a darf man das schwierigere Teil b turnen. Mit zwei Bonusteilen sind bis zu 11,0 statt 10,0 Punkte möglich – wenn kein großer Fehler und kein Sturz passiert."
+    },
+    {
+      "rubrik": "Begriffe",
+      "frage": "Was ist mit dem Arm-Rumpf-Winkel gemeint?",
+      "antworten": [
+        "Der Winkel zwischen den beiden Beinen",
+        "Der Winkel zwischen Armen und Oberkörper",
+        "Der Winkel des Sprungbretts",
+        "Der Winkel zwischen Kopf und Brust"
+      ],
+      "richtig": 1,
+      "erklaerung": "Bei 180° sind die Arme ganz in Verlängerung des Körpers – wie im Handstand."
+    },
+    {
+      "rubrik": "AK 11/12",
+      "frage": "Wie lang darf der Anlauf beim Sprung in der DTB-Pflicht AK 11/12 höchstens sein?",
+      "antworten": [
+        "15 m",
+        "20 m",
+        "25 m",
+        "30 m"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der Anlauf darf höchstens 25 m lang sein. Gezeigt werden zwei Sprünge: zuerst der Überschlag über den Tisch, dann der Rondatsprung."
     }
   ],
   "kampfrichter": {
-    "titel": "Rondatsprung: Darf am Ende noch ein Strecksprung kommen?",
-    "situation": "Ein Turner der AK 11 zeigt beim 2. Sprung (Rondatsprung) Rondat auf das Brett, Sprungüberschlag rückwärts auf den Mattenberg und Kurbet. Danach turnt er einen Flick-Flack und hängt noch einen Strecksprung zum Stand an.",
-    "frage": "Was passiert mit dem Strecksprung nach dem Flick-Flack?",
+    "titel": "Athletik-Test: Wie hoch muss das Bein?",
+    "situation": "Beim Athletischen Test einer AK 11 ist Test 5 dran: Vorspreizen im Stand. Ein Turner hebt sein linkes Bein gestreckt nach vorn bis auf Schulterhöhe und hält es dort sauber 10 Sekunden lang.",
+    "frage": "Wie viele Punkte bekommt er für das linke Bein?",
     "antworten": [
-      "Er kostet 0,3 Punkte Abzug, weil er nicht vorgeschrieben ist",
-      "Er ist erlaubt – kein Abzug dafür",
-      "Der ganze Sprung wird mit 0 Punkten gewertet",
-      "Er bringt 0,2 Punkte Bonus"
+      "10 Punkte",
+      "8 Punkte",
+      "6 Punkte",
+      "0 Punkte"
     ],
     "richtig": 1,
-    "erklaerung": "In der DTB-Pflicht steht bei Teil 4: Flick-Flack in den Stand ODER Flick-Flack und Strecksprung zum Stand. Beides ist also erlaubt. Der Flick-Flack ist 2,0 Punkte wert – abgezogen wird nur für Fehler wie eine Abweichung von der Längsachse oder fehlenden Raumgewinn."
+    "erklaerung": "Beim Vorspreizen gilt: Bein bis Kopfhöhe und 10 s gehalten = 10 Punkte, bis Schulterhöhe = 8 Punkte, bis Brusthöhe = 6 Punkte. Getestet wird links und rechts. Wichtig für die AK 11/12: Die Beweglichkeitstests 1 bis 6 zählen nur zu 75 %."
   },
   "lexikon": [
     {
@@ -1310,9 +1312,27 @@
     {
       "begriff": "Sportdirektor",
       "erklaerung": "Leitet in einem Verband den Leistungssport: Er plant mit den Trainern, wie die besten Sportlerinnen und Sportler gefördert werden."
+    },
+    {
+      "begriff": "Generalsekretär",
+      "erklaerung": "Die Person, die in einem Verband die tägliche Arbeit im Büro leitet. Der Präsident oder die Präsidentin steht an der Spitze, der Generalsekretär sorgt dafür, dass alles umgesetzt wird."
+    },
+    {
+      "begriff": "Bundeskader",
+      "erklaerung": "Die Gruppe der besten Sportlerinnen und Sportler eines Landes, die vom Spitzenverband besonders gefördert werden. Die Liste wird jedes Jahr neu festgelegt."
     }
   ],
   "quizGestellt": [
+    "di Biase Generalsekretär World Gymnastics",
+    "di Biase SailGP Segeln",
+    "Generalsekretär mehr als 185 Bewerber",
+    "Bremen RSG Weihnachtsshow Big Band",
+    "Bremen RSG Weihnachtsshow nach vier Jahren",
+    "Trampolin olympisch seit 2000 Sydney",
+    "Zanetti Ringe-Gold 2012 London Brasilien",
+    "Bonusteil Bedeutung",
+    "Arm-Rumpf-Winkel Bedeutung",
+    "Sprung Anlauf höchstens 25 m AK 11/12",
     "European Club Cup Viertelfinale 11.–17. Januar",
     "European Club Cup Runde 3 Sprung 14,350",
     "Gutekunst Sportdirektor 2021",
@@ -1602,19 +1622,10 @@
     "Bretschneider Reck",
     "Gegengleich Bedeutung",
     "Salto gebückt Haltung",
-    "Reck Felgumschwung 1,5 AK 11/12",
-    "Toba viermal Olympia",
-    "Toba Trainer Hannover",
-    "TG Saar Barren 13:3 Wetzgau",
-    "Turntag Frankfurt 2026",
-    "DTL-Finale Turnen Heidelberg",
-    "Uchimura sechs WM-Mehrkampftitel",
-    "Dogonadze Olympiasiegerin 2004",
-    "Topscorer Bedeutung",
-    "Deutscher Turntag Bedeutung",
-    "Ringe Schweizer 2,5 AK 11/12"
+    "Reck Felgumschwung 1,5 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Athletik Test 5 Vorspreizen Schulterhöhe 8 Punkte AK 11/12",
     "Rondatsprung Flick-Flack mit Strecksprung erlaubt AK 11/12",
     "Kür AK 12 Barren Stützkehre vorwärts B",
     "Reck 4b Stalder großer Fehler Bonus verloren AK 11/12",
