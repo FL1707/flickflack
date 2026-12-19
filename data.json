@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-18T05:40:44+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-18",
-  "gruss": "Guten Morgen! Der Weltverband World Gymnastics hat einen neuen Generalsekretär gefunden – er kommt aus dem Segelsport. Außerdem schauen wir nach Bremen, wo RSG-Gymnastinnen mit Livemusik eine Weihnachtsshow gezeigt haben.",
-  "quizId": "2026-12-18",
+  "aktualisiert": "2026-12-19T05:38:49+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-19",
+  "gruss": "Guten Morgen und schönes Wochenende! Die Nachwuchsbundesliga hat ihren Fahrplan für 2027 vorgestellt – dort turnen Jungs ab der AK 12. Außerdem steht fest: Im Juni 2027 ist Turnen bei den Europaspielen in Istanbul dabei, mit Parkour sogar zum ersten Mal.",
+  "quizId": "2026-12-19",
   "zahlDesTages": {
-    "zahl": "185",
-    "text": "Mehr als 185 Menschen haben sich beim Weltverband World Gymnastics als neuer Generalsekretär beworben. Ausgewählt wurde Julien di Biase."
+    "zahl": "412",
+    "text": "So viele junge Akrobatinnen und Akrobaten im Alter von 11 bis 18 Jahren aus 27 Ländern sind für die Nachwuchs-EM in der Sportakrobatik im März 2027 in Pesaro (Italien) gemeldet."
   },
   "turnerDerWoche": {
     "name": "Timo Eder",
@@ -78,6 +78,36 @@
     }
   },
   "news": [
+    {
+      "id": "2026-12-18-nbl-fahrplan-2027",
+      "rubrik": "NW",
+      "motiv": "team",
+      "datum": "2026-12-18",
+      "titel": "Fahrplan steht: So läuft die Nachwuchsbundesliga 2027",
+      "teaser": "Die Deutsche Turnliga hat die Regeln und Termine für die Nachwuchsbundesliga 2027 vorgestellt – mitmachen dürfen Turner ab der AK 12.",
+      "text": [
+        "In der Nachwuchsbundesliga turnen junge Turner in Vereinsmannschaften gegeneinander – fast wie die Großen in der Bundesliga. 2027 startet die Saison am 17. April. Der zweite Wettkampftag ist am 8. Mai, dann gibt es eine lange Sommerpause. Am 16. Oktober wird entschieden, wer ins Finale kommt.",
+        "Das Finale findet am 27. November in Heidelberg statt, zusammen mit dem DTL-Finale der Bundesliga. Dort turnen die sechs besten Mannschaften um den Titel. Ins Finale darf aber nur, wer an allen drei Wettkampftagen dabei war. Vereine können sich bis zum 31. Januar anmelden.",
+        "Starten dürfen Turner der Altersklassen 12 bis 16, also die Jahrgänge 2011 bis 2015. Eine Mannschaft darf in der Saison bis zu zehn Turner einsetzen. An jedem Gerät turnen vier, und die drei besten Noten zählen. Pro Gerät sind zwei Übungen der AK 12 bis 14 und zwei der AK 15 und 16 vorgesehen.",
+        "Wer einen ganzen Mehrkampf turnt, also an allen sechs Geräten, bringt seiner Mannschaft 2,50 Bonuspunkte. Jüngere Turner dürfen für ältere einspringen – andersherum gibt es Punktabzug. Für die Berliner ist das spannend: 2026 wurde das Turnteam Berlin-Halle im Finale Vierter."
+      ],
+      "quelle": "Deutsche Turnliga (deutsche-turnliga.de)"
+    },
+    {
+      "id": "2026-12-18-europaspiele-istanbul-2027",
+      "rubrik": "INT",
+      "motiv": "medaille",
+      "datum": "2026-12-18",
+      "titel": "Turnen bei den Europaspielen 2027 – und Parkour feiert Premiere",
+      "teaser": "Im Juni 2027 finden in Istanbul die Europaspiele statt, und Turnen ist mit vielen Sparten dabei.",
+      "text": [
+        "Die Europaspiele sind ein großes Sportfest mit vielen Sportarten, ein bisschen wie Olympische Spiele, aber nur für Europa. 2027 finden sie vom 16. bis 27. Juni in Istanbul in der Türkei statt. Der Europäische Turnverband hat jetzt bekannt gegeben, welche Turn-Sparten dabei sind.",
+        "Turnen war schon 2015 in Baku und 2019 in Minsk dabei. 2027 kommt es zurück: mit Gerätturnen der Männer und Frauen, Rhythmischer Sportgymnastik, Trampolin, Sportakrobatik und Aerobic. Neu dabei sind Tumbling und Doppel-Mini-Trampolin. Und Parkour ist zum allerersten Mal Teil der Europaspiele.",
+        "Das Gerätturnen ist laut vorläufigem Plan vom 15. bis 20. Juni an der Reihe – es beginnt also schon vor der Eröffnungsfeier. Trampolin, Tumbling und Doppel-Mini folgen am 22. und 23. Juni, die Rhythmische Sportgymnastik und die Akrobatik ganz am Ende vom 25. bis 27. Juni.",
+        "Übrigens: Auch für die Turn-EM vom 27. April bis 2. Mai 2027 in Jerewan (Armenien) gibt es jetzt Eintrittskarten."
+      ],
+      "quelle": "European Gymnastics"
+    },
     {
       "id": "2026-12-17-world-gymnastics-generalsekretaer",
       "rubrik": "INT",
@@ -210,35 +240,6 @@
         "Der Test ist nicht nur für den Kader wichtig. Weil alle nach denselben Aufgaben geprüft werden, sehen Trainer genau, wie sich Kraft und Körpergefühl entwickeln. So können sie das Training passend planen."
       ],
       "quelle": "Berliner Turn- und Freizeitsport-Bund"
-    },
-    {
-      "id": "2026-12-10-langenegger-schweiz",
-      "rubrik": "INT",
-      "motiv": "ringe",
-      "datum": "2026-12-10",
-      "titel": "Mehr Schwierigkeit, weniger Wackler: Ein Schweizer plant 2027",
-      "teaser": "Florian Langenegger hat mit der Schweiz EM-Bronze gewonnen – jetzt will er schwerere Übungen turnen.",
-      "text": [
-        "Florian Langenegger aus der Schweiz hatte ein starkes Jahr. Bei der Europameisterschaft in Zagreb holte er mit der Schweizer Mannschaft Bronze und wurde im Mehrkampf Zehnter. Bei der WM in Rotterdam turnte er auf Platz 16 im Mehrkampf.",
-        "Die Schweizer Mannschaft wurde bei der WM Fünfte. Bis zu einer Medaille fehlte ihr weniger als ein Punkt. Die größte Baustelle des Teams sind laut Langenegger die Ringe.",
-        "Für 2027 hat der 23-Jährige einen Plan: Er will neue Elemente lernen und so seine D-Note erhöhen – und trotzdem so sicher turnen wie bisher. Das wichtigste Ziel ist die WM im Herbst 2027 in Chengdu (China). Dort werden die letzten Mannschafts-Startplätze für die Olympischen Spiele 2028 in Los Angeles vergeben.",
-        "Neben dem Training studiert Langenegger. Er trainiert im Schweizer Leistungszentrum in Magglingen."
-      ],
-      "quelle": "International Gymnast Magazine"
-    },
-    {
-      "id": "2026-12-09-berlin-pferd-talent-nationalkader",
-      "rubrik": "NW",
-      "motiv": "pferd",
-      "datum": "2026-12-09",
-      "titel": "Vom SLZB in den Nationalkader: Berliner Talent am Pauschenpferd",
-      "teaser": "Ein 13-jähriger Turner vom SC Berlin ist Deutscher Jugendmeister am Pauschenpferd – und gehört 2027 zum Nationalkader.",
-      "text": [
-        "Mit vier Jahren hat er mit dem Turnen angefangen, einfach so in der Freizeit. Ab der 2. Klasse ging es dann am SLZB, dem Schul- und Leistungssportzentrum Berlin, mit dem Leistungssport los. Heute turnt der 13-Jährige beim SC Berlin – und gehört zu den Besten in Deutschland. Im Magazin „BewegtBerlin“ blickt er auf seine Saison zurück.",
-        "Bei den Deutschen Jugendmeisterschaften 2026 in der AK 13–14 wurde er Deutscher Meister am Pauschenpferd, Zweiter im Mehrkampf und jeweils Dritter am Boden und am Reck. Schon 2025 hatte er den Mehrkampf beim Deutschland-Pokal gewonnen. Mit seinen Leistungen hat er sich für 2027 einen Platz im Nationalkader erturnt. Dann darf er einmal im Monat zu Lehrgängen mit den besten Nachwuchsturnern Deutschlands fahren.",
-        "Am Turnen mag er besonders, dass es so abwechslungsreich ist und man immer neue Übungen lernen kann. Sein großer Traum: Weltmeister am Pauschenpferd werden – und bei Olympia nicht nur dabei sein, sondern gewinnen. Seine Trainingsgruppe und sein Trainer helfen ihm, wenn es mal schwierig wird."
-      ],
-      "quelle": "btfb.de (BewegtBerlin)"
     }
   ],
   "wettkaempfe": [
@@ -747,6 +748,13 @@
       "info": "Show-Wettbewerb für Berliner Gruppen, laut BTFB mit neuen Kategorien „Show & Dance“ und „Dance Fusion“."
     },
     {
+      "name": "Nachwuchsbundesliga – 1. Wettkampftag",
+      "von": "2027-04-17",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Laut Deutscher Turnliga für Turner der AK 12 bis 16. Weitere Wettkampftage am 8. Mai und 16. Oktober."
+    },
+    {
       "name": "Europameisterschaften Gerätturnen",
       "ort": "Jerewan (Armenien)",
       "von": "2027-04-27",
@@ -755,6 +763,15 @@
       "sparte": "Turnen",
       "info": "EM der Frauen und Männer. Das Programm ist laut Europäischem Turnverband noch vorläufig.",
       "highlight": true
+    },
+    {
+      "name": "Europaspiele 2027",
+      "ort": "Istanbul (Türkei)",
+      "von": "2027-06-15",
+      "bis": "2027-06-27",
+      "ebene": "international",
+      "sparte": "Turnen",
+      "info": "Laut Europäischem Turnverband (vorläufiger Plan): Gerätturnen 15.–20. Juni, Trampolin, Tumbling und Doppel-Mini 22.–23. Juni, RSG und Akrobatik 25.–27. Juni. Parkour ist zum ersten Mal dabei."
     },
     {
       "name": "Welt-Gymnaestrada",
@@ -811,142 +828,150 @@
       "ebene": "international",
       "sparte": "Trampolin",
       "info": "Laut Wettkampfkalender des Weltturnverbands. Danach folgen dort die Wettkämpfe der Altersklassen (World Age Group Competitions)."
+    },
+    {
+      "name": "DTL-Finale 2027 mit Finale der Nachwuchsbundesliga",
+      "ort": "Heidelberg",
+      "von": "2027-11-27",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Laut Ausschreibung der Deutschen Turnliga turnen hier die sechs besten Teams der Nachwuchsbundesliga um den Titel."
     }
   ],
   "quiz": [
     {
-      "rubrik": "INT",
-      "frage": "Wer wird ab März 2027 neuer Generalsekretär des Weltverbands World Gymnastics?",
+      "rubrik": "NW",
+      "frage": "Wann startet die Nachwuchsbundesliga der Turner in die Saison 2027?",
       "antworten": [
-        "Morinari Watanabe",
-        "Julien di Biase",
-        "Thomas Gutekunst",
-        "Alfons Hölzl"
+        "Am 3. April",
+        "Am 17. April",
+        "Am 8. Mai",
+        "Am 16. Oktober"
       ],
       "richtig": 1,
-      "erklaerung": "Julien di Biase leitet ab dem 8. März 2027 die tägliche Arbeit des Weltverbands. Morinari Watanabe ist und bleibt der Präsident."
+      "erklaerung": "Los geht es am 17. April. Der 8. Mai ist der zweite Wettkampftag, am 16. Oktober geht es um den Einzug ins Finale."
     },
     {
-      "rubrik": "INT",
-      "frage": "Aus welcher Sportart kommt der neue Generalsekretär von World Gymnastics?",
+      "rubrik": "NW",
+      "frage": "In der Nachwuchsbundesliga turnen vier Turner pro Gerät. Wie viele Noten zählen für die Mannschaft?",
       "antworten": [
-        "Fußball",
-        "Tennis",
-        "Segeln",
-        "Skispringen"
+        "Alle vier",
+        "Nur die beste",
+        "Die drei besten",
+        "Die zwei besten"
       ],
       "richtig": 2,
-      "erklaerung": "Julien di Biase arbeitet seit 2018 bei der Segel-Liga SailGP und war vorher beim America’s Cup. Er segelt auch selbst."
+      "erklaerung": "Die drei besten Wertungen kommen ins Mannschaftsergebnis. Eine schwächere Übung wird also gestrichen."
     },
     {
-      "rubrik": "INT",
-      "frage": "Wie viele Bewerbungen gab es für den Posten des Generalsekretärs bei World Gymnastics?",
+      "rubrik": "NW",
+      "frage": "Welche Altersklassen dürfen 2027 in der Nachwuchsbundesliga starten?",
       "antworten": [
-        "Mehr als 185",
-        "Etwa 20",
-        "Etwa 50",
-        "Über 1000"
+        "AK 12 bis 16",
+        "AK 8 bis 10",
+        "AK 18 und älter",
+        "Nur die AK 14"
       ],
       "richtig": 0,
-      "erklaerung": "Julien di Biase wurde aus mehr als 185 Kandidatinnen und Kandidaten ausgewählt."
+      "erklaerung": "Startberechtigt sind die Altersklassen 12 bis 16, also die Jahrgänge 2011 bis 2015."
     },
     {
-      "rubrik": "RSG",
-      "frage": "Wer machte bei der RSG-Weihnachtsshow in Bremen die Musik?",
+      "rubrik": "INT",
+      "frage": "In welcher Stadt finden die Europaspiele 2027 statt?",
       "antworten": [
-        "Ein DJ",
-        "Ein Kinderchor",
-        "Die Musik kam nur vom Band",
-        "Die Big Band der Musikschule Bremen"
+        "Baku",
+        "Minsk",
+        "Jerewan",
+        "Istanbul"
       ],
       "richtig": 3,
-      "erklaerung": "Die Big Band der Musikschule Bremen spielte live zu den Showprogrammen der Gymnastinnen."
+      "erklaerung": "Die Europaspiele 2027 sind vom 16. bis 27. Juni in Istanbul (Türkei). Turnen war schon 2015 in Baku und 2019 in Minsk dabei."
     },
     {
-      "rubrik": "RSG",
-      "frage": "Nach wie vielen Jahren gab es am Bundesstützpunkt Bremen wieder eine RSG-Weihnachtsshow?",
+      "rubrik": "INT",
+      "frage": "Welche Sportart ist bei den Europaspielen 2027 zum allerersten Mal dabei?",
       "antworten": [
-        "Nach einem Jahr",
-        "Nach zwei Jahren",
-        "Nach vier Jahren",
-        "Nach zehn Jahren"
+        "Gerätturnen",
+        "Parkour",
+        "Rhythmische Sportgymnastik",
+        "Trampolin"
       ],
-      "richtig": 2,
-      "erklaerung": "Am 12. Dezember 2026 zeigten rund 40 Gymnastinnen erstmals nach vier Jahren wieder eine Show."
+      "richtig": 1,
+      "erklaerung": "Parkour feiert in Istanbul seine Premiere bei den Europaspielen. Neu sind auch Tumbling und Doppel-Mini-Trampolin."
     },
     {
-      "rubrik": "Geschichte",
-      "frage": "Seit wann ist Trampolinturnen bei Olympischen Spielen dabei?",
+      "rubrik": "TRA",
+      "frage": "Welche deutsche Trampolinturnerin wurde 2004 in Athen Olympiasiegerin?",
       "antworten": [
-        "Seit 2000 in Sydney",
-        "Seit 1972 in München",
-        "Seit 1996 in Atlanta",
-        "Seit 2012 in London"
+        "Anna Dogonadze",
+        "Pauline Schäfer-Betz",
+        "Elisabeth Seitz",
+        "Darja Varfolomeev"
       ],
       "richtig": 0,
-      "erklaerung": "Trampolinturnen ist seit den Spielen 2000 in Sydney olympisch. 2004 in Athen gewann die Deutsche Anna Dogonadze Gold."
+      "erklaerung": "Anna Dogonadze gewann 2004 in Athen olympisches Gold im Trampolinturnen."
     },
     {
-      "rubrik": "Geschichte",
-      "frage": "Für welches Land gewann Arthur Zanetti 2012 in London Olympia-Gold an den Ringen?",
+      "rubrik": "INT",
+      "frage": "Wie oft hintereinander wurde Kōhei Uchimura aus Japan Mehrkampf-Weltmeister?",
       "antworten": [
-        "China",
-        "Brasilien",
-        "Italien",
-        "Japan"
-      ],
-      "richtig": 1,
-      "erklaerung": "Arthur Zanetti holte 2012 das erste olympische Turn-Gold für Brasilien – an den Ringen."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Was ist in der DTB-Pflicht ein Bonusteil?",
-      "antworten": [
-        "Ein Teil, das man zusätzlich am Ende anhängen darf",
-        "Ein Teil, bei dem der Trainer helfen darf",
-        "Eine Pause zwischen zwei Geräten",
-        "Ein schwierigeres Teil statt eines normalen Teils, das mehr Punkte bringt"
-      ],
-      "richtig": 3,
-      "erklaerung": "Statt Teil a darf man das schwierigere Teil b turnen. Mit zwei Bonusteilen sind bis zu 11,0 statt 10,0 Punkte möglich – wenn kein großer Fehler und kein Sturz passiert."
-    },
-    {
-      "rubrik": "Begriffe",
-      "frage": "Was ist mit dem Arm-Rumpf-Winkel gemeint?",
-      "antworten": [
-        "Der Winkel zwischen den beiden Beinen",
-        "Der Winkel zwischen Armen und Oberkörper",
-        "Der Winkel des Sprungbretts",
-        "Der Winkel zwischen Kopf und Brust"
-      ],
-      "richtig": 1,
-      "erklaerung": "Bei 180° sind die Arme ganz in Verlängerung des Körpers – wie im Handstand."
-    },
-    {
-      "rubrik": "AK 11/12",
-      "frage": "Wie lang darf der Anlauf beim Sprung in der DTB-Pflicht AK 11/12 höchstens sein?",
-      "antworten": [
-        "15 m",
-        "20 m",
-        "25 m",
-        "30 m"
+        "Dreimal",
+        "Viermal",
+        "Sechsmal",
+        "Zehnmal"
       ],
       "richtig": 2,
-      "erklaerung": "Der Anlauf darf höchstens 25 m lang sein. Gezeigt werden zwei Sprünge: zuerst der Überschlag über den Tisch, dann der Rondatsprung."
+      "erklaerung": "Uchimura gewann den Mehrkampf bei den Weltmeisterschaften sechsmal in Folge, von 2009 bis 2015."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Athletik-Test 8c: Wie lange musst du den Spitzwinkelstütz am Stützbarren halten, um 10 Punkte zu bekommen?",
+      "antworten": [
+        "5 Sekunden",
+        "10 Sekunden",
+        "15 Sekunden",
+        "30 Sekunden"
+      ],
+      "richtig": 2,
+      "erklaerung": "15 Sekunden halten bringt 10 Punkte. Wichtig: Sobald du die Knie beugst, wird die Zeit gestoppt."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Athletik-Test 11b: Wie viele Zugstemmen an den Ringen brauchst du für 10 Punkte?",
+      "antworten": [
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "richtig": 1,
+      "erklaerung": "10 Zugstemmen in direkter Folge geben 10 Punkte. Die Arme müssen am Anfang und am Ende gestreckt sein, die Hüfte auch."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "DTB-Pflicht AK 11/12, Boden Teil 1: Mit wie vielen Schritten Anlauf darfst du höchstens in Rondat, Flick-Flack und Salto starten?",
+      "antworten": [
+        "Mit einem Schritt",
+        "Mit zwei Schritten",
+        "Mit fünf Schritten",
+        "Mit drei Schritten"
+      ],
+      "richtig": 3,
+      "erklaerung": "In Teil 1 der Bodenübung steht: Anlauf mit maximal drei Schritten, dann Rondat, Flick-Flack und Salto rückwärts."
     }
   ],
   "kampfrichter": {
-    "titel": "Athletik-Test: Wie hoch muss das Bein?",
-    "situation": "Beim Athletischen Test einer AK 11 ist Test 5 dran: Vorspreizen im Stand. Ein Turner hebt sein linkes Bein gestreckt nach vorn bis auf Schulterhöhe und hält es dort sauber 10 Sekunden lang.",
-    "frage": "Wie viele Punkte bekommt er für das linke Bein?",
+    "titel": "Athletik-Test: Hangeln am Seil",
+    "situation": "Beim Athletischen Test einer AK 12 ist Test 12c dran: Hangeln am Seil aus dem Grätschsitz, 4,50 m hoch. Ein Turner hält die Beine sauber gegrätscht in Vorhalte und kommt nach genau 8,0 Sekunden oben an.",
+    "frage": "Wie viele Punkte bekommt er?",
     "antworten": [
       "10 Punkte",
+      "9 Punkte",
       "8 Punkte",
-      "6 Punkte",
-      "0 Punkte"
+      "7,5 Punkte"
     ],
     "richtig": 1,
-    "erklaerung": "Beim Vorspreizen gilt: Bein bis Kopfhöhe und 10 s gehalten = 10 Punkte, bis Schulterhöhe = 8 Punkte, bis Brusthöhe = 6 Punkte. Getestet wird links und rechts. Wichtig für die AK 11/12: Die Beweglichkeitstests 1 bis 6 zählen nur zu 75 %."
+    "erklaerung": "Für 7,5 s gibt es 10 Punkte, für 8,0 s 9 Punkte, für 8,5 s 8 Punkte – jede halbe Sekunde mehr kostet einen Punkt. Die Beine bleiben dabei gegrätscht in Vorhalte, der Hüftwinkel bei 90°. Weil es ein Krafttest ist, zählt er voll (nur die Beweglichkeitstests 1–6 zählen in der AK 11/12 zu 75 %)."
   },
   "lexikon": [
     {
@@ -1320,9 +1345,31 @@
     {
       "begriff": "Bundeskader",
       "erklaerung": "Die Gruppe der besten Sportlerinnen und Sportler eines Landes, die vom Spitzenverband besonders gefördert werden. Die Liste wird jedes Jahr neu festgelegt."
+    },
+    {
+      "begriff": "Europaspiele",
+      "erklaerung": "Ein großes Sportfest mit vielen Sportarten nur für Europa – ähnlich wie Olympische Spiele. 2027 finden sie in Istanbul statt."
+    },
+    {
+      "begriff": "Ausschreibung",
+      "erklaerung": "Ein Schreiben mit allen Regeln und Terminen für einen Wettkampf oder eine Liga: wer starten darf, wann und wo geturnt wird und bis wann man sich anmelden muss."
+    },
+    {
+      "begriff": "Zugstemme",
+      "erklaerung": "Aus dem Hang an den Ringen ziehst du dich mit Kraft nach oben in den Stütz. Beim Athletik-Test zählt, wie viele du hintereinander schaffst."
     }
   ],
   "quizGestellt": [
+    "NBL 2027 Start 17. April",
+    "NBL drei beste Wertungen zählen",
+    "NBL 2027 AK 12 bis 16",
+    "Europaspiele 2027 Istanbul",
+    "Europaspiele Parkour erstmals",
+    "Dogonadze Trampolin-Gold 2004 Athen",
+    "Uchimura sechs WM-Mehrkampftitel in Folge",
+    "Athletik Spitzwinkelstütz 15 s AK 11/12",
+    "Athletik Zugstemmen 10 AK 11/12",
+    "Boden Teil 1 Anlauf höchstens drei Schritte AK 11/12",
     "di Biase Generalsekretär World Gymnastics",
     "di Biase SailGP Segeln",
     "Generalsekretär mehr als 185 Bewerber",
@@ -1612,19 +1659,10 @@
     "Magyar Pauschenpferd",
     "Tabelle Gleichstand Gerätepunkte entscheiden",
     "Pauschenpferd zwei Pauschen",
-    "Boden Teil 3 zwei Kreis-Flanken AK 11/12",
-    "Spitzensportkonferenz Stuttgart 2026",
-    "Halbzeitanalyse Los Angeles 2028",
-    "Turn-Zentren stärken Talente",
-    "Straubenhardt gegen TG Saar letzter Wettkampftag",
-    "Jahrgangsbesten Leistikowhalle",
-    "Stalder Josef Stalder Schweiz",
-    "Bretschneider Reck",
-    "Gegengleich Bedeutung",
-    "Salto gebückt Haltung",
-    "Reck Felgumschwung 1,5 AK 11/12"
+    "Boden Teil 3 zwei Kreis-Flanken AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Athletik Hangeln Seil 8,0 s 9 Punkte AK 11/12",
     "Athletik Test 5 Vorspreizen Schulterhöhe 8 Punkte AK 11/12",
     "Rondatsprung Flick-Flack mit Strecksprung erlaubt AK 11/12",
     "Kür AK 12 Barren Stützkehre vorwärts B",
