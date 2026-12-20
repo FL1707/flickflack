@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-19T05:38:49+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-19",
-  "gruss": "Guten Morgen und schönes Wochenende! Die Nachwuchsbundesliga hat ihren Fahrplan für 2027 vorgestellt – dort turnen Jungs ab der AK 12. Außerdem steht fest: Im Juni 2027 ist Turnen bei den Europaspielen in Istanbul dabei, mit Parkour sogar zum ersten Mal.",
-  "quizId": "2026-12-19",
+  "aktualisiert": "2026-12-20T05:55:00+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-20",
+  "gruss": "Guten Morgen und einen schönen vierten Advent! In der Turnwelt ist es kurz vor Weihnachten ruhig – viele Teams machen Winterpause. Heute gibt es Neues vom Deutschen Turner-Bund und ein Quiz rund um die Pflicht am Turnpilz.",
+  "quizId": "2026-12-20",
   "zahlDesTages": {
-    "zahl": "412",
-    "text": "So viele junge Akrobatinnen und Akrobaten im Alter von 11 bis 18 Jahren aus 27 Ländern sind für die Nachwuchs-EM in der Sportakrobatik im März 2027 in Pesaro (Italien) gemeldet."
+    "zahl": "22",
+    "text": "So viele Tage dauert es noch, bis das Viertelfinale des European Club Cups der Turner beginnt – am 11. Januar geht es weiter."
   },
   "turnerDerWoche": {
     "name": "Timo Eder",
@@ -78,6 +78,20 @@
     }
   },
   "news": [
+    {
+      "id": "2026-12-18-ue-magazin-ende",
+      "rubrik": "DE",
+      "motiv": "zahlen",
+      "datum": "2026-12-18",
+      "titel": "Letzte Ausgabe: Das Ü-Magazin des DTB wird eingestellt",
+      "teaser": "Der Deutsche Turner-Bund hat mitgeteilt, dass sein Ü-Magazin nach vielen Jahren nicht mehr erscheint.",
+      "text": [
+        "Viele Jahre lang hat der Deutsche Turner-Bund (DTB) das Ü-Magazin herausgebracht. Darin standen Fachbeiträge, Wissen und neue Ideen rund um den Sport. Mit der aktuellen Ausgabe ist jetzt Schluss: Das Magazin wird eingestellt.",
+        "Der DTB bedankt sich bei allen Leserinnen und Lesern, die dem Magazin lange treu geblieben sind. Ein besonderer Dank geht an die vielen Autorinnen und Autoren, die mit ihrem Wissen die Hefte gefüllt haben.",
+        "Wer neugierig ist: Die letzte Ausgabe kann man auf der Internetseite des DTB als PDF lesen. Vielleicht kennen ja eure Trainerinnen und Trainer das Heft?"
+      ],
+      "quelle": "Deutscher Turner-Bund (dtb.de)"
+    },
     {
       "id": "2026-12-18-nbl-fahrplan-2027",
       "rubrik": "NW",
@@ -208,21 +222,6 @@
         "Der Deutsche Turner-Bund (DTB) sucht wieder die Turnerin und den Turner des Jahres. Eine Fachjury hat dafür zwölf Athletinnen und Athleten ausgewählt. Sie kommen aus dem Gerätturnen, der Rhythmischen Sportgymnastik und dem Trampolinturnen und sind 2026 durch tolle Erfolge oder große Fortschritte aufgefallen.",
         "Bei den Frauen sind Helen Kevric, Lea Quaas, Pauline Schäfer-Betz, Karina Schönmaier, Silja Stöhr und Darja Varfolomeev nominiert. Bei den Männern stehen Timo Eder, Artur Sahakyan, Matthias Schuldt, Radomyr Stelmakh, Adrian Thomson und Fabian Vogel zur Wahl.",
         "Abgestimmt wird in zwei Gruppen: Turnjournalistinnen und -journalisten auf der einen Seite, Turnfans auf der anderen. Beide Ergebnisse zählen genau gleich viel – halb und halb. Wer am Ende den höchsten Anteil der Stimmen hat, gewinnt und wird bei einer Feier ausgezeichnet."
-      ],
-      "quelle": "Deutscher Turner-Bund"
-    },
-    {
-      "id": "2026-12-11-kochan-gymnasts-story",
-      "rubrik": "DE",
-      "motiv": "team",
-      "datum": "2026-12-11",
-      "titel": "Zwischen Turnhalle und Kinderzimmer: Lucas Kochans Jahr",
-      "teaser": "Erst rückte er kurzfristig ins EM-Team, dann ging es zur WM – und zu Hause wartet die Familie.",
-      "text": [
-        "Der DTB hat die letzte Folge seiner Video-Serie „A Gymnast’s Story“ veröffentlicht. Darin geht es um Lucas Kochan aus dem Turn-Team Deutschland. Angefangen hat er mit neun Jahren in Cottbus – heute turnt er international ganz vorne mit.",
-        "2026 war für ihn ein besonderes Jahr: Er rückte kurzfristig ins deutsche Team für die Europameisterschaften in Zagreb nach und half dort der Mannschaft. Danach wurde er auch für die Weltmeisterschaften in Rotterdam ausgewählt.",
-        "Neben bis zu 30 Trainingsstunden pro Woche ist Lucas auch Familienvater. Kinder in die Kita bringen, Haustiere versorgen, Haushalt – das alles muss gut geplant sein. Sein großes Ziel sind die Olympischen Spiele 2028 in Los Angeles.",
-        "Mit dieser Folge endet die Serie. Alle Episoden kann man weiter auf dem YouTube-Kanal des DTB anschauen."
       ],
       "quelle": "Deutscher Turner-Bund"
     },
@@ -840,138 +839,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "NW",
-      "frage": "Wann startet die Nachwuchsbundesliga der Turner in die Saison 2027?",
+      "rubrik": "DE",
+      "frage": "Welches Magazin des Deutschen Turner-Bunds erscheint nach vielen Jahren nicht mehr?",
       "antworten": [
-        "Am 3. April",
-        "Am 17. April",
-        "Am 8. Mai",
-        "Am 16. Oktober"
+        "Das Turnfest-Heft",
+        "Das Ü-Magazin",
+        "Die Kinderturn-Zeitung",
+        "Das Bundesliga-Journal"
       ],
       "richtig": 1,
-      "erklaerung": "Los geht es am 17. April. Der 8. Mai ist der zweite Wettkampftag, am 16. Oktober geht es um den Einzug ins Finale."
+      "erklaerung": "Der DTB stellt das Ü-Magazin ein. Die letzte Ausgabe kann man auf dtb.de als PDF lesen."
     },
     {
       "rubrik": "NW",
-      "frage": "In der Nachwuchsbundesliga turnen vier Turner pro Gerät. Wie viele Noten zählen für die Mannschaft?",
+      "frage": "Bis wann können sich Vereine für die Nachwuchsbundesliga 2027 anmelden?",
       "antworten": [
-        "Alle vier",
-        "Nur die beste",
-        "Die drei besten",
-        "Die zwei besten"
+        "Bis 24. Dezember",
+        "Bis 6. Januar",
+        "Bis 31. Januar",
+        "Bis 17. April"
       ],
       "richtig": 2,
-      "erklaerung": "Die drei besten Wertungen kommen ins Mannschaftsergebnis. Eine schwächere Übung wird also gestrichen."
+      "erklaerung": "Anmeldeschluss ist der 31. Januar. Am 17. April startet dann die Saison."
     },
     {
-      "rubrik": "NW",
-      "frage": "Welche Altersklassen dürfen 2027 in der Nachwuchsbundesliga starten?",
+      "rubrik": "DE",
+      "frage": "Wann hört DTB-Sportdirektor Thomas Gutekunst auf?",
       "antworten": [
-        "AK 12 bis 16",
-        "AK 8 bis 10",
-        "AK 18 und älter",
-        "Nur die AK 14"
+        "Im März 2027",
+        "Schon an Weihnachten",
+        "Nach Olympia 2028",
+        "Im Dezember 2027"
       ],
       "richtig": 0,
-      "erklaerung": "Startberechtigt sind die Altersklassen 12 bis 16, also die Jahrgänge 2011 bis 2015."
+      "erklaerung": "Er verlässt den Deutschen Turner-Bund im März 2027. Bis dahin arbeitet er ganz normal weiter."
     },
     {
       "rubrik": "INT",
-      "frage": "In welcher Stadt finden die Europaspiele 2027 statt?",
+      "frage": "Was ist bei den Europaspielen 2027 in Istanbul besonders am Gerätturnen?",
       "antworten": [
-        "Baku",
-        "Minsk",
-        "Jerewan",
-        "Istanbul"
+        "Es fällt aus",
+        "Es findet nur online statt",
+        "Es beginnt schon vor der Eröffnungsfeier",
+        "Nur Frauen turnen mit"
+      ],
+      "richtig": 2,
+      "erklaerung": "Laut vorläufigem Plan wird vom 15. bis 20. Juni geturnt – die Europaspiele beginnen offiziell erst am 16. Juni."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Wie viele Turner stehen 2027 im Perspektivkader der Männer?",
+      "antworten": [
+        "6",
+        "12",
+        "80",
+        "19"
       ],
       "richtig": 3,
-      "erklaerung": "Die Europaspiele 2027 sind vom 16. bis 27. Juni in Istanbul (Türkei). Turnen war schon 2015 in Baku und 2019 in Minsk dabei."
+      "erklaerung": "19 Turner, darunter Nils Dunkel, Timo Eder und Radomyr Stelmakh. 80 sind es im Nachwuchs- und Talentkader zusammen."
     },
     {
-      "rubrik": "INT",
-      "frage": "Welche Sportart ist bei den Europaspielen 2027 zum allerersten Mal dabei?",
+      "rubrik": "Geschichte",
+      "frage": "Wer gewann bei Olympia 2012 in London Gold am Pauschenpferd?",
       "antworten": [
-        "Gerätturnen",
-        "Parkour",
-        "Rhythmische Sportgymnastik",
-        "Trampolin"
+        "Louis Smith",
+        "Krisztián Berki",
+        "Kohei Uchimura",
+        "Max Whitlock"
       ],
       "richtig": 1,
-      "erklaerung": "Parkour feiert in Istanbul seine Premiere bei den Europaspielen. Neu sind auch Tumbling und Doppel-Mini-Trampolin."
+      "erklaerung": "Krisztián Berki aus Ungarn wurde Olympiasieger. Louis Smith (Großbritannien) holte Silber, Kohei Uchimura Bronze."
     },
     {
-      "rubrik": "TRA",
-      "frage": "Welche deutsche Trampolinturnerin wurde 2004 in Athen Olympiasiegerin?",
+      "rubrik": "Geschichte",
+      "frage": "Wo wurde Lukas Dauser 2023 Weltmeister am Barren?",
       "antworten": [
-        "Anna Dogonadze",
-        "Pauline Schäfer-Betz",
-        "Elisabeth Seitz",
-        "Darja Varfolomeev"
+        "In Stuttgart",
+        "In Antwerpen",
+        "In Tokio",
+        "In Rotterdam"
+      ],
+      "richtig": 1,
+      "erklaerung": "In Antwerpen (Belgien). Es war das erste WM-Gold für einen deutschen Turner seit 2007."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was ist ein Felgumschwung?",
+      "antworten": [
+        "Ein Salto vom Reck",
+        "Ein Umschwung rückwärts um das Gerät, ohne es mit dem Körper zu berühren",
+        "Ein Sprung über den Tisch",
+        "Eine Drehung im Handstand"
+      ],
+      "richtig": 1,
+      "erklaerung": "Beim Felgumschwung schwingst du rückwärts um die Stange oder den Holm in den Stütz oder Handstand – der Körper berührt das Gerät dabei nicht."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was machst du bei einer Kippe (Kippaufschwung)?",
+      "antworten": [
+        "Du bringst die Füße zur Stange und kommst mit einem Hüftstoß in den Stütz",
+        "Du springst vom Gerät ab",
+        "Du hältst einen Handstand",
+        "Du drehst dich um die Längsachse"
       ],
       "richtig": 0,
-      "erklaerung": "Anna Dogonadze gewann 2004 in Athen olympisches Gold im Trampolinturnen."
+      "erklaerung": "Aus dem Vorschwung führst du die Füße zur Stange und kommst mit einem kräftigen Hüftstoß in den Stütz – zum Beispiel am Reck in Teil 2 der Pflicht."
     },
     {
-      "rubrik": "INT",
-      "frage": "Wie oft hintereinander wurde Kōhei Uchimura aus Japan Mehrkampf-Weltmeister?",
+      "rubrik": "Pflicht",
+      "frage": "Womit beginnt die Pflichtübung am Turnpilz in der AK 11/12?",
       "antworten": [
-        "Dreimal",
-        "Viermal",
-        "Sechsmal",
-        "Zehnmal"
-      ],
-      "richtig": 2,
-      "erklaerung": "Uchimura gewann den Mehrkampf bei den Weltmeisterschaften sechsmal in Folge, von 2009 bis 2015."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Athletik-Test 8c: Wie lange musst du den Spitzwinkelstütz am Stützbarren halten, um 10 Punkte zu bekommen?",
-      "antworten": [
-        "5 Sekunden",
-        "10 Sekunden",
-        "15 Sekunden",
-        "30 Sekunden"
-      ],
-      "richtig": 2,
-      "erklaerung": "15 Sekunden halten bringt 10 Punkte. Wichtig: Sobald du die Knie beugst, wird die Zeit gestoppt."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Athletik-Test 11b: Wie viele Zugstemmen an den Ringen brauchst du für 10 Punkte?",
-      "antworten": [
-        "5",
-        "10",
-        "15",
-        "20"
-      ],
-      "richtig": 1,
-      "erklaerung": "10 Zugstemmen in direkter Folge geben 10 Punkte. Die Arme müssen am Anfang und am Ende gestreckt sein, die Hüfte auch."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "DTB-Pflicht AK 11/12, Boden Teil 1: Mit wie vielen Schritten Anlauf darfst du höchstens in Rondat, Flick-Flack und Salto starten?",
-      "antworten": [
-        "Mit einem Schritt",
-        "Mit zwei Schritten",
-        "Mit fünf Schritten",
-        "Mit drei Schritten"
+        "Mit zwei Kreis-Flanken",
+        "Mit einer K9",
+        "Mit einem Handstand",
+        "Mit vier Thomasflanken"
       ],
       "richtig": 3,
-      "erklaerung": "In Teil 1 der Bodenübung steht: Anlauf mit maximal drei Schritten, dann Rondat, Flick-Flack und Salto rückwärts."
+      "erklaerung": "Aus dem Stand vorlings kommen zuerst 4 Spreiz-Kreis-Flanken (Thomasflanken), jede ist 0,5 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Athletik-Test: Hangeln am Seil",
-    "situation": "Beim Athletischen Test einer AK 12 ist Test 12c dran: Hangeln am Seil aus dem Grätschsitz, 4,50 m hoch. Ein Turner hält die Beine sauber gegrätscht in Vorhalte und kommt nach genau 8,0 Sekunden oben an.",
-    "frage": "Wie viele Punkte bekommt er?",
+    "titel": "Pauschenpferd: Auf das Gerät gefallen",
+    "situation": "Ein Turner der AK 11 turnt am Pauschenpferd seine Kreis-Flanken. Plötzlich verliert er den Schwung und landet im Sitz auf dem Pferd. Er bleibt aber oben, schwingt wieder an und turnt die Übung zu Ende.",
+    "frage": "Wie viel ziehen die Kampfrichter für das Fallen auf das Gerät ab?",
     "antworten": [
-      "10 Punkte",
-      "9 Punkte",
-      "8 Punkte",
-      "7,5 Punkte"
+      "0,3 Punkte",
+      "0,5 Punkte",
+      "1,0 Punkte",
+      "Nichts, weil er oben geblieben ist"
     ],
-    "richtig": 1,
-    "erklaerung": "Für 7,5 s gibt es 10 Punkte, für 8,0 s 9 Punkte, für 8,5 s 8 Punkte – jede halbe Sekunde mehr kostet einen Punkt. Die Beine bleiben dabei gegrätscht in Vorhalte, der Hüftwinkel bei 90°. Weil es ein Krafttest ist, zählt er voll (nur die Beweglichkeitstests 1–6 zählen in der AK 11/12 zu 75 %)."
+    "richtig": 2,
+    "erklaerung": "Zu den allgemeinen Abzügen der DTB-Pflicht gehört: „Gerät verlassen oder auf das Gerät fallen“ kostet 1,0 Punkte – auch wenn der Turner auf dem Gerät bleibt. Weil die Pferd-Übung nur als halbes Gerät zählt (zusammen mit dem Turnpilz), wirkt sich der Abzug am Ende nur zur Hälfte auf die Gerätenote aus."
   },
   "lexikon": [
     {
@@ -1360,6 +1359,16 @@
     }
   ],
   "quizGestellt": [
+    "Ü-Magazin eingestellt",
+    "NBL Anmeldung bis 31. Januar",
+    "Gutekunst Abschied März 2027",
+    "Europaspiele Turnen vor Eröffnungsfeier",
+    "Perspektivkader Männer 19 Turner",
+    "Berki Pauschenpferd-Gold 2012 London",
+    "Dauser Barren-Weltmeister 2023 Antwerpen",
+    "Felgumschwung Bedeutung",
+    "Kippe Bedeutung",
+    "Pilz Teil 1 vier Thomasflanken AK 11/12",
     "NBL 2027 Start 17. April",
     "NBL drei beste Wertungen zählen",
     "NBL 2027 AK 12 bis 16",
@@ -1649,19 +1658,10 @@
     "Diamidov Barren",
     "Bodenfläche 12 x 12 m",
     "Sprungtisch Männer 1,35 m",
-    "Hochstarten AK 10 54,00 Punkte",
-    "U16 Länderkampf Troyes",
-    "U16 Länderkampf fünf Nationen ohne Spanien",
-    "Siegerland gegen Cottbus letzter Wettkampftag",
-    "Stelmakh Topscorer 76",
-    "Ludwigsburg Pfuhl sechs Siege ungeschlagen",
-    "Kovacs Doppelsalto Reck",
-    "Magyar Pauschenpferd",
-    "Tabelle Gleichstand Gerätepunkte entscheiden",
-    "Pauschenpferd zwei Pauschen",
-    "Boden Teil 3 zwei Kreis-Flanken AK 11/12"
+    "Hochstarten AK 10 54,00 Punkte"
   ],
   "kampfrichterGestellt": [
+    "Auf das Gerät fallen Pferd 1,0 AK 11/12",
     "Athletik Hangeln Seil 8,0 s 9 Punkte AK 11/12",
     "Athletik Test 5 Vorspreizen Schulterhöhe 8 Punkte AK 11/12",
     "Rondatsprung Flick-Flack mit Strecksprung erlaubt AK 11/12",
