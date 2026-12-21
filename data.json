@@ -1,73 +1,73 @@
 {
-  "aktualisiert": "2026-12-20T05:55:00+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-20",
-  "gruss": "Guten Morgen und einen schönen vierten Advent! In der Turnwelt ist es kurz vor Weihnachten ruhig – viele Teams machen Winterpause. Heute gibt es Neues vom Deutschen Turner-Bund und ein Quiz rund um die Pflicht am Turnpilz.",
-  "quizId": "2026-12-20",
+  "aktualisiert": "2026-12-21T05:39:13+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-21",
+  "gruss": "Guten Morgen! Nur noch drei Tage bis Heiligabend. Darja Varfolomeev ist bei der Wahl zur Sportlerin des Jahres wieder ganz vorne gelandet, und auch Helen Kevric ist in den Top Ten. Neue Turnerin der Woche ist Karina Schönmaier – und die Kampfrichter-Ecke führt euch heute an den Sprung.",
+  "quizId": "2026-12-21",
   "zahlDesTages": {
-    "zahl": "22",
-    "text": "So viele Tage dauert es noch, bis das Viertelfinale des European Club Cups der Turner beginnt – am 11. Januar geht es weiter."
+    "zahl": "126",
+    "text": "So wenige Punkte fehlten Darja Varfolomeev bei der Wahl zur Sportlerin des Jahres 2026 auf den ersten Platz."
   },
   "turnerDerWoche": {
-    "name": "Timo Eder",
-    "land": "Deutschland · MTV Ludwigsburg",
+    "name": "Karina Schönmaier",
+    "land": "Deutschland · TuS Chemnitz-Altendorf",
     "sparte": "Gerätturnen",
-    "text": "Er ist einer von sechs Männern, die zum Turner des Jahres 2026 gewählt werden können. Bei der WM in Rotterdam war er im Mehrkampf der beste Deutsche.",
+    "text": "Sie steht auf der Liste für die Wahl zur Turnerin des Jahres 2026. In diesem Jahr wurde sie Deutsche Meisterin am Sprung und am Boden.",
     "profil": {
-      "geboren": "2005-06-11",
-      "geburtsort": "Ludwigsburg",
+      "geboren": "2005-08-04",
+      "geburtsort": "Bremen",
       "nation": "Deutschland",
-      "verein": "MTV Ludwigsburg",
-      "trainer": "Thomas Andergassen und Jörg Schwaiger",
+      "verein": "TuS Chemnitz-Altendorf",
+      "trainer": "Anatol Ashurkov und Tatjana Bachmayer",
       "sparte": "Gerätturnen",
-      "paradegeraet": "Boden und Pauschenpferd",
+      "paradegeraet": "Sprung",
       "erfolge": [
-        "Europameister im Mixed-Wettbewerb 2025 in Leipzig (zusammen mit Karina Schönmaier)",
-        "EM-Bronze am Barren 2025 in Leipzig",
-        "Deutscher Meister im Mehrkampf und am Boden 2025 in Dresden",
-        "Silber am Boden bei der Junioren-WM 2023 in Antalya",
-        "Teilnahme an den Olympischen Spielen 2024 in Paris",
-        "Platz 14 im Mehrkampf bei der WM 2026 in Rotterdam – bester Deutscher"
+        "Europameisterin am Sprung 2025 in Leipzig",
+        "Europameisterin im Mixed-Wettbewerb 2025 in Leipzig (zusammen mit Timo Eder)",
+        "EM-Silber mit der Mannschaft 2025 in Leipzig",
+        "Deutsche Meisterin im Mehrkampf und am Boden 2025 in Dresden",
+        "Deutsche Meisterin am Sprung und am Boden 2026 in Hannover",
+        "Teil des Olympiateams 2024 in Paris (als Reserveturnerin)"
       ],
       "fakten": [
-        "Mit drei Jahren hat er beim MTV Ludwigsburg mit dem Turnen angefangen.",
-        "Mit neun Jahren wechselte er ans Kunst-Turn-Forum in Stuttgart. Dort trainiert er rund 25 Stunden pro Woche – und hilft manchmal selbst beim Training der jüngeren Turner.",
-        "In der Olympia-Qualifikation 2024 turnte er überraschend die höchste Mehrkampf-Punktzahl (82,675). Dadurch kam er ins Olympiateam für Paris.",
-        "Bei der WM 2026 zeigte er zum ersten Mal international einen neuen Sprung mit dreifacher Schraube.",
-        "Beim Aufstiegsfinale der Bundesliga 2026 gewann er für Ludwigsburg alle sechs seiner Duelle."
+        "Mit fünf Jahren hat sie beim TuS Huchting in Bremen mit dem Turnen angefangen.",
+        "Ende 2022 zog sie für bessere Trainingsbedingungen nach Chemnitz an den Olympiastützpunkt.",
+        "Der Mixed-Wettbewerb wurde bei der EM 2025 zum ersten Mal ausgetragen – und sie gewann ihn gleich zusammen mit Timo Eder.",
+        "Beim DTL-Finale 2026 holte sie für Chemnitz 14 Scorepunkte, obwohl sie nur an drei von vier Geräten turnte.",
+        "2021 wurde sie in Bremen zur Sportlerin des Jahres gewählt."
       ],
       "stationen": [
         {
-          "zeit": "Mit 9 Jahren",
-          "text": "Wechsel vom MTV Ludwigsburg ans Kunst-Turn-Forum Stuttgart"
+          "zeit": "Mit 5 Jahren",
+          "text": "Erste Turnstunden beim TuS Huchting in Bremen"
         },
         {
-          "zeit": "2018",
-          "text": "Deutscher Jugendmeister im Mehrkampf"
+          "zeit": "Mit 8 Jahren",
+          "text": "Zusätzliches Training beim Verein Blau-Weiss Buchholz"
         },
         {
-          "zeit": "2023",
-          "text": "Silber am Boden bei der Junioren-WM und erste Medaille bei den Deutschen Meisterschaften der Großen"
+          "zeit": "Ende 2022",
+          "text": "Wechsel an den Olympiastützpunkt Chemnitz"
         },
         {
           "zeit": "2024",
-          "text": "Olympische Spiele in Paris"
+          "text": "Mit dem Olympiateam in Paris"
         },
         {
           "zeit": "2025",
-          "text": "Deutscher Mehrkampfmeister und Europameister im Mixed"
+          "text": "Zweimal EM-Gold und Deutsche Mehrkampfmeisterin"
         },
         {
           "zeit": "2026",
-          "text": "WM in Rotterdam und Nominierung zum Turner des Jahres"
+          "text": "Deutsche Meisterin an Sprung und Boden, Nominierung zur Turnerin des Jahres"
         }
       ],
       "bild": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Timo_Eder_at_the_2026_Swiss_Cup_artistic_gymnastics_competition_in_Zurich_Switzerland_01.jpg/500px-Timo_Eder_at_the_2026_Swiss_Cup_artistic_gymnastics_competition_in_Zurich_Switzerland_01.jpg",
-        "seite": "https://commons.wikimedia.org/wiki/File:Timo_Eder_at_the_2026_Swiss_Cup_artistic_gymnastics_competition_in_Zurich_Switzerland_01.jpg",
-        "autor": "Quejaytee",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Karina_Sch%C3%B6nmaier_%28GER%29_2025.jpg/500px-Karina_Sch%C3%B6nmaier_%28GER%29_2025.jpg",
+        "seite": "https://commons.wikimedia.org/wiki/File:Karina_Sch%C3%B6nmaier_(GER)_2025.jpg",
+        "autor": "Steffen Prößdorf",
         "lizenz": "CC BY-SA 4.0",
         "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "hinweis": "Am Pauschenpferd beim Swiss Cup in Zürich, 7. November 2026"
+        "hinweis": "Bei einer Pressekonferenz zu den Finals in Dresden, 24. Juli 2025"
       },
       "quellen": [
         "de.wikipedia.org",
@@ -78,6 +78,21 @@
     }
   },
   "news": [
+    {
+      "id": "2026-12-20-sportlerin-des-jahres",
+      "rubrik": "DE",
+      "motiv": "medaille",
+      "datum": "2026-12-20",
+      "titel": "Sportlerin des Jahres: Varfolomeev wieder Zweite, Kevric in den Top Ten",
+      "teaser": "Bei der großen Gala in Baden-Baden landete die RSG-Weltmeisterin Darja Varfolomeev auf Platz zwei – Turnerin Helen Kevric wurde Neunte.",
+      "text": [
+        "Jedes Jahr wählen Sportjournalistinnen und Sportjournalisten die „Sportler des Jahres“ in Deutschland. Am Sonntagabend wurden die Ergebnisse bei einer Gala im Kurhaus von Baden-Baden verkündet – schon zum 80. Mal.",
+        "Darja Varfolomeev aus der Rhythmischen Sportgymnastik bekam 1.892 Punkte und wurde Zweite. Gewonnen hat die Skirennläuferin Emma Aicher mit 2.018 Punkten. Nur 126 Punkte lagen dazwischen. Für Darja ist es schon das vierte Jahr in Folge unter den besten zwei: 2024 war sie sogar Sportlerin des Jahres.",
+        "Ihr größter Moment 2026 war die Heim-WM im August in Frankfurt. Dort gewann sie dreimal Gold und einmal Bronze und war die erfolgreichste Gymnastin der ganzen WM. Sie sagte, der zweite Platz bedeute ihr „ebenfalls sehr viel“.",
+        "Auch Gerätturnerin Helen Kevric schaffte es in die Top Ten: Sie wurde Neunte. 2026 war sie Europameisterin am Stufenbarren und holte bei der WM in Rotterdam Silber. Bei den Männern wurde Tennisspieler Alexander Zverev Sportler des Jahres."
+      ],
+      "quelle": "Deutscher Turner-Bund (dtb.de)"
+    },
     {
       "id": "2026-12-18-ue-magazin-ende",
       "rubrik": "DE",
@@ -224,21 +239,6 @@
         "Abgestimmt wird in zwei Gruppen: Turnjournalistinnen und -journalisten auf der einen Seite, Turnfans auf der anderen. Beide Ergebnisse zählen genau gleich viel – halb und halb. Wer am Ende den höchsten Anteil der Stimmen hat, gewinnt und wird bei einer Feier ausgezeichnet."
       ],
       "quelle": "Deutscher Turner-Bund"
-    },
-    {
-      "id": "2026-12-11-berlin-landeskadertest",
-      "rubrik": "BER",
-      "motiv": "zahlen",
-      "datum": "2026-12-11",
-      "titel": "Zwei Tage Prüfung: Der Berliner Landeskadertest beginnt",
-      "teaser": "Gestern zeigten die Berliner Turner ihre Technik, heute geht es um Kraft, Schnelligkeit und Beweglichkeit.",
-      "text": [
-        "Heute und morgen ist im Sportforum Berlin in Hohenschönhausen viel los. Der Berliner Turn- und Freizeitsport-Bund (BTFB) veranstaltet dort den Landeskadernominierungstest im Gerätturnen männlich. Das ist eine Art große Prüfung: Wer hier gut abschneidet, kann für 2027 in den Berliner Landeskader kommen.",
-        "Am Freitagnachmittag sind die Turner der AK 9 bis 17 dran. Sie werden bei den „Technischen Grundlagen“ geprüft – also bei wichtigen Grundelementen, die jeder gute Turner sauber beherrschen sollte. Die Prüfung dauert von 15:30 bis 19 Uhr.",
-        "Am Samstag folgen die Athletischen Tests. Morgens starten die Jüngsten, die AK 5 und 6. Für sie geht es um den Berliner Kaderschulungskreis. Ab 14 Uhr sind die AK 7 bis 18 an der Reihe. Jede Altersklasse bekommt eine eigene Siegerehrung: Die besten drei erhalten Pokale und Medaillen, alle anderen eine Urkunde.",
-        "Der Test ist nicht nur für den Kader wichtig. Weil alle nach denselben Aufgaben geprüft werden, sehen Trainer genau, wie sich Kraft und Körpergefühl entwickeln. So können sie das Training passend planen."
-      ],
-      "quelle": "Berliner Turn- und Freizeitsport-Bund"
     }
   ],
   "wettkaempfe": [
@@ -764,6 +764,14 @@
       "highlight": true
     },
     {
+      "name": "Europameisterschaften Rhythmische Sportgymnastik",
+      "ort": "Pamplona (Spanien)",
+      "von": "2027-05-12",
+      "ebene": "international",
+      "sparte": "RSG",
+      "info": "Laut Wettkampfkalender des Europäischen Turnverbands. Das genaue Ende steht dort noch nicht."
+    },
+    {
       "name": "Europaspiele 2027",
       "ort": "Istanbul (Türkei)",
       "von": "2027-06-15",
@@ -780,6 +788,14 @@
       "ebene": "international",
       "sparte": "Turnen",
       "info": "Großes Turnfest ohne Wertung, nur alle vier Jahre. Laut BTFB sind neun Berliner Vereine dabei."
+    },
+    {
+      "name": "Europäisches Olympisches Jugendfestival (EYOF)",
+      "ort": "Lignano Sabbiadoro (Italien)",
+      "von": "2027-07-25",
+      "ebene": "international",
+      "sparte": "Turnen",
+      "info": "Großes Sportfest für junge Athletinnen und Athleten aus Europa. Laut Wettkampfkalender des Europäischen Turnverbands."
     },
     {
       "name": "Die Finals – Deutsche Meisterschaften",
@@ -840,137 +856,137 @@
   "quiz": [
     {
       "rubrik": "DE",
-      "frage": "Welches Magazin des Deutschen Turner-Bunds erscheint nach vielen Jahren nicht mehr?",
+      "frage": "Welchen Platz belegte Darja Varfolomeev bei der Wahl zur Sportlerin des Jahres 2026?",
       "antworten": [
-        "Das Turnfest-Heft",
-        "Das Ü-Magazin",
-        "Die Kinderturn-Zeitung",
-        "Das Bundesliga-Journal"
+        "Platz eins",
+        "Platz zwei",
+        "Platz drei",
+        "Platz neun"
       ],
       "richtig": 1,
-      "erklaerung": "Der DTB stellt das Ü-Magazin ein. Die letzte Ausgabe kann man auf dtb.de als PDF lesen."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Bis wann können sich Vereine für die Nachwuchsbundesliga 2027 anmelden?",
-      "antworten": [
-        "Bis 24. Dezember",
-        "Bis 6. Januar",
-        "Bis 31. Januar",
-        "Bis 17. April"
-      ],
-      "richtig": 2,
-      "erklaerung": "Anmeldeschluss ist der 31. Januar. Am 17. April startet dann die Saison."
+      "erklaerung": "Sie wurde mit 1.892 Punkten Zweite – zum vierten Mal in Folge war sie unter den besten zwei."
     },
     {
       "rubrik": "DE",
-      "frage": "Wann hört DTB-Sportdirektor Thomas Gutekunst auf?",
+      "frage": "Wer wurde Sportlerin des Jahres 2026?",
       "antworten": [
-        "Im März 2027",
-        "Schon an Weihnachten",
-        "Nach Olympia 2028",
-        "Im Dezember 2027"
+        "Julia Taubitz (Rennrodeln)",
+        "Gesa Krause (Leichtathletik)",
+        "Emma Aicher (Ski alpin)",
+        "Laura Nolte (Bob)"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Skirennläuferin Emma Aicher gewann mit 2.018 Punkten."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Welche Turnerin schaffte es bei der Wahl zur Sportlerin des Jahres 2026 ebenfalls unter die besten zehn?",
+      "antworten": [
+        "Helen Kevric",
+        "Karina Schönmaier",
+        "Pauline Schäfer-Betz",
+        "Sarah Voss"
       ],
       "richtig": 0,
-      "erklaerung": "Er verlässt den Deutschen Turner-Bund im März 2027. Bis dahin arbeitet er ganz normal weiter."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Was ist bei den Europaspielen 2027 in Istanbul besonders am Gerätturnen?",
-      "antworten": [
-        "Es fällt aus",
-        "Es findet nur online statt",
-        "Es beginnt schon vor der Eröffnungsfeier",
-        "Nur Frauen turnen mit"
-      ],
-      "richtig": 2,
-      "erklaerung": "Laut vorläufigem Plan wird vom 15. bis 20. Juni geturnt – die Europaspiele beginnen offiziell erst am 16. Juni."
+      "erklaerung": "Helen Kevric wurde Neunte. Sie war 2026 Europameisterin am Stufenbarren und holte WM-Silber."
     },
     {
       "rubrik": "DE",
-      "frage": "Wie viele Turner stehen 2027 im Perspektivkader der Männer?",
+      "frage": "In welcher Stadt fand die Gala zur Wahl der Sportler des Jahres statt?",
       "antworten": [
-        "6",
-        "12",
-        "80",
-        "19"
+        "Berlin",
+        "Baden-Baden",
+        "Frankfurt am Main",
+        "Stuttgart"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Gala ist seit vielen Jahren im Kurhaus von Baden-Baden. 2026 wurde die Wahl zum 80. Mal veranstaltet."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "An welchem Gerät wurde Karina Schönmaier 2025 Europameisterin?",
+      "antworten": [
+        "Am Schwebebalken",
+        "Am Stufenbarren",
+        "Am Sprung",
+        "Am Boden"
+      ],
+      "richtig": 2,
+      "erklaerung": "Sie gewann 2025 das Sprungfinale mit 13,983 Punkten – und dazu Gold im Mixed mit Timo Eder."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "An welchem Gerät wurde Oleg Verniaiev aus der Ukraine 2016 in Rio Olympiasieger?",
+      "antworten": [
+        "Reck",
+        "Ringe",
+        "Pauschenpferd",
+        "Barren"
       ],
       "richtig": 3,
-      "erklaerung": "19 Turner, darunter Nils Dunkel, Timo Eder und Radomyr Stelmakh. 80 sind es im Nachwuchs- und Talentkader zusammen."
+      "erklaerung": "Verniaiev gewann 2016 Gold am Barren. Im Mehrkampf holte er Silber."
     },
     {
       "rubrik": "Geschichte",
-      "frage": "Wer gewann bei Olympia 2012 in London Gold am Pauschenpferd?",
+      "frage": "An welchem Gerät gewann die Russin Aliya Mustafina 2012 und 2016 olympisches Gold?",
       "antworten": [
-        "Louis Smith",
-        "Krisztián Berki",
-        "Kohei Uchimura",
-        "Max Whitlock"
-      ],
-      "richtig": 1,
-      "erklaerung": "Krisztián Berki aus Ungarn wurde Olympiasieger. Louis Smith (Großbritannien) holte Silber, Kohei Uchimura Bronze."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Wo wurde Lukas Dauser 2023 Weltmeister am Barren?",
-      "antworten": [
-        "In Stuttgart",
-        "In Antwerpen",
-        "In Tokio",
-        "In Rotterdam"
-      ],
-      "richtig": 1,
-      "erklaerung": "In Antwerpen (Belgien). Es war das erste WM-Gold für einen deutschen Turner seit 2007."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Was ist ein Felgumschwung?",
-      "antworten": [
-        "Ein Salto vom Reck",
-        "Ein Umschwung rückwärts um das Gerät, ohne es mit dem Körper zu berühren",
-        "Ein Sprung über den Tisch",
-        "Eine Drehung im Handstand"
-      ],
-      "richtig": 1,
-      "erklaerung": "Beim Felgumschwung schwingst du rückwärts um die Stange oder den Holm in den Stütz oder Handstand – der Körper berührt das Gerät dabei nicht."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Was machst du bei einer Kippe (Kippaufschwung)?",
-      "antworten": [
-        "Du bringst die Füße zur Stange und kommst mit einem Hüftstoß in den Stütz",
-        "Du springst vom Gerät ab",
-        "Du hältst einen Handstand",
-        "Du drehst dich um die Längsachse"
+        "Stufenbarren",
+        "Schwebebalken",
+        "Boden",
+        "Sprung"
       ],
       "richtig": 0,
-      "erklaerung": "Aus dem Vorschwung führst du die Füße zur Stange und kommst mit einem kräftigen Hüftstoß in den Stütz – zum Beispiel am Reck in Teil 2 der Pflicht."
+      "erklaerung": "Mustafina war zweimal Olympiasiegerin am Stufenbarren: 2012 in London und 2016 in Rio."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was ist am Pauschenpferd eine „Schere“?",
+      "antworten": [
+        "Ein Abgang mit Salto",
+        "Ein Element, bei dem die gegrätschten Beine über dem Pferd die Seiten wechseln – wie eine Schere",
+        "Ein Griff an den Pauschen mit gekreuzten Händen",
+        "Ein Sprung über das ganze Pferd"
+      ],
+      "richtig": 1,
+      "erklaerung": "Bei der Schere schwingen die gegrätschten Beine vor und zurück und wechseln dabei die Seite. In der Kür der AK 12 sind Schere links und rechts zusammen A+A wert."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Wie hoch ist der Sprungtisch bei den Frauen international?",
+      "antworten": [
+        "1,05 m",
+        "1,15 m",
+        "1,25 m",
+        "1,35 m"
+      ],
+      "richtig": 2,
+      "erklaerung": "Bei den Frauen steht der Sprungtisch auf 1,25 m, bei den Männern auf 1,35 m."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Womit beginnt die Pflichtübung am Turnpilz in der AK 11/12?",
+      "frage": "Wie viel ist an den Ringen in der Pflicht AK 11/12 der Schweizer in den Handstand (Bonusteil 3b) wert?",
       "antworten": [
-        "Mit zwei Kreis-Flanken",
-        "Mit einer K9",
-        "Mit einem Handstand",
-        "Mit vier Thomasflanken"
+        "1,0 Punkte",
+        "2,0 Punkte",
+        "2,5 Punkte",
+        "3,0 Punkte"
       ],
-      "richtig": 3,
-      "erklaerung": "Aus dem Stand vorlings kommen zuerst 4 Spreiz-Kreis-Flanken (Thomasflanken), jede ist 0,5 Punkte wert."
+      "richtig": 2,
+      "erklaerung": "Der Schweizer mit gestreckten Armen ist 2,5 Punkte wert, der normale Drücker (3a) 2,0 Punkte. Den Handstand musst du 2 Sekunden halten."
     }
   ],
   "kampfrichter": {
-    "titel": "Pauschenpferd: Auf das Gerät gefallen",
-    "situation": "Ein Turner der AK 11 turnt am Pauschenpferd seine Kreis-Flanken. Plötzlich verliert er den Schwung und landet im Sitz auf dem Pferd. Er bleibt aber oben, schwingt wieder an und turnt die Übung zu Ende.",
-    "frage": "Wie viel ziehen die Kampfrichter für das Fallen auf das Gerät ab?",
+    "titel": "Sprung: Gibt es eine leichtere Übung?",
+    "situation": "Ein Turner der AK 11 ist beim Handstütz-Überschlag noch unsicher. An einigen anderen Geräten turnt er die erleichterte Übung mit 8,0 Punkten Ausgangswert. Kurz vor dem Wettkampf fragt er, ob er das am Sprung auch machen darf.",
+    "frage": "Was sagt die DTB-Pflicht dazu?",
     "antworten": [
-      "0,3 Punkte",
-      "0,5 Punkte",
-      "1,0 Punkte",
-      "Nichts, weil er oben geblieben ist"
+      "Ja, auch am Sprung gibt es eine erleichterte Übung mit 8,0 Punkten",
+      "Nein, für den Sprung gibt es keine erleichterte Übung",
+      "Ja, aber nur, wenn er nur einen Sprung zeigt",
+      "Ja, wenn der Trainer Hilfestellung gibt"
     ],
-    "richtig": 2,
-    "erklaerung": "Zu den allgemeinen Abzügen der DTB-Pflicht gehört: „Gerät verlassen oder auf das Gerät fallen“ kostet 1,0 Punkte – auch wenn der Turner auf dem Gerät bleibt. Weil die Pferd-Übung nur als halbes Gerät zählt (zusammen mit dem Turnpilz), wirkt sich der Abzug am Ende nur zur Hälfte auf die Gerätenote aus."
+    "richtig": 1,
+    "erklaerung": "Am Sprung zeigst du zwei Sprünge: zuerst den Überschlag über den Tisch, dann den Rondatsprung. Beide zählen halb. Eine erleichterte Übung gibt es am Sprung nicht – an fast allen anderen Geräten schon."
   },
   "lexikon": [
     {
@@ -1356,9 +1372,27 @@
     {
       "begriff": "Zugstemme",
       "erklaerung": "Aus dem Hang an den Ringen ziehst du dich mit Kraft nach oben in den Stütz. Beim Athletik-Test zählt, wie viele du hintereinander schaffst."
+    },
+    {
+      "begriff": "Sportler des Jahres",
+      "erklaerung": "Eine Wahl, bei der Sportjournalisten jedes Jahr die besten Sportlerinnen, Sportler und Mannschaften Deutschlands bestimmen. Die Ehrung gibt es seit 1947."
+    },
+    {
+      "begriff": "Schere",
+      "erklaerung": "Element am Pauschenpferd: Die gegrätschten Beine schwingen über dem Pferd vor und zurück und wechseln dabei die Seite – wie eine Schere."
     }
   ],
   "quizGestellt": [
+    "Varfolomeev Sportlerin des Jahres 2026 Platz zwei",
+    "Aicher Sportlerin des Jahres 2026",
+    "Kevric Sportlerin des Jahres Platz neun",
+    "Sportler des Jahres Gala Baden-Baden 80.",
+    "Schönmaier EM-Gold Sprung 2025",
+    "Verniaiev Barren-Gold 2016 Rio",
+    "Mustafina Stufenbarren-Gold 2012 2016",
+    "Schere Pauschenpferd Bedeutung",
+    "Sprungtisch Frauen 1,25 m",
+    "Ringe Teil 3b Schweizer 2,5 AK 11/12",
     "Ü-Magazin eingestellt",
     "NBL Anmeldung bis 31. Januar",
     "Gutekunst Abschied März 2027",
@@ -1648,19 +1682,10 @@
     "Seitz Stufenbarren Element",
     "Titelendkampf Bedeutung",
     "Kreuzhang Ringe",
-    "Boden 2a Strecksprung 3/8 Drehung AK 11/12",
-    "U16 Troyes sechs Turner",
-    "Turntag Arbeitsgruppe Wettkampfsystem",
-    "Kunst-Turn-Forum Trampolin-Forum Stuttgart",
-    "Raffaeli Leverkusen DTL-Finale RSG",
-    "Junioren-WM 2027 Kairo",
-    "Cassina Reck Gold 2004",
-    "Diamidov Barren",
-    "Bodenfläche 12 x 12 m",
-    "Sprungtisch Männer 1,35 m",
-    "Hochstarten AK 10 54,00 Punkte"
+    "Boden 2a Strecksprung 3/8 Drehung AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Sprung keine erleichterte Übung AK 11/12",
     "Auf das Gerät fallen Pferd 1,0 AK 11/12",
     "Athletik Hangeln Seil 8,0 s 9 Punkte AK 11/12",
     "Athletik Test 5 Vorspreizen Schulterhöhe 8 Punkte AK 11/12",
