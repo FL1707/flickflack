@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-21T05:39:13+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-21",
-  "gruss": "Guten Morgen! Nur noch drei Tage bis Heiligabend. Darja Varfolomeev ist bei der Wahl zur Sportlerin des Jahres wieder ganz vorne gelandet, und auch Helen Kevric ist in den Top Ten. Neue Turnerin der Woche ist Karina Schönmaier – und die Kampfrichter-Ecke führt euch heute an den Sprung.",
-  "quizId": "2026-12-21",
+  "aktualisiert": "2026-12-22T05:39:25+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-22",
+  "gruss": "Guten Morgen! Übermorgen ist Heiligabend – und wir schauen schon ins neue Jahr: Der Turner-Bund hat die Termine für 2027 geplant, und im April wird ein wichtiger Nachwuchs-Wettkampf in Berlin geturnt. Außerdem: Turnen in einer Eishalle, eine Show voller Licht und ein Turn-Quiz für die Ferien.",
+  "quizId": "2026-12-22",
   "zahlDesTages": {
-    "zahl": "126",
-    "text": "So wenige Punkte fehlten Darja Varfolomeev bei der Wahl zur Sportlerin des Jahres 2026 auf den ersten Platz."
+    "zahl": "0,05",
+    "text": "So wenige Punkte fehlten der Schweiz beim Swiss Cup 2026 in Zürich, um ins Finale zu kommen. Das ist ein halber kleiner Fehler!"
   },
   "turnerDerWoche": {
     "name": "Karina Schönmaier",
@@ -79,6 +79,36 @@
   },
   "news": [
     {
+      "id": "2026-12-22-terminplan-2027",
+      "rubrik": "NW",
+      "motiv": "kalender",
+      "datum": "2026-12-22",
+      "titel": "Kalender raus: Das sind die Nachwuchs-Termine 2027",
+      "teaser": "Turn-Talentschul-Pokal in Berlin, Jugendmeisterschaften in Heidelberg, Deutschland-Pokal in Halle: So plant der Turner-Bund das Jahr 2027.",
+      "text": [
+        "Der Deutsche Turner-Bund (DTB) hat einen vorläufigen Terminplan für 2027 im Gerätturnen. Er hat den Stand Dezember 2026. Vorläufig heißt: Es kann sich noch etwas ändern. Wir haben für euch die Termine der Turner herausgesucht.",
+        "Los geht es fast vor der Haustür: Am 3. April ist der Turn-Talentschul-Pokal der Region Ost in Berlin geplant. Die Regionen Süd und Nord turnen in Frankfurt und Heidelberg, dort steht das genaue Datum noch nicht fest.",
+        "Vom 18. bis 20. Juni folgen die Deutschen Jugendmeisterschaften der Turner in Heidelberg. Dort gehört ab der AK 12 auch die Kür dazu. Im Herbst kommt dann der Deutschland-Pokal: Er soll am 30. und 31. Oktober in Halle stattfinden.",
+        "Die Großen turnen ihre Deutschen Meisterschaften bei den Finals vom 29. Juli bis 1. August in Stuttgart. Alle Termine findet ihr auch im Tab „Upcoming“."
+      ],
+      "quelle": "Deutscher Turner-Bund (dtb.de)"
+    },
+    {
+      "id": "2026-12-21-schweiz-jahr-2026",
+      "rubrik": "INT",
+      "motiv": "team",
+      "datum": "2026-12-21",
+      "titel": "Ohne Sturz im WM-Finale: Das starke Turnjahr der Schweiz",
+      "teaser": "Der Schweizer Turnverband blickt auf 2026 zurück – mit einer EM-Medaille, einem WM-Finale ohne Sturz und zwei Aufsteigern im Nationalkader.",
+      "text": [
+        "Zum Jahresende hat der Schweizerische Turnverband auf 2026 zurückgeschaut. Die Männer standen bei der EM in Zagreb zum zweiten Mal hintereinander auf dem Podest. Bei der WM in Rotterdam wurden sie Fünfte.",
+        "Besonders stolz ist der Verband auf eine Sache: Im WM-Finale blieb die Schweiz als einzige Mannschaft ohne Sturz. Damit sicherte sie sich auch direkt den Platz für die WM 2027 in Chengdu. Die Schweizerinnen wurden bei der WM 14. – das war ihr bestes Ergebnis mit der Mannschaft seit 1983.",
+        "Richtig knapp war es im November beim Swiss Cup in Zürich. Dort turnen Frauen und Männer zusammen in einem Team. Die Schweiz hatte in der Vorrunde die meisten Punkte. Im Halbfinale fehlten dann nur 0,05 Punkte für das Finale.",
+        "Auch der Nationalkader für 2027 steht fest. Neu im A-Kader, der höchsten Stufe, sind die Turner Mattia Piffaretti und Dominic Tamsel. Schon dabei sind zum Beispiel Noe Seifert und Florian Langenegger."
+      ],
+      "quelle": "Schweizerischer Turnverband (stv-fsg.ch)"
+    },
+    {
       "id": "2026-12-20-sportlerin-des-jahres",
       "rubrik": "DE",
       "motiv": "medaille",
@@ -94,18 +124,47 @@
       "quelle": "Deutscher Turner-Bund (dtb.de)"
     },
     {
-      "id": "2026-12-18-ue-magazin-ende",
-      "rubrik": "DE",
+      "id": "2026-12-18-podcast-turnquiz",
+      "rubrik": "INT",
       "motiv": "zahlen",
       "datum": "2026-12-18",
-      "titel": "Letzte Ausgabe: Das Ü-Magazin des DTB wird eingestellt",
-      "teaser": "Der Deutsche Turner-Bund hat mitgeteilt, dass sein Ü-Magazin nach vielen Jahren nicht mehr erscheint.",
+      "titel": "26 Fragen für die Ferien: Europas großes Turn-Quiz",
+      "teaser": "Der Europäische Turnverband macht aus seinem Podcast ein Weihnachts-Quiz – sogar ein Weltmeister stellt Fragen.",
       "text": [
-        "Viele Jahre lang hat der Deutsche Turner-Bund (DTB) das Ü-Magazin herausgebracht. Darin standen Fachbeiträge, Wissen und neue Ideen rund um den Sport. Mit der aktuellen Ausgabe ist jetzt Schluss: Das Magazin wird eingestellt.",
-        "Der DTB bedankt sich bei allen Leserinnen und Lesern, die dem Magazin lange treu geblieben sind. Ein besonderer Dank geht an die vielen Autorinnen und Autoren, die mit ihrem Wissen die Hefte gefüllt haben.",
-        "Wer neugierig ist: Die letzte Ausgabe kann man auf der Internetseite des DTB als PDF lesen. Vielleicht kennen ja eure Trainerinnen und Trainer das Heft?"
+        "Ihr mögt unser Tagesquiz? Dann seid ihr nicht allein. Der Europäische Turnverband hat die zehnte Folge seines Podcasts in ein großes Turn-Quiz verwandelt. Es gibt 26 Fragen in fünf Runden.",
+        "In den ersten vier Runden darf man auf Pause drücken und in Ruhe überlegen. Es geht um die Europameisterschaften 2026, um Musik, um Geschichte und noch einmal um das Turnjahr 2026. Die letzte Runde ist eine Blitzrunde: Dann hat man nur fünf Sekunden pro Frage.",
+        "Als Gäste stellen Vasco Peso aus Portugal und Becky Downie aus Großbritannien Fragen. Vasco Peso ist Weltmeister im Tumbling, Becky Downie ist eine erfolgreiche Gerätturnerin. Halbe Punkte gibt es nicht: Eine Antwort ist richtig oder falsch.",
+        "Achtung: Der Podcast ist auf Englisch. Vielleicht könnt ihr ja mit euren Eltern oder Geschwistern ein Team bilden."
       ],
-      "quelle": "Deutscher Turner-Bund (dtb.de)"
+      "quelle": "European Gymnastics"
+    },
+    {
+      "id": "2026-12-18-akro-em-meldungen",
+      "rubrik": "INT",
+      "motiv": "boden",
+      "datum": "2026-12-18",
+      "titel": "412 junge Akrobaten: So groß wird die Akro-EM in Italien",
+      "teaser": "Drei Monate vor dem Start steht fest, wie viele Sportlerinnen und Sportler zur EM der Sportakrobatik nach Pesaro kommen.",
+      "text": [
+        "In der Sportakrobatik turnt man nicht allein, sondern zu zweit, zu dritt oder zu viert. Man baut Pyramiden, wirft sich in die Luft und fängt sich wieder auf. Im März 2027 finden in Pesaro in Italien die Europameisterschaften statt.",
+        "Jetzt hat der Europäische Turnverband die Zahlen veröffentlicht. Zuerst ist vom 18. bis 21. März der Nachwuchs dran. Dafür haben 27 Verbände zusammen 412 Sportlerinnen und Sportler gemeldet. Sie sind zwischen 11 und 18 Jahre alt.",
+        "Vom 24. bis 28. März folgen die Junioren und die Erwachsenen. Hier sind es sogar 468 Aktive aus 25 Verbänden. Zusammen sind das 880 Startplätze – da wird es in der Halle ganz schön voll!"
+      ],
+      "quelle": "European Gymnastics"
+    },
+    {
+      "id": "2026-12-18-teamgym-lissabon",
+      "rubrik": "INT",
+      "motiv": "trampolin",
+      "datum": "2026-12-18",
+      "titel": "TeamGym: Nach dem EM-Trubel wartet Lissabon",
+      "teaser": "608 Aktive waren bei der TeamGym-EM in Finnland dabei. Jetzt steht fest, wo es 2027 weitergeht.",
+      "text": [
+        "Beim TeamGym turnt eine ganze Mannschaft gemeinsam. Es gibt drei Teile: Boden, Tumbling und Trampolin. Besonders in Nordeuropa ist das sehr beliebt.",
+        "Im Oktober fand die EM in Espoo in Finnland statt. 608 Sportlerinnen und Sportler aus 16 Ländern waren dabei, auch aus Deutschland. Espoo war ein besonderer Ort: Dort gab es vor 30 Jahren den allerersten europäischen TeamGym-Wettkampf.",
+        "Nun blickt der Europäische Turnverband nach vorne. Vom 24. bis 27. November 2027 sind in Lissabon in Portugal die Mitteleuropäischen Meisterschaften geplant. Außerdem bekommen die Regeln für Einsteiger einen neuen Namen: „TeamGym Pathway“, auf Deutsch etwa „TeamGym-Weg“. Er hat vier Stufen, damit neue Gruppen Schritt für Schritt besser werden können."
+      ],
+      "quelle": "European Gymnastics"
     },
     {
       "id": "2026-12-18-nbl-fahrplan-2027",
@@ -138,19 +197,19 @@
       "quelle": "European Gymnastics"
     },
     {
-      "id": "2026-12-17-world-gymnastics-generalsekretaer",
-      "rubrik": "INT",
-      "motiv": "team",
+      "id": "2026-12-17-turngala-lumina",
+      "rubrik": "DE",
+      "motiv": "reck",
       "datum": "2026-12-17",
-      "titel": "Neuer Chef fürs Büro: World Gymnastics holt einen Segel-Experten",
-      "teaser": "Der Weltverband des Turnens hat einen neuen Generalsekretär – er fängt im März 2027 an.",
+      "titel": "Leuchtende Seile und ein Reck: Die TurnGala geht auf Tour",
+      "teaser": "Ab dem 28. Dezember reist die Show „LUMINA“ durch zwölf Städte – mit Turnen, Trampolin und Rhythmischer Sportgymnastik.",
       "text": [
-        "World Gymnastics ist der Weltverband des Turnens. Früher hieß er FIG. Er sitzt in Lausanne in der Schweiz und kümmert sich um alle Sparten: Gerätturnen, Rhythmische Sportgymnastik, Trampolin, Parkour und noch einige mehr. Er macht zum Beispiel die Regeln und vergibt die Weltmeisterschaften.",
-        "Der Präsident des Verbands ist Morinari Watanabe aus Japan. Die tägliche Arbeit im Büro leitet aber der Generalsekretär. Diesen Posten bekommt ab dem 8. März 2027 Julien di Biase. Er wurde aus mehr als 185 Bewerberinnen und Bewerbern ausgewählt.",
-        "Spannend: Di Biase kommt nicht aus dem Turnen, sondern aus dem Segeln. Seit 2018 leitet er bei SailGP mit, einer internationalen Segel-Liga mit schnellen Rennbooten. Vorher hat er beim America’s Cup gearbeitet, einer der berühmtesten Segelregatten der Welt. Er segelt auch selbst.",
-        "Er sagt, Turnen sei eine der Sportarten, die auf der ganzen Welt von Millionen Menschen betrieben werden – vom kleinen Verein bis zu Olympia. Darauf will er mit den Turnverbänden aufbauen."
+        "Rund um den Jahreswechsel ist in Baden-Württemberg Showzeit. Die TurnGala startet am 28. Dezember in Villingen-Schwenningen und endet am 9. Januar in Freiburg. Zwölf Städte stehen auf dem Plan, darunter Stuttgart und Ulm.",
+        "Die neue Show heißt „LUMINA“, und Licht spielt darin eine große Rolle. Beim Rope Skipping, dem sportlichen Seilspringen, leuchten die Seile. In der Rhythmischen Sportgymnastik werden LED-Lichter eingesetzt. Auch Reck, Stufenbarren und Trampolin sind dabei.",
+        "Auf der Bühne stehen nicht nur Profis aus aller Welt. In jeder Stadt tritt auch eine Kindergruppe aus der Region auf. Regisseur Marc Klein sagt über die regionalen Gruppen: Sie seien „kein Zusatzprogramm, sondern ein fester Bestandteil der TurnGala“.",
+        "Die erste TurnGala gab es schon 1987. In Berlin könnt ihr am 24. Januar eine andere große Turnshow sehen: das Feuerwerk der Turnkunst."
       ],
-      "quelle": "World Gymnastics"
+      "quelle": "TurnGala (Schwäbischer und Badischer Turnerbund)"
     },
     {
       "id": "2026-12-16-european-club-cup-runde-3",
@@ -168,77 +227,33 @@
       "quelle": "European Gymnastics"
     },
     {
-      "id": "2026-12-16-gutekunst-dtb",
-      "rubrik": "DE",
-      "motiv": "team",
-      "datum": "2026-12-16",
-      "titel": "Abschied im Frühjahr: DTB-Sportdirektor Thomas Gutekunst hört auf",
-      "teaser": "Der Mann, der beim Deutschen Turner-Bund den Leistungssport leitet, beendet seine Arbeit im März 2027 auf eigenen Wunsch.",
-      "text": [
-        "Thomas Gutekunst kam im Juli 2021 als Sportdirektor zum Deutschen Turner-Bund (DTB). Seit 2023 gehört er auch zum Vorstand. Er kümmert sich darum, dass die besten Turnerinnen, Turner, Gymnastinnen und Trampolinturner gute Bedingungen für ihr Training und ihre Wettkämpfe haben.",
-        "Jetzt hat der DTB mitgeteilt: Gutekunst hört im März 2027 auf. Er sagt, er habe sich aus persönlichen Gründen dafür entschieden. Wörtlich sagte er über die Entscheidung: „Sie ist mir nicht leichtgefallen.“",
-        "Bis März macht er seine Arbeit ganz normal weiter. Gemeinsam mit dem Präsidium will er dafür sorgen, dass die Übergabe an eine Nachfolgerin oder einen Nachfolger gut klappt. DTB-Präsident Alfons Hölzl bedankte sich für seinen großen Einsatz."
-      ],
-      "quelle": "Deutscher Turner-Bund (dtb.de)"
-    },
-    {
-      "id": "2026-12-15-kaderliste-2027",
-      "rubrik": "DE",
-      "motiv": "team",
-      "datum": "2026-12-15",
-      "titel": "Wer ist 2027 dabei? Die neue Kaderliste ist da",
-      "teaser": "Der Deutsche Turner-Bund hat festgelegt, wer im kommenden Jahr zu den Bundeskadern gehört – mit ganz viel Rhythmischer Sportgymnastik im Olympiakader.",
-      "text": [
-        "Jedes Jahr im Dezember legt der Deutsche Turner-Bund fest, wer im nächsten Jahr zum Bundeskader gehört. Für 2027 stehen jetzt die Listen im Gerätturnen, in der Rhythmischen Sportgymnastik und im Trampolinturnen fest. 2027 ist ein wichtiges Jahr: Dann beginnt die Jagd nach den Startplätzen für die Olympischen Spiele 2028 in Los Angeles.",
-        "Die höchste Stufe ist der Olympiakader. Dazu gehören diesmal sieben Sportlerinnen. Sechs davon kommen aus der Rhythmischen Sportgymnastik – weil die Gymnastinnen bei der Heim-WM in Frankfurt so stark waren. Angeführt wird die Gruppe von Olympiasiegerin Darja Varfolomeev. Sie hat schon einen Startplatz für Deutschland bei Olympia 2028 erturnt. Dazu kommen fünf Gymnastinnen der Nationalmannschaft Gruppe. Aus dem Gerätturnen ist Helen Kevric dabei, die bei der WM in Rotterdam Silber gewonnen hat.",
-        "Im Perspektivkader der Männer stehen 19 Turner, darunter Nils Dunkel, Timo Eder und Radomyr Stelmakh. Bei den Frauen gehören zum Beispiel Emma Malewski, Pauline Schäfer-Betz und Karina Schönmaier dazu. Im Trampolinturnen sind unter anderem Matthias Schuldt, Adrian Thomson, Fabian Vogel und Aurelia Eislöffel im Perspektivkader.",
-        "Darunter gibt es noch Nachwuchskader und Talentkader für jüngere Sportlerinnen und Sportler. Allein im Gerätturnen männlich sind es zusammen 80 Turner. Auch das Berliner Talent vom Pauschenpferd, über das wir letzte Woche berichtet haben, steht im Nachwuchskader."
-      ],
-      "quelle": "Deutscher Turner-Bund (dtb.de)"
-    },
-    {
-      "id": "2026-12-14-parkour-bundesjugendspiele",
-      "rubrik": "NW",
-      "motiv": "sprung",
-      "datum": "2026-12-14",
-      "titel": "Springen, klettern, balancieren: Parkour soll in die Bundesjugendspiele",
-      "teaser": "Die Deutsche Turnjugend entwickelt einen Parkour-Wettbewerb für die Schule – Lehrkräfte haben ihn jetzt getestet.",
-      "text": [
-        "Bei den Bundesjugendspielen kennst du vielleicht Laufen, Werfen und Springen oder auch Turnen. Bald könnte noch etwas Neues dazukommen: Parkour. Dabei überwindet man Hindernisse mit Sprüngen, Rollen, Klettern und Balancieren – möglichst geschickt und flüssig.",
-        "Die Deutsche Turnjugend arbeitet an einem eigenen Parkour-Wettbewerb für Schulen. Es gibt Bewegungsaufgaben aus sechs Kategorien und dazu Stationskarten, auf denen jede Aufgabe erklärt ist. An Schulen in ganz Deutschland werden sie gerade ausprobiert.",
-        "Ende November trafen sich in Gotha (Thüringen) 59 Teilnehmende, vor allem Lehrkräfte. Sie bauten die Stationen auf, probierten die Aufgaben selbst aus und sprachen über Anleitung, Sicherheit und Bewertung. Es gab Stationen für die Klassen 1 bis 4 und für die Klassen 5 bis 10. Das Material kam sehr gut an – viele wollen es an ihrer Schule weiter testen.",
-        "Jetzt wird alles noch einmal überarbeitet. Anfang 2027 will die Turnjugend mit dem zuständigen Ministerium sprechen, damit Parkour offiziell in die Bundesjugendspiele aufgenommen werden kann."
-      ],
-      "quelle": "Deutscher Turner-Bund (dtb.de)"
-    },
-    {
-      "id": "2026-12-12-bremen-rsg-weihnachtsshow",
-      "rubrik": "RSG",
+      "id": "2026-12-15-kuppelsaal-bewegungshorizonte",
+      "rubrik": "BER",
       "motiv": "rsg",
-      "datum": "2026-12-12",
-      "titel": "Bänder, Bälle und eine Big Band: RSG-Weihnachtsshow in Bremen",
-      "teaser": "Rund 40 Gymnastinnen haben in Bremen eine Show gezeigt – zum ersten Mal seit vier Jahren.",
+      "datum": "2026-12-15",
+      "titel": "Shows im Kuppelsaal: „Bewegungshorizonte“ ziehen um",
+      "teaser": "Am 20. Februar zeigen Berliner und Brandenburger Vereine ihre Shows dort, wo sonst RSG-Gymnastinnen trainieren.",
       "text": [
-        "In der Rhythmischen Sportgymnastik geht es meistens um Noten und Wettkämpfe. Beim Bundesstützpunkt in Bremen ging es zum Jahresende aber einmal nur um Spaß: Am 12. Dezember gab es dort eine Weihnachtsshow – zum ersten Mal seit vier Jahren.",
-        "Rund 40 Gymnastinnen aus fünf Bremer Vereinen waren dabei: Bremen 1860, TV Eiche Horn, Blumenthaler TV, TSV Lesum-Burgdamm und OSC Bremerhaven. Sie zeigten verschiedene Showprogramme mit ihren Handgeräten und durften auch schauspielern.",
-        "Das Besondere: Die Musik kam nicht vom Band, sondern live. Die Big Band der Musikschule Bremen spielte zu den Übungen.",
-        "Bei der Show wurden zwei Gymnastinnen geehrt, die 2027 zum Bundeskader gehören, und die Bremer Juniorengruppe. Sie hatte Ende November die Qualifikation für die Junioren-EM und -WM 2027 nur knapp verpasst. Wer die Show sehen will: Radio Weser TV zeigt am 8. Januar 2027 um 18 Uhr eine 45-minütige Sendung darüber."
+        "Der Kuppelsaal im Berliner Olympiapark ist eine besondere Halle. Normalerweise trainieren hier die Gymnastinnen des Berliner Bundesstützpunktes. Am 20. Februar 2027 wird der Saal zur Showbühne.",
+        "Dann kommen die „Bewegungshorizonte“ zum ersten Mal an diesen Ort. Vorführgruppen aus Vereinen des BTFB und des Märkischen Turnerbundes zeigen dort, was sie geübt haben. Gleich dazu gehört das Landesfinale der „Tuju-Stars“, einem Show-Wettbewerb der Turnerjugend.",
+        "Praktisch ist die Sporthalle direkt nebenan. Dort haben alle Gruppen genug Platz, um sich aufzuwärmen und vorzubereiten. Showgruppen aus den Vereinen können sich schon anmelden. Hat euer Verein auch eine?"
       ],
-      "quelle": "Bremer Turnverband"
+      "quelle": "Berliner Turn- und Freizeitsport-Bund (btfb.de)"
     },
     {
-      "id": "2026-12-11-turner-des-jahres-wahl",
-      "rubrik": "DE",
-      "motiv": "medaille",
-      "datum": "2026-12-11",
-      "titel": "Wer wird Turnerin und Turner des Jahres 2026?",
-      "teaser": "Zwölf Sportlerinnen und Sportler aus dem Turn-Team Deutschland stehen zur Wahl – und auch Fans dürfen abstimmen.",
+      "id": "2026-12-13-eishalle-weinfelden",
+      "rubrik": "NW",
+      "motiv": "ringe",
+      "datum": "2026-12-13",
+      "titel": "Turnen auf dem Eis? 3.000 Jugendliche in der Schweiz",
+      "teaser": "Bei den Schweizer Meisterschaften im Vereinsturnen wurde aus einer Eishalle eine Turnhalle.",
       "text": [
-        "Der Deutsche Turner-Bund (DTB) sucht wieder die Turnerin und den Turner des Jahres. Eine Fachjury hat dafür zwölf Athletinnen und Athleten ausgewählt. Sie kommen aus dem Gerätturnen, der Rhythmischen Sportgymnastik und dem Trampolinturnen und sind 2026 durch tolle Erfolge oder große Fortschritte aufgefallen.",
-        "Bei den Frauen sind Helen Kevric, Lea Quaas, Pauline Schäfer-Betz, Karina Schönmaier, Silja Stöhr und Darja Varfolomeev nominiert. Bei den Männern stehen Timo Eder, Artur Sahakyan, Matthias Schuldt, Radomyr Stelmakh, Adrian Thomson und Fabian Vogel zur Wahl.",
-        "Abgestimmt wird in zwei Gruppen: Turnjournalistinnen und -journalisten auf der einen Seite, Turnfans auf der anderen. Beide Ergebnisse zählen genau gleich viel – halb und halb. Wer am Ende den höchsten Anteil der Stimmen hat, gewinnt und wird bei einer Feier ausgezeichnet."
+        "So eine Turnhalle hat nicht jeder: In Weinfelden in der Schweiz wurde am 12. und 13. Dezember in einer Eishalle geturnt. Natürlich nicht direkt auf dem Eis! Extra dafür wurde eine Abdeckung geholt und über die Eisfläche gelegt.",
+        "Rund 3.000 Jugendliche kamen zu den Schweizer Jugend-Meisterschaften im Vereinsturnen. Dabei turnt nicht jeder für sich, sondern der ganze Verein zeigt gemeinsam eine Übung. Es gibt zum Beispiel Wettkämpfe am Boden, am Sprung, am Reck und an den Schaukelringen.",
+        "Die beste Note, die der Verband in seinem Bericht nennt, gab es am Sprung: 9,60 für den TV Mels. Am Boden siegte der STV Balgach mit 9,50, an den Schaukelringen der TV Wettingen mit 9,41.",
+        "Damit alles klappt, halfen rund 300 Freiwillige mit. Zusammen arbeiteten sie mehr als 3.200 Stunden."
       ],
-      "quelle": "Deutscher Turner-Bund"
+      "quelle": "Schweizerischer Turnverband (stv-fsg.ch)"
     }
   ],
   "wettkaempfe": [
@@ -657,6 +672,15 @@
   },
   "termine": [
     {
+      "name": "TurnGala „LUMINA“ – Tournee",
+      "ort": "Zwölf Städte in Baden-Württemberg",
+      "von": "2026-12-28",
+      "bis": "2027-01-09",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Turn- und Akrobatik-Show ohne Wertung. Start in Villingen-Schwenningen, Ende in Freiburg."
+    },
+    {
       "name": "European Club Cup Turner – Viertelfinale (online)",
       "von": "2027-01-11",
       "bis": "2027-01-17",
@@ -723,6 +747,15 @@
       "info": "Laut Terminkalender des DTB. Am 7. März folgt der Deutschland-Pokal im Tumbling und Doppel-Mini-Trampolin."
     },
     {
+      "name": "Weltcup an den Geräten in Baku",
+      "ort": "Baku (Aserbaidschan)",
+      "von": "2027-03-11",
+      "bis": "2027-03-14",
+      "ebene": "international",
+      "sparte": "Turnen",
+      "info": "Laut Wettkampfkalender des Weltturnverbands. Weitere Weltcups: Antalya (25.–28. März), Kairo (2.–5. April), Osijek (8.–11. April) und Doha (14.–17. April)."
+    },
+    {
       "name": "Europameisterschaften Sportakrobatik",
       "ort": "Pesaro (Italien), Vitrifrigo Arena",
       "von": "2027-03-18",
@@ -737,6 +770,14 @@
       "ebene": "national",
       "sparte": "Turnen",
       "info": "Laut Deutscher Turnliga: Aufsteiger Exquisa Oberbayern turnt zum Auftakt beim TuS Vinnhorst. Die 2. und 3. Bundesliga starten erst im September."
+    },
+    {
+      "name": "Turn-Talentschul-Pokal Region Ost (Turner)",
+      "ort": "Berlin",
+      "von": "2027-04-03",
+      "ebene": "berlin",
+      "sparte": "Turnen",
+      "info": "Laut vorläufigem Terminplan des DTB (Stand Dezember 2026). Die Regionen Süd und Nord turnen in Frankfurt und Heidelberg, Datum noch offen."
     },
     {
       "name": "It’s Showtime, Tuju-Stars und Rendezvous der Besten (Landesfinale)",
@@ -772,6 +813,15 @@
       "info": "Laut Wettkampfkalender des Europäischen Turnverbands. Das genaue Ende steht dort noch nicht."
     },
     {
+      "name": "Deutschland-Cup Gerätturnen",
+      "ort": "Markkleeberg",
+      "von": "2027-06-12",
+      "bis": "2027-06-13",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Laut vorläufigem Terminplan des DTB (Stand Dezember 2026)."
+    },
+    {
       "name": "Europaspiele 2027",
       "ort": "Istanbul (Türkei)",
       "von": "2027-06-15",
@@ -779,6 +829,33 @@
       "ebene": "international",
       "sparte": "Turnen",
       "info": "Laut Europäischem Turnverband (vorläufiger Plan): Gerätturnen 15.–20. Juni, Trampolin, Tumbling und Doppel-Mini 22.–23. Juni, RSG und Akrobatik 25.–27. Juni. Parkour ist zum ersten Mal dabei."
+    },
+    {
+      "name": "Deutsche Jugendmeisterschaften Turner",
+      "ort": "Heidelberg",
+      "von": "2027-06-18",
+      "bis": "2027-06-20",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Laut vorläufigem Terminplan des DTB (Stand Dezember 2026)."
+    },
+    {
+      "name": "Junioren-Weltmeisterschaften Rhythmische Sportgymnastik",
+      "ort": "Cluj-Napoca (Rumänien)",
+      "von": "2027-06-23",
+      "bis": "2027-06-27",
+      "ebene": "international",
+      "sparte": "RSG",
+      "info": "Laut Wettkampfkalender des Weltturnverbands."
+    },
+    {
+      "name": "Deutsche Jugendmeisterschaften Turnerinnen",
+      "ort": "Frankfurt",
+      "von": "2027-06-26",
+      "bis": "2027-06-27",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Laut vorläufigem Terminplan des DTB (Stand Dezember 2026)."
     },
     {
       "name": "Welt-Gymnaestrada",
@@ -827,6 +904,15 @@
       "highlight": true
     },
     {
+      "name": "Trampolin-Weltcup in Cottbus",
+      "ort": "Cottbus",
+      "von": "2027-10-08",
+      "bis": "2027-10-10",
+      "ebene": "international",
+      "sparte": "Trampolin",
+      "info": "Laut Wettkampfkalender des Weltturnverbands. Weltcup im Trampolinturnen und Tumbling."
+    },
+    {
       "name": "Junioren-Weltmeisterschaften Gerätturnen",
       "ort": "Kairo (Ägypten)",
       "von": "2027-10-26",
@@ -836,6 +922,15 @@
       "info": "Laut Wettkampfkalender des Weltturnverbands."
     },
     {
+      "name": "Deutschland-Pokal Turner",
+      "ort": "Halle",
+      "von": "2027-10-30",
+      "bis": "2027-10-31",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Laut vorläufigem Terminplan des DTB (Stand Dezember 2026)."
+    },
+    {
       "name": "Weltmeisterschaften Trampolinturnen",
       "ort": "Sofia (Bulgarien)",
       "von": "2027-11-10",
@@ -843,6 +938,15 @@
       "ebene": "international",
       "sparte": "Trampolin",
       "info": "Laut Wettkampfkalender des Weltturnverbands. Danach folgen dort die Wettkämpfe der Altersklassen (World Age Group Competitions)."
+    },
+    {
+      "name": "Mitteleuropäische TeamGym-Meisterschaften",
+      "ort": "Lissabon (Portugal)",
+      "von": "2027-11-24",
+      "bis": "2027-11-27",
+      "ebene": "international",
+      "sparte": "Turnen",
+      "info": "Laut Europäischem Turnverband. Mannschaften turnen an Boden, Tumbling und Trampolin."
     },
     {
       "name": "DTL-Finale 2027 mit Finale der Nachwuchsbundesliga",
@@ -855,138 +959,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "DE",
-      "frage": "Welchen Platz belegte Darja Varfolomeev bei der Wahl zur Sportlerin des Jahres 2026?",
+      "rubrik": "NW",
+      "frage": "Wo soll am 3. April 2027 der Turn-Talentschul-Pokal der Region Ost stattfinden?",
       "antworten": [
-        "Platz eins",
-        "Platz zwei",
-        "Platz drei",
-        "Platz neun"
-      ],
-      "richtig": 1,
-      "erklaerung": "Sie wurde mit 1.892 Punkten Zweite – zum vierten Mal in Folge war sie unter den besten zwei."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Wer wurde Sportlerin des Jahres 2026?",
-      "antworten": [
-        "Julia Taubitz (Rennrodeln)",
-        "Gesa Krause (Leichtathletik)",
-        "Emma Aicher (Ski alpin)",
-        "Laura Nolte (Bob)"
-      ],
-      "richtig": 2,
-      "erklaerung": "Die Skirennläuferin Emma Aicher gewann mit 2.018 Punkten."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Welche Turnerin schaffte es bei der Wahl zur Sportlerin des Jahres 2026 ebenfalls unter die besten zehn?",
-      "antworten": [
-        "Helen Kevric",
-        "Karina Schönmaier",
-        "Pauline Schäfer-Betz",
-        "Sarah Voss"
-      ],
-      "richtig": 0,
-      "erklaerung": "Helen Kevric wurde Neunte. Sie war 2026 Europameisterin am Stufenbarren und holte WM-Silber."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "In welcher Stadt fand die Gala zur Wahl der Sportler des Jahres statt?",
-      "antworten": [
-        "Berlin",
-        "Baden-Baden",
-        "Frankfurt am Main",
-        "Stuttgart"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die Gala ist seit vielen Jahren im Kurhaus von Baden-Baden. 2026 wurde die Wahl zum 80. Mal veranstaltet."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "An welchem Gerät wurde Karina Schönmaier 2025 Europameisterin?",
-      "antworten": [
-        "Am Schwebebalken",
-        "Am Stufenbarren",
-        "Am Sprung",
-        "Am Boden"
-      ],
-      "richtig": 2,
-      "erklaerung": "Sie gewann 2025 das Sprungfinale mit 13,983 Punkten – und dazu Gold im Mixed mit Timo Eder."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "An welchem Gerät wurde Oleg Verniaiev aus der Ukraine 2016 in Rio Olympiasieger?",
-      "antworten": [
-        "Reck",
-        "Ringe",
-        "Pauschenpferd",
-        "Barren"
+        "Cottbus",
+        "Dresden",
+        "Leipzig",
+        "Berlin"
       ],
       "richtig": 3,
-      "erklaerung": "Verniaiev gewann 2016 Gold am Barren. Im Mehrkampf holte er Silber."
+      "erklaerung": "Laut vorläufigem Terminplan des DTB wird in Berlin geturnt."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "In welcher Stadt sind die Deutschen Jugendmeisterschaften der Turner 2027 geplant?",
+      "antworten": [
+        "Heidelberg",
+        "Halle",
+        "Stuttgart",
+        "Dortmund"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sie sollen vom 18. bis 20. Juni 2027 in Heidelberg stattfinden."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Was gelang der Schweiz im Mannschaftsfinale der WM 2026 als einziger Nation?",
+      "antworten": [
+        "Sie gewann alle sechs Geräte",
+        "Sie blieb ohne Sturz",
+        "Sie turnte ohne Magnesia",
+        "Sie bekam eine 10,0"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Schweizer Turner blieben ohne Sturz und wurden Fünfte."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "In was für einer Halle turnten im Dezember rund 3.000 Schweizer Jugendliche?",
+      "antworten": [
+        "In einer Schwimmhalle",
+        "In einer Flugzeughalle",
+        "In einer Eishalle",
+        "In einer Reithalle"
+      ],
+      "richtig": 2,
+      "erklaerung": "In Weinfelden wurde die Eisfläche abgedeckt und die Eishalle zur Turnarena umgebaut."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Was leuchtet bei der TurnGala „LUMINA“ beim Rope Skipping?",
+      "antworten": [
+        "Die Schuhe",
+        "Die Seile",
+        "Die Matten",
+        "Die Trampoline"
+      ],
+      "richtig": 1,
+      "erklaerung": "Beim sportlichen Seilspringen werden leuchtende Seile benutzt."
     },
     {
       "rubrik": "Geschichte",
-      "frage": "An welchem Gerät gewann die Russin Aliya Mustafina 2012 und 2016 olympisches Gold?",
+      "frage": "An welchen zwei Geräten gewann Carlos Yulo von den Philippinen 2024 in Paris olympisches Gold?",
       "antworten": [
-        "Stufenbarren",
-        "Schwebebalken",
-        "Boden",
-        "Sprung"
+        "Reck und Barren",
+        "Ringe und Pauschenpferd",
+        "Sprung und Reck",
+        "Boden und Sprung"
+      ],
+      "richtig": 3,
+      "erklaerung": "Yulo gewann innerhalb von zwei Tagen Gold am Boden und am Sprung."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Wer wurde 2024 in Paris Olympiasieger im Mehrkampf der Männer?",
+      "antworten": [
+        "Shinnosuke Oka",
+        "Zhang Boheng",
+        "Daiki Hashimoto",
+        "Kōhei Uchimura"
       ],
       "richtig": 0,
-      "erklaerung": "Mustafina war zweimal Olympiasiegerin am Stufenbarren: 2012 in London und 2016 in Rio."
+      "erklaerung": "Der Japaner Shinnosuke Oka gewann den Mehrkampf und wurde auch am Reck Olympiasieger."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Was ist am Pauschenpferd eine „Schere“?",
+      "frage": "Was ist eine „Sprungrolle“?",
       "antworten": [
-        "Ein Abgang mit Salto",
-        "Ein Element, bei dem die gegrätschten Beine über dem Pferd die Seiten wechseln – wie eine Schere",
-        "Ein Griff an den Pauschen mit gekreuzten Händen",
-        "Ein Sprung über das ganze Pferd"
-      ],
-      "richtig": 1,
-      "erklaerung": "Bei der Schere schwingen die gegrätschten Beine vor und zurück und wechseln dabei die Seite. In der Kür der AK 12 sind Schere links und rechts zusammen A+A wert."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Wie hoch ist der Sprungtisch bei den Frauen international?",
-      "antworten": [
-        "1,05 m",
-        "1,15 m",
-        "1,25 m",
-        "1,35 m"
+        "Eine Rolle rückwärts in den Handstand",
+        "Ein Salto mit Schraube",
+        "Eine Rolle vorwärts mit Absprung und kurzer Flugphase",
+        "Eine Rolle auf dem Barren"
       ],
       "richtig": 2,
-      "erklaerung": "Bei den Frauen steht der Sprungtisch auf 1,25 m, bei den Männern auf 1,35 m."
+      "erklaerung": "Du springst ab, fliegst kurz und rollst dann vorwärts ab. Am Boden kommt sie in deiner Pflicht vor."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was ist an den Ringen ein „Drücker“?",
+      "antworten": [
+        "Heben in den Handstand mit gebeugten Armen und gebeugter Hüfte",
+        "Ein Abgang mit Salto",
+        "Ein Schwung im Hang",
+        "Das Festhalten der Ringe durch den Trainer"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Drücker ist ein Kraftelement. Mit gestreckten Armen und gegrätschten Beinen heißt das Element Schweizer."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Wie viel ist an den Ringen in der Pflicht AK 11/12 der Schweizer in den Handstand (Bonusteil 3b) wert?",
+      "frage": "Barren, AK 11/12, Teil 5: Du senkst dich aus dem Handstand in den Grätschwinkelstütz. Wie viel ist das wert?",
       "antworten": [
+        "0,3 Punkte",
+        "0,5 Punkte",
         "1,0 Punkte",
-        "2,0 Punkte",
-        "2,5 Punkte",
-        "3,0 Punkte"
+        "1,5 Punkte"
       ],
       "richtig": 2,
-      "erklaerung": "Der Schweizer mit gestreckten Armen ist 2,5 Punkte wert, der normale Drücker (3a) 2,0 Punkte. Den Handstand musst du 2 Sekunden halten."
+      "erklaerung": "Das Senken in den Grätschwinkelstütz ist 1,0 Punkte wert. Den Grätschwinkelstütz musst du 2 Sekunden halten."
     }
   ],
   "kampfrichter": {
-    "titel": "Sprung: Gibt es eine leichtere Übung?",
-    "situation": "Ein Turner der AK 11 ist beim Handstütz-Überschlag noch unsicher. An einigen anderen Geräten turnt er die erleichterte Übung mit 8,0 Punkten Ausgangswert. Kurz vor dem Wettkampf fragt er, ob er das am Sprung auch machen darf.",
-    "frage": "Was sagt die DTB-Pflicht dazu?",
+    "titel": "Barren: Rechne die Endnote aus!",
+    "situation": "Ein Turner der AK 11 zeigt am Barren die Normalübung. Bei einem der beiden Bonusteile wählt er die schwierigere Variante und turnt sie ohne großen Fehler. In der ganzen Übung ziehen die Kampfrichter zusammen 1,6 Punkte ab. Nach dem Abgang steht er sicher: Füße geschlossen, Oberkörper aufrecht.",
+    "frage": "Welche Endnote bekommt er?",
     "antworten": [
-      "Ja, auch am Sprung gibt es eine erleichterte Übung mit 8,0 Punkten",
-      "Nein, für den Sprung gibt es keine erleichterte Übung",
-      "Ja, aber nur, wenn er nur einen Sprung zeigt",
-      "Ja, wenn der Trainer Hilfestellung gibt"
+      "8,4",
+      "8,6",
+      "8,9",
+      "9,1"
     ],
-    "richtig": 1,
-    "erklaerung": "Am Sprung zeigst du zwei Sprünge: zuerst den Überschlag über den Tisch, dann den Rondatsprung. Beide zählen halb. Eine erleichterte Übung gibt es am Sprung nicht – an fast allen anderen Geräten schon."
+    "richtig": 3,
+    "erklaerung": "Die Normalübung ist 10,0 Punkte wert. Das Bonusteil bringt 0,5 dazu, also 10,5. Davon gehen 1,6 ab: 8,9. Für den sicheren Stand gibt es noch 0,2 Bonus – das macht 9,1."
   },
   "lexikon": [
     {
@@ -1380,9 +1484,35 @@
     {
       "begriff": "Schere",
       "erklaerung": "Element am Pauschenpferd: Die gegrätschten Beine schwingen über dem Pferd vor und zurück und wechseln dabei die Seite – wie eine Schere."
+    },
+    {
+      "begriff": "TeamGym",
+      "erklaerung": "Turnen als Mannschaft: Die ganze Gruppe zeigt Übungen am Boden, beim Tumbling und am Trampolin."
+    },
+    {
+      "begriff": "Rope Skipping",
+      "erklaerung": "Sportliches Seilspringen mit Tricks, schnellen Sprüngen und Akrobatik – allein oder in der Gruppe."
+    },
+    {
+      "begriff": "Vereinsturnen",
+      "erklaerung": "In der Schweiz sehr beliebt: Ein ganzer Verein turnt gemeinsam eine Übung und bekommt eine Note zusammen."
+    },
+    {
+      "begriff": "Turn-Talentschul-Pokal",
+      "erklaerung": "Wettkampf der Turn-Talentschulen. Das sind Schulen und Vereine, die junge Talente im Turnen besonders fördern."
     }
   ],
   "quizGestellt": [
+    "TTS-Pokal Region Ost 3. April Berlin",
+    "DJM Turner 2027 Heidelberg",
+    "Schweiz WM-Finale 2026 ohne Sturz",
+    "Weinfelden Eishalle Vereinsturnen",
+    "TurnGala LUMINA leuchtende Seile",
+    "Yulo Boden Sprung Gold 2024 Paris",
+    "Oka Olympia-Mehrkampf 2024 Paris",
+    "Sprungrolle Bedeutung",
+    "Drücker Bedeutung",
+    "Barren Teil 5 Grätschwinkelstütz 1,0 AK 11/12",
     "Varfolomeev Sportlerin des Jahres 2026 Platz zwei",
     "Aicher Sportlerin des Jahres 2026",
     "Kevric Sportlerin des Jahres Platz neun",
@@ -1672,19 +1802,10 @@
     "Kanajewa fünf WM-Titel RSG",
     "RSG Einzelübung 75 bis 90 s",
     "Abgang Bedeutung",
-    "Sprung Überschlag 2. Flugphase 7,0 AK 11/12",
-    "Saar Straubenhardt 26:45",
-    "Koblenz viertes Finalticket",
-    "Titelendkampf Straubenhardt Cottbus",
-    "2. BL Süd Meister Oberbayern",
-    "Online Club Cup Bewertung per Video",
-    "Biles 30 WM-Medaillen",
-    "Seitz Stufenbarren Element",
-    "Titelendkampf Bedeutung",
-    "Kreuzhang Ringe",
-    "Boden 2a Strecksprung 3/8 Drehung AK 11/12"
+    "Sprung Überschlag 2. Flugphase 7,0 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Barren Endnote rechnen ein Bonusteil plus Standbonus 9,1 AK 11/12",
     "Sprung keine erleichterte Übung AK 11/12",
     "Auf das Gerät fallen Pferd 1,0 AK 11/12",
     "Athletik Hangeln Seil 8,0 s 9 Punkte AK 11/12",
