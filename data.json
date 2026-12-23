@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-22T05:39:25+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-22",
-  "gruss": "Guten Morgen! Übermorgen ist Heiligabend – und wir schauen schon ins neue Jahr: Der Turner-Bund hat die Termine für 2027 geplant, und im April wird ein wichtiger Nachwuchs-Wettkampf in Berlin geturnt. Außerdem: Turnen in einer Eishalle, eine Show voller Licht und ein Turn-Quiz für die Ferien.",
-  "quizId": "2026-12-22",
+  "aktualisiert": "2026-12-23T05:39:16+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-23",
+  "gruss": "Guten Morgen! Morgen ist Heiligabend, und für Turnfans gibt es schon heute eine kleine Bescherung: 25 Nationen kommen im März zum DTB Pokal nach Stuttgart – und Kinder können dort mit den Stars in die Halle einlaufen. Außerdem besuchen wir eine besondere Turnschule in Usbekistan.",
+  "quizId": "2026-12-23",
   "zahlDesTages": {
-    "zahl": "0,05",
-    "text": "So wenige Punkte fehlten der Schweiz beim Swiss Cup 2026 in Zürich, um ins Finale zu kommen. Das ist ein halber kleiner Fehler!"
+    "zahl": "24",
+    "text": "So viele neue Plätze gibt es jedes Jahr an der Turnschule von Oksana Chusovitina in Taschkent. Bis zu 600 Kinder bewerben sich darum!"
   },
   "turnerDerWoche": {
     "name": "Karina Schönmaier",
@@ -79,6 +79,78 @@
   },
   "news": [
     {
+      "id": "2026-12-21-dtb-pokal-25-nationen",
+      "rubrik": "INT",
+      "motiv": "team",
+      "datum": "2026-12-21",
+      "titel": "25 Nationen: Der DTB Pokal wird richtig international",
+      "teaser": "Im März treffen sich Turnteams aus der ganzen Welt in Stuttgart – auch die USA, Japan und China haben sich angemeldet.",
+      "text": [
+        "Das Teilnehmerfeld für den DTB Pokal in Stuttgart steht fest. Vom 11. bis 14. März 2027 kommen Turnerinnen und Turner aus 25 Nationen in die Porsche-Arena. Es ist schon die 42. Ausgabe.",
+        "Neben Deutschland sind zum Beispiel die USA, Japan, China, Großbritannien, Italien und Brasilien dabei. Auch Australien, Indien, Kasachstan und Mexiko reisen an. Für manche Teams ist das ein ganz schön langer Weg!",
+        "Los geht es laut Ticketverkauf am Donnerstagabend mit dem Mannschaftswettkampf der Männer. Am Freitagabend folgen die Frauen. Am Samstag steht der Mixed Cup an, und am Sonntag werden die Gerätefinals geturnt.",
+        "Welche Turnerinnen und Turner die Länder schicken, ist noch nicht bekannt. Die Namen kommen später."
+      ],
+      "quelle": "Schwäbischer Turnerbund (stb.de), Easy Ticket Service"
+    },
+    {
+      "id": "2026-12-10-kids-eskorte-stuttgart",
+      "rubrik": "NW",
+      "motiv": "medaille",
+      "datum": "2026-12-10",
+      "titel": "Hand in Hand mit den Turnstars: Kinder für Stuttgart gesucht",
+      "teaser": "Wer zwischen sechs und zwölf Jahre alt ist, kann sich als Einlaufkind für den DTB Pokal bewerben.",
+      "text": [
+        "Beim Fußball kennt man das: Kinder laufen zusammen mit den Profis ins Stadion ein. Beim DTB Pokal in Stuttgart gibt es das auch beim Turnen. Dort heißt die Gruppe „Kids Eskorte“.",
+        "Mitmachen können Kinder von sechs bis zwölf Jahren. Wer ausgewählt wird, läuft im März Hand in Hand mit den Turnstars in die Porsche-Arena ein. Dazu gibt es ein T-Shirt und je eine Eintrittskarte für das Kind und eine Begleitperson.",
+        "Bewerben kann man sich bis zum 24. Januar 2027 beim Schwäbischen Turnerbund. Fragt am besten eure Eltern, ob sie euch dabei helfen und ob die Reise nach Stuttgart passt."
+      ],
+      "quelle": "Schwäbischer Turnerbund (stb.de)"
+    },
+    {
+      "id": "2026-12-22-quaas-podcast",
+      "rubrik": "DE",
+      "motiv": "balken",
+      "datum": "2026-12-22",
+      "titel": "Als Kind oft hinten, heute im Nationalteam: Lea Quaas erzählt",
+      "teaser": "Die beste deutsche Mehrkämpferin der WM 2026 spricht im Podcast über Nervosität, ihren Weg und ihr großes Ziel.",
+      "text": [
+        "Lea Quaas aus Chemnitz war bei der WM 2026 in Rotterdam die beste deutsche Mehrkämpferin. Das Mehrkampffinale verpasste sie nur um einen einzigen Platz. Jetzt ist sie zu Gast in „Von Staub zu Gold“, dem Podcast des Deutschen Turner-Bundes.",
+        "Dort erzählt sie, dass sie eher zufällig zum Turnen kam: über die Breitensportgruppe ihres Onkels. Als Kind landete sie oft hinten. Heute findet sie, dass ihr das am Ende sogar geholfen hat.",
+        "Ihr bisher größter Erfolg war die Silbermedaille mit der Mannschaft bei der Heim-EM 2025 in Leipzig. Im Podcast geht es auch darum, wie man lernt, mit Nervosität umzugehen – das kennen bestimmt viele von euch vor einem Wettkampf.",
+        "Für 2027 hat sie ein klares Ziel: Sie möchte sich mit dem deutschen Team für die Olympischen Spiele qualifizieren."
+      ],
+      "quelle": "Deutscher Turner-Bund (dtb.de)"
+    },
+    {
+      "id": "2026-12-22-vereinswechsel-regel",
+      "rubrik": "DE",
+      "motiv": "kalender",
+      "datum": "2026-12-22",
+      "titel": "Neue Regel: Vereinswechsel zum 1. Januar ohne Sperre",
+      "teaser": "Wer den Turnverein wechselt, musste bisher oft drei Monate warten. Jetzt gibt es eine Ausnahme.",
+      "text": [
+        "Wer bei Wettkämpfen für einen Verein turnen will, braucht ein Startrecht. Bei einem Wechsel in einen anderen Verein gab es bisher oft eine Sperre von drei Monaten. So lange durfte man im Einzel nicht für den neuen Verein starten.",
+        "Der Deutsche Turner-Bund hat das nun geändert. Wer das Einzelstartrecht für den neuen Verein zum 1. Januar beantragt, wird nicht gesperrt. Das klappt aber nur, wenn der alte Verein das Startrecht für das neue Jahr noch nicht verlängert hat.",
+        "Für Mannschaften gilt die neue Regel nicht. Schon länger gibt es andere Ausnahmen, zum Beispiel wenn jemand gleichzeitig umzieht. Beschlossen wurde die Änderung beim Deutschen Turntag im November."
+      ],
+      "quelle": "Deutscher Turner-Bund (dtb.de)"
+    },
+    {
+      "id": "2026-12-22-btfb-podcast-rueckblick",
+      "rubrik": "BER",
+      "motiv": "rsg",
+      "datum": "2026-12-22",
+      "titel": "Berlin blickt zurück: Ein Podcast über das Turnjahr 2026",
+      "teaser": "In der 17. Folge von „Der Sinn der Übung“ geht es um Berliner Erfolge und um das, was 2027 kommt.",
+      "text": [
+        "Der Berliner Turn- und Freizeitsport-Bund (BTFB) hat einen eigenen Podcast. Er heißt „Der Sinn der Übung“. In der neuen Folge schauen Sonja Schmeisser und Claudio Preil auf das Jahr 2026 zurück.",
+        "Ein großes Thema sind die Erfolge der Rhythmischen Sportgymnastik. Das Team Berlin holte zum Beispiel im November Bronze beim Finale der RSG-Bundesliga. Es geht auch um die vielen Menschen, die in den Vereinen ehrenamtlich helfen.",
+        "Danach blicken die beiden nach vorne: auf neue Ideen für den Schulsport und auf sportliche Höhepunkte im Jahr 2027. Was in Berlin schon geplant ist, findet ihr im Tab „Upcoming“ – zum Beispiel das Berlin Team Masters im Februar."
+      ],
+      "quelle": "Berliner Turn- und Freizeitsport-Bund (btfb.de)"
+    },
+    {
       "id": "2026-12-22-terminplan-2027",
       "rubrik": "NW",
       "motiv": "kalender",
@@ -109,6 +181,21 @@
       "quelle": "Schweizerischer Turnverband (stv-fsg.ch)"
     },
     {
+      "id": "2026-12-20-chusovitina-turnschule",
+      "rubrik": "INT",
+      "motiv": "sprung",
+      "datum": "2026-12-20",
+      "titel": "Mit 51 Jahren am Gerät: Chusovitina und ihre Turnschule",
+      "teaser": "Oksana Chusovitina leitet in Usbekistan eine Schule für 151 Turnkinder – und trainiert selbst für ihre neunten Olympischen Spiele.",
+      "text": [
+        "Oksana Chusovitina war schon bei acht Olympischen Spielen dabei. So oft hat das keine andere Turnerin geschafft. Sie ist 51 Jahre alt und will 2028 in Los Angeles noch einmal starten. Das Magazin International Gymnast hat sie jetzt in Taschkent besucht, der Hauptstadt von Usbekistan.",
+        "Dort leitet sie eine Turnschule, die ihren Namen trägt. 151 Kinder und Jugendliche lernen, trainieren, essen und schlafen dort. Es gibt Gerätturnen für Jungen und Mädchen und Rhythmische Sportgymnastik. Wer aufgenommen wird, muss nichts bezahlen.",
+        "Morgens trainiert Chusovitina selbst, neben den Kindern. Nachmittags arbeitet sie für die Schule und hilft beim Training. Die Freude der Kinder gebe ihr viel Energie, erzählt sie.",
+        "Auch in Deutschland kennt man sie gut: Einige Jahre startete sie für das deutsche Team und gewann 2008 in Peking Olympia-Silber am Sprung."
+      ],
+      "quelle": "International Gymnast (intlgymnast.com), en.wikipedia.org"
+    },
+    {
       "id": "2026-12-20-sportlerin-des-jahres",
       "rubrik": "DE",
       "motiv": "medaille",
@@ -122,49 +209,6 @@
         "Auch Gerätturnerin Helen Kevric schaffte es in die Top Ten: Sie wurde Neunte. 2026 war sie Europameisterin am Stufenbarren und holte bei der WM in Rotterdam Silber. Bei den Männern wurde Tennisspieler Alexander Zverev Sportler des Jahres."
       ],
       "quelle": "Deutscher Turner-Bund (dtb.de)"
-    },
-    {
-      "id": "2026-12-18-podcast-turnquiz",
-      "rubrik": "INT",
-      "motiv": "zahlen",
-      "datum": "2026-12-18",
-      "titel": "26 Fragen für die Ferien: Europas großes Turn-Quiz",
-      "teaser": "Der Europäische Turnverband macht aus seinem Podcast ein Weihnachts-Quiz – sogar ein Weltmeister stellt Fragen.",
-      "text": [
-        "Ihr mögt unser Tagesquiz? Dann seid ihr nicht allein. Der Europäische Turnverband hat die zehnte Folge seines Podcasts in ein großes Turn-Quiz verwandelt. Es gibt 26 Fragen in fünf Runden.",
-        "In den ersten vier Runden darf man auf Pause drücken und in Ruhe überlegen. Es geht um die Europameisterschaften 2026, um Musik, um Geschichte und noch einmal um das Turnjahr 2026. Die letzte Runde ist eine Blitzrunde: Dann hat man nur fünf Sekunden pro Frage.",
-        "Als Gäste stellen Vasco Peso aus Portugal und Becky Downie aus Großbritannien Fragen. Vasco Peso ist Weltmeister im Tumbling, Becky Downie ist eine erfolgreiche Gerätturnerin. Halbe Punkte gibt es nicht: Eine Antwort ist richtig oder falsch.",
-        "Achtung: Der Podcast ist auf Englisch. Vielleicht könnt ihr ja mit euren Eltern oder Geschwistern ein Team bilden."
-      ],
-      "quelle": "European Gymnastics"
-    },
-    {
-      "id": "2026-12-18-akro-em-meldungen",
-      "rubrik": "INT",
-      "motiv": "boden",
-      "datum": "2026-12-18",
-      "titel": "412 junge Akrobaten: So groß wird die Akro-EM in Italien",
-      "teaser": "Drei Monate vor dem Start steht fest, wie viele Sportlerinnen und Sportler zur EM der Sportakrobatik nach Pesaro kommen.",
-      "text": [
-        "In der Sportakrobatik turnt man nicht allein, sondern zu zweit, zu dritt oder zu viert. Man baut Pyramiden, wirft sich in die Luft und fängt sich wieder auf. Im März 2027 finden in Pesaro in Italien die Europameisterschaften statt.",
-        "Jetzt hat der Europäische Turnverband die Zahlen veröffentlicht. Zuerst ist vom 18. bis 21. März der Nachwuchs dran. Dafür haben 27 Verbände zusammen 412 Sportlerinnen und Sportler gemeldet. Sie sind zwischen 11 und 18 Jahre alt.",
-        "Vom 24. bis 28. März folgen die Junioren und die Erwachsenen. Hier sind es sogar 468 Aktive aus 25 Verbänden. Zusammen sind das 880 Startplätze – da wird es in der Halle ganz schön voll!"
-      ],
-      "quelle": "European Gymnastics"
-    },
-    {
-      "id": "2026-12-18-teamgym-lissabon",
-      "rubrik": "INT",
-      "motiv": "trampolin",
-      "datum": "2026-12-18",
-      "titel": "TeamGym: Nach dem EM-Trubel wartet Lissabon",
-      "teaser": "608 Aktive waren bei der TeamGym-EM in Finnland dabei. Jetzt steht fest, wo es 2027 weitergeht.",
-      "text": [
-        "Beim TeamGym turnt eine ganze Mannschaft gemeinsam. Es gibt drei Teile: Boden, Tumbling und Trampolin. Besonders in Nordeuropa ist das sehr beliebt.",
-        "Im Oktober fand die EM in Espoo in Finnland statt. 608 Sportlerinnen und Sportler aus 16 Ländern waren dabei, auch aus Deutschland. Espoo war ein besonderer Ort: Dort gab es vor 30 Jahren den allerersten europäischen TeamGym-Wettkampf.",
-        "Nun blickt der Europäische Turnverband nach vorne. Vom 24. bis 27. November 2027 sind in Lissabon in Portugal die Mitteleuropäischen Meisterschaften geplant. Außerdem bekommen die Regeln für Einsteiger einen neuen Namen: „TeamGym Pathway“, auf Deutsch etwa „TeamGym-Weg“. Er hat vier Stufen, damit neue Gruppen Schritt für Schritt besser werden können."
-      ],
-      "quelle": "European Gymnastics"
     },
     {
       "id": "2026-12-18-nbl-fahrplan-2027",
@@ -204,56 +248,12 @@
       "titel": "Leuchtende Seile und ein Reck: Die TurnGala geht auf Tour",
       "teaser": "Ab dem 28. Dezember reist die Show „LUMINA“ durch zwölf Städte – mit Turnen, Trampolin und Rhythmischer Sportgymnastik.",
       "text": [
-        "Rund um den Jahreswechsel ist in Baden-Württemberg Showzeit. Die TurnGala startet am 28. Dezember in Villingen-Schwenningen und endet am 9. Januar in Freiburg. Zwölf Städte stehen auf dem Plan, darunter Stuttgart und Ulm.",
+        "Rund um den Jahreswechsel ist in Baden-Württemberg Showzeit. Die TurnGala startet am 28. Dezember in Villingen-Schwenningen und endet am 9. Januar in Freiburg. Zwölf Städte stehen auf dem Plan, darunter Stuttgart und Ulm. Die Premiere ist schon ausverkauft.",
         "Die neue Show heißt „LUMINA“, und Licht spielt darin eine große Rolle. Beim Rope Skipping, dem sportlichen Seilspringen, leuchten die Seile. In der Rhythmischen Sportgymnastik werden LED-Lichter eingesetzt. Auch Reck, Stufenbarren und Trampolin sind dabei.",
         "Auf der Bühne stehen nicht nur Profis aus aller Welt. In jeder Stadt tritt auch eine Kindergruppe aus der Region auf. Regisseur Marc Klein sagt über die regionalen Gruppen: Sie seien „kein Zusatzprogramm, sondern ein fester Bestandteil der TurnGala“.",
         "Die erste TurnGala gab es schon 1987. In Berlin könnt ihr am 24. Januar eine andere große Turnshow sehen: das Feuerwerk der Turnkunst."
       ],
       "quelle": "TurnGala (Schwäbischer und Badischer Turnerbund)"
-    },
-    {
-      "id": "2026-12-16-european-club-cup-runde-3",
-      "rubrik": "INT",
-      "motiv": "sprung",
-      "datum": "2026-12-16",
-      "titel": "Gruppenphase geschafft: Acht Vereine im Viertelfinale des European Club Cups",
-      "teaser": "Nach drei Online-Runden steht fest, welche Vereine im Januar um den Einzug ins Finale turnen.",
-      "text": [
-        "Beim neuen European Club Cup der Männer turnt jeder Verein in seiner eigenen Halle. Die Übungen werden gefilmt, und ein internationales Kampfgericht bewertet sie per Video. Jetzt ist die dritte und letzte Runde der Gruppenphase zu Ende. Neun Vereine aus sechs Ländern waren dabei.",
-        "Acht davon sind weiter: der Leeds Gymnastics Club aus England, drei Vereine aus Italien (aus Fermo, Carate und der Romagna), Olympique Antibes aus Frankreich, Oslo Turnforening aus Norwegen sowie die Vereine Gerpla und GK Motus-Salto.",
-        "Die beste Einzelnote der Runde gab es am Sprung: 14,350 Punkte für einen Turner aus Carate. Am Boden wurde es besonders spannend – zwei Turner bekamen genau dieselbe Note.",
-        "Jetzt machen die Vereine eine kleine Winterpause. Das Viertelfinale wird vom 11. bis 17. Januar geturnt, die Ergebnisse gibt es am 20. Januar. Die vier Sieger kommen ins „Final 4“ vom 28. bis 31. Januar."
-      ],
-      "quelle": "European Gymnastics"
-    },
-    {
-      "id": "2026-12-15-kuppelsaal-bewegungshorizonte",
-      "rubrik": "BER",
-      "motiv": "rsg",
-      "datum": "2026-12-15",
-      "titel": "Shows im Kuppelsaal: „Bewegungshorizonte“ ziehen um",
-      "teaser": "Am 20. Februar zeigen Berliner und Brandenburger Vereine ihre Shows dort, wo sonst RSG-Gymnastinnen trainieren.",
-      "text": [
-        "Der Kuppelsaal im Berliner Olympiapark ist eine besondere Halle. Normalerweise trainieren hier die Gymnastinnen des Berliner Bundesstützpunktes. Am 20. Februar 2027 wird der Saal zur Showbühne.",
-        "Dann kommen die „Bewegungshorizonte“ zum ersten Mal an diesen Ort. Vorführgruppen aus Vereinen des BTFB und des Märkischen Turnerbundes zeigen dort, was sie geübt haben. Gleich dazu gehört das Landesfinale der „Tuju-Stars“, einem Show-Wettbewerb der Turnerjugend.",
-        "Praktisch ist die Sporthalle direkt nebenan. Dort haben alle Gruppen genug Platz, um sich aufzuwärmen und vorzubereiten. Showgruppen aus den Vereinen können sich schon anmelden. Hat euer Verein auch eine?"
-      ],
-      "quelle": "Berliner Turn- und Freizeitsport-Bund (btfb.de)"
-    },
-    {
-      "id": "2026-12-13-eishalle-weinfelden",
-      "rubrik": "NW",
-      "motiv": "ringe",
-      "datum": "2026-12-13",
-      "titel": "Turnen auf dem Eis? 3.000 Jugendliche in der Schweiz",
-      "teaser": "Bei den Schweizer Meisterschaften im Vereinsturnen wurde aus einer Eishalle eine Turnhalle.",
-      "text": [
-        "So eine Turnhalle hat nicht jeder: In Weinfelden in der Schweiz wurde am 12. und 13. Dezember in einer Eishalle geturnt. Natürlich nicht direkt auf dem Eis! Extra dafür wurde eine Abdeckung geholt und über die Eisfläche gelegt.",
-        "Rund 3.000 Jugendliche kamen zu den Schweizer Jugend-Meisterschaften im Vereinsturnen. Dabei turnt nicht jeder für sich, sondern der ganze Verein zeigt gemeinsam eine Übung. Es gibt zum Beispiel Wettkämpfe am Boden, am Sprung, am Reck und an den Schaukelringen.",
-        "Die beste Note, die der Verband in seinem Bericht nennt, gab es am Sprung: 9,60 für den TV Mels. Am Boden siegte der STV Balgach mit 9,50, an den Schaukelringen der TV Wettingen mit 9,41.",
-        "Damit alles klappt, halfen rund 300 Freiwillige mit. Zusammen arbeiteten sie mehr als 3.200 Stunden."
-      ],
-      "quelle": "Schweizerischer Turnverband (stv-fsg.ch)"
     }
   ],
   "wettkaempfe": [
@@ -756,6 +756,16 @@
       "info": "Laut Wettkampfkalender des Weltturnverbands. Weitere Weltcups: Antalya (25.–28. März), Kairo (2.–5. April), Osijek (8.–11. April) und Doha (14.–17. April)."
     },
     {
+      "name": "DTB Pokal Stuttgart",
+      "ort": "Stuttgart, Porsche-Arena",
+      "von": "2027-03-11",
+      "bis": "2027-03-14",
+      "ebene": "international",
+      "sparte": "Turnen",
+      "info": "42. Ausgabe mit 25 Nationen. Laut Ticketverkauf: Donnerstag Männer-Teams, Freitag Frauen-Teams, Samstag Mixed Cup, Sonntag Gerätefinals.",
+      "highlight": true
+    },
+    {
       "name": "Europameisterschaften Sportakrobatik",
       "ort": "Pesaro (Italien), Vitrifrigo Arena",
       "von": "2027-03-18",
@@ -959,138 +969,137 @@
   ],
   "quiz": [
     {
-      "rubrik": "NW",
-      "frage": "Wo soll am 3. April 2027 der Turn-Talentschul-Pokal der Region Ost stattfinden?",
+      "rubrik": "INT",
+      "frage": "Aus wie vielen Nationen kommen die Teams zum DTB Pokal 2027 in Stuttgart?",
       "antworten": [
-        "Cottbus",
-        "Dresden",
-        "Leipzig",
-        "Berlin"
+        "8",
+        "15",
+        "25",
+        "50"
       ],
-      "richtig": 3,
-      "erklaerung": "Laut vorläufigem Terminplan des DTB wird in Berlin geturnt."
+      "richtig": 2,
+      "erklaerung": "25 Nationen haben sich angemeldet, darunter die USA, Japan und China."
     },
     {
       "rubrik": "NW",
-      "frage": "In welcher Stadt sind die Deutschen Jugendmeisterschaften der Turner 2027 geplant?",
+      "frage": "Wie alt dürfen Kinder sein, die sich für die „Kids Eskorte“ in Stuttgart bewerben?",
       "antworten": [
-        "Heidelberg",
-        "Halle",
-        "Stuttgart",
-        "Dortmund"
+        "6 bis 12 Jahre",
+        "3 bis 5 Jahre",
+        "13 bis 16 Jahre",
+        "Nur genau 10 Jahre"
       ],
       "richtig": 0,
-      "erklaerung": "Sie sollen vom 18. bis 20. Juni 2027 in Heidelberg stattfinden."
+      "erklaerung": "Bewerben können sich Kinder von sechs bis zwölf Jahren, und zwar bis zum 24. Januar 2027."
     },
     {
       "rubrik": "INT",
-      "frage": "Was gelang der Schweiz im Mannschaftsfinale der WM 2026 als einziger Nation?",
+      "frage": "Bei wie vielen Olympischen Spielen ist Oksana Chusovitina schon gestartet?",
       "antworten": [
-        "Sie gewann alle sechs Geräte",
-        "Sie blieb ohne Sturz",
-        "Sie turnte ohne Magnesia",
-        "Sie bekam eine 10,0"
+        "3",
+        "5",
+        "6",
+        "8"
       ],
-      "richtig": 1,
-      "erklaerung": "Die Schweizer Turner blieben ohne Sturz und wurden Fünfte."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "In was für einer Halle turnten im Dezember rund 3.000 Schweizer Jugendliche?",
-      "antworten": [
-        "In einer Schwimmhalle",
-        "In einer Flugzeughalle",
-        "In einer Eishalle",
-        "In einer Reithalle"
-      ],
-      "richtig": 2,
-      "erklaerung": "In Weinfelden wurde die Eisfläche abgedeckt und die Eishalle zur Turnarena umgebaut."
+      "richtig": 3,
+      "erklaerung": "Acht Teilnahmen – das hat keine andere Turnerin geschafft. 2028 möchte sie zum neunten Mal starten."
     },
     {
       "rubrik": "DE",
-      "frage": "Was leuchtet bei der TurnGala „LUMINA“ beim Rope Skipping?",
+      "frage": "Wie kam Lea Quaas zum Turnen?",
       "antworten": [
-        "Die Schuhe",
-        "Die Seile",
-        "Die Matten",
-        "Die Trampoline"
+        "Durch einen Film",
+        "Über die Breitensportgruppe ihres Onkels",
+        "Durch einen Schulwettkampf",
+        "Über das Trampolin im Garten"
       ],
       "richtig": 1,
-      "erklaerung": "Beim sportlichen Seilspringen werden leuchtende Seile benutzt."
+      "erklaerung": "Das erzählt sie im Podcast „Von Staub zu Gold“. Es war eher ein Zufall."
     },
     {
-      "rubrik": "Geschichte",
-      "frage": "An welchen zwei Geräten gewann Carlos Yulo von den Philippinen 2024 in Paris olympisches Gold?",
+      "rubrik": "DE",
+      "frage": "Zu welchem Datum kann man jetzt ein Einzelstartrecht für einen neuen Verein ohne Sperre beantragen?",
       "antworten": [
-        "Reck und Barren",
-        "Ringe und Pauschenpferd",
-        "Sprung und Reck",
-        "Boden und Sprung"
-      ],
-      "richtig": 3,
-      "erklaerung": "Yulo gewann innerhalb von zwei Tagen Gold am Boden und am Sprung."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Wer wurde 2024 in Paris Olympiasieger im Mehrkampf der Männer?",
-      "antworten": [
-        "Shinnosuke Oka",
-        "Zhang Boheng",
-        "Daiki Hashimoto",
-        "Kōhei Uchimura"
-      ],
-      "richtig": 0,
-      "erklaerung": "Der Japaner Shinnosuke Oka gewann den Mehrkampf und wurde auch am Reck Olympiasieger."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Was ist eine „Sprungrolle“?",
-      "antworten": [
-        "Eine Rolle rückwärts in den Handstand",
-        "Ein Salto mit Schraube",
-        "Eine Rolle vorwärts mit Absprung und kurzer Flugphase",
-        "Eine Rolle auf dem Barren"
+        "1. April",
+        "1. Juli",
+        "1. Januar",
+        "31. Oktober"
       ],
       "richtig": 2,
-      "erklaerung": "Du springst ab, fliegst kurz und rollst dann vorwärts ab. Am Boden kommt sie in deiner Pflicht vor."
+      "erklaerung": "Zum 1. Januar entfällt die Sperre – wenn der alte Verein das Startrecht noch nicht verlängert hat."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Für welches Land gewann Oksana Chusovitina 2008 in Peking Olympia-Silber am Sprung?",
+      "antworten": [
+        "Deutschland",
+        "Usbekistan",
+        "Italien",
+        "Japan"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sie startete damals für Deutschland. Vorher und nachher turnte sie für Usbekistan."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "An welchem Gerät wurde Roland Brückner 1980 in Moskau Olympiasieger?",
+      "antworten": [
+        "Reck",
+        "Ringe",
+        "Pauschenpferd",
+        "Boden"
+      ],
+      "richtig": 3,
+      "erklaerung": "Brückner gewann für die DDR Gold am Boden."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Was ist an den Ringen ein „Drücker“?",
+      "frage": "Wie viel wird für einen großen Fehler abgezogen, der kein Sturz ist?",
       "antworten": [
-        "Heben in den Handstand mit gebeugten Armen und gebeugter Hüfte",
-        "Ein Abgang mit Salto",
-        "Ein Schwung im Hang",
-        "Das Festhalten der Ringe durch den Trainer"
+        "0,1 Punkte",
+        "0,5 Punkte",
+        "0,2 Punkte",
+        "2,0 Punkte"
       ],
-      "richtig": 0,
-      "erklaerung": "Der Drücker ist ein Kraftelement. Mit gestreckten Armen und gegrätschten Beinen heißt das Element Schweizer."
+      "richtig": 1,
+      "erklaerung": "Klein bedeutet 0,1, mittel 0,3 und groß 0,5 Punkte Abzug."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was ist eine „Kreis-Flanke“?",
+      "antworten": [
+        "Ein Sprung über den Barren",
+        "Eine Rolle am Boden",
+        "Die geschlossenen Beine kreisen um die stützenden Arme",
+        "Ein Umschwung am Reck"
+      ],
+      "richtig": 2,
+      "erklaerung": "Kreis-Flanken turnst du vor allem am Pauschenpferd und am Pilz. In deiner Pflicht kommen sie auch am Boden vor."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Barren, AK 11/12, Teil 5: Du senkst dich aus dem Handstand in den Grätschwinkelstütz. Wie viel ist das wert?",
+      "frage": "Reck, AK 11/12, Teil 3: Du turnst einen Felgumschwung bis nah an den Handstand. Wie viel ist er wert?",
       "antworten": [
-        "0,3 Punkte",
+        "0,2 Punkte",
+        "1,5 Punkte",
         "0,5 Punkte",
-        "1,0 Punkte",
-        "1,5 Punkte"
+        "3,0 Punkte"
       ],
-      "richtig": 2,
-      "erklaerung": "Das Senken in den Grätschwinkelstütz ist 1,0 Punkte wert. Den Grätschwinkelstütz musst du 2 Sekunden halten."
+      "richtig": 1,
+      "erklaerung": "Der Felgumschwung ist 1,5 Punkte wert – genauso viel wie der Bückumschwung in Teil 8."
     }
   ],
   "kampfrichter": {
-    "titel": "Barren: Rechne die Endnote aus!",
-    "situation": "Ein Turner der AK 11 zeigt am Barren die Normalübung. Bei einem der beiden Bonusteile wählt er die schwierigere Variante und turnt sie ohne großen Fehler. In der ganzen Übung ziehen die Kampfrichter zusammen 1,6 Punkte ab. Nach dem Abgang steht er sicher: Füße geschlossen, Oberkörper aufrecht.",
-    "frage": "Welche Endnote bekommt er?",
+    "titel": "Hochstarten: Darf er mitturnen?",
+    "situation": "Ein Turner der AK 10 möchte beim Deutschland-Pokal schon in der AK 11/12 starten. Im Vorjahr hat er beim Deutschland-Pokal in der AK 9 geturnt und dort 53,90 Punkte geschafft.",
+    "frage": "Darf er in der AK 11/12 starten?",
     "antworten": [
-      "8,4",
-      "8,6",
-      "8,9",
-      "9,1"
+      "Ja, ab 50,00 Punkten ist das erlaubt",
+      "Nein, ihm fehlen 0,10 Punkte",
+      "Ja, aber nur an drei Geräten"
     ],
-    "richtig": 3,
-    "erklaerung": "Die Normalübung ist 10,0 Punkte wert. Das Bonusteil bringt 0,5 dazu, also 10,5. Davon gehen 1,6 ab: 8,9. Für den sicheren Stand gibt es noch 0,2 Bonus – das macht 9,1."
+    "richtig": 1,
+    "erklaerung": "Zum Hochstarten braucht ein Turner der AK 10 mindestens 54,00 Punkte aus dem Vorjahr beim Deutschland-Pokal (AK 9). Mit 53,90 Punkten fehlt ihm ein einziger kleiner Fehler!"
   },
   "lexikon": [
     {
@@ -1500,9 +1509,31 @@
     {
       "begriff": "Turn-Talentschul-Pokal",
       "erklaerung": "Wettkampf der Turn-Talentschulen. Das sind Schulen und Vereine, die junge Talente im Turnen besonders fördern."
+    },
+    {
+      "begriff": "Startrecht",
+      "erklaerung": "Die Erlaubnis, bei Wettkämpfen für einen bestimmten Verein zu turnen. Es gibt ein Startrecht für Einzelwettkämpfe und eines für Mannschaften."
+    },
+    {
+      "begriff": "DTB Pokal",
+      "erklaerung": "Ein großer internationaler Turnwettkampf, der jedes Jahr in Stuttgart stattfindet. Dort turnen Nationalmannschaften aus vielen Ländern."
+    },
+    {
+      "begriff": "Mixed Cup",
+      "erklaerung": "Ein Wettkampf, bei dem Turnerinnen und Turner eines Landes gemeinsam in einer Mannschaft antreten."
     }
   ],
   "quizGestellt": [
+    "DTB Pokal 2027 25 Nationen",
+    "Kids Eskorte Stuttgart 6 bis 12 Jahre",
+    "Chusovitina acht Olympische Spiele",
+    "Quaas Turnbeginn Onkel Breitensport",
+    "Vereinswechsel 1. Januar ohne Sperre",
+    "Chusovitina Sprung-Silber 2008 Deutschland",
+    "Brückner Boden-Gold 1980 Moskau",
+    "Großer Fehler 0,5",
+    "Kreis-Flanke Bedeutung",
+    "Reck Teil 3 Felgumschwung 1,5 AK 11/12",
     "TTS-Pokal Region Ost 3. April Berlin",
     "DJM Turner 2027 Heidelberg",
     "Schweiz WM-Finale 2026 ohne Sturz",
@@ -1792,19 +1823,10 @@
     "Tkatschow Reck Flugelement",
     "Flick-Flack Bedeutung",
     "Sprungfinale zwei Sprünge Männer",
-    "Rondatsprung Sprungüberschlag rückwärts 3,0 AK 11/12",
-    "Ichenheim Aufstieg Regionalliga Neuried",
-    "Varfolomeev mit zwölf Internat Schmiden",
-    "Varfolomeev WM 2026 drei Gold",
-    "Frauen DTL-Finale vier Teams Berkheim",
-    "Online Club Cup Final 4",
-    "Schuhmann 1896 Ringen",
-    "Kanajewa fünf WM-Titel RSG",
-    "RSG Einzelübung 75 bis 90 s",
-    "Abgang Bedeutung",
-    "Sprung Überschlag 2. Flugphase 7,0 AK 11/12"
+    "Rondatsprung Sprungüberschlag rückwärts 3,0 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Hochstarten AK 10 mindestens 54,00 Punkte Deutschland-Pokal",
     "Barren Endnote rechnen ein Bonusteil plus Standbonus 9,1 AK 11/12",
     "Sprung keine erleichterte Übung AK 11/12",
     "Auf das Gerät fallen Pferd 1,0 AK 11/12",
