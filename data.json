@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-23T05:39:16+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-23",
-  "gruss": "Guten Morgen! Morgen ist Heiligabend, und für Turnfans gibt es schon heute eine kleine Bescherung: 25 Nationen kommen im März zum DTB Pokal nach Stuttgart – und Kinder können dort mit den Stars in die Halle einlaufen. Außerdem besuchen wir eine besondere Turnschule in Usbekistan.",
-  "quizId": "2026-12-23",
+  "aktualisiert": "2026-12-24T05:39:29+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-24",
+  "gruss": "Guten Morgen und frohe Weihnachten! Heute ist Heiligabend, und die Turnhallen haben Pause. Wir erzählen euch von einem Turner aus Kasachstan, der sich in einem Jahr riesig verbessert hat, von jungen Trampolin-Talenten beim Kadertest und von einem Star-Besuch in Brandenburg.",
+  "quizId": "2026-12-24",
   "zahlDesTages": {
-    "zahl": "24",
-    "text": "So viele neue Plätze gibt es jedes Jahr an der Turnschule von Oksana Chusovitina in Taschkent. Bis zu 600 Kinder bewerben sich darum!"
+    "zahl": "23",
+    "text": "Auf diesen Platz turnte sich Nurtan Idrissov aus Kasachstan im WM-Mehrkampf 2026. Bei der Junioren-WM ein Jahr vorher war er noch 52. in der Qualifikation!"
   },
   "turnerDerWoche": {
     "name": "Karina Schönmaier",
@@ -79,6 +79,81 @@
   },
   "news": [
     {
+      "id": "2026-12-16-idrissov-kasachstan",
+      "rubrik": "INT",
+      "motiv": "barren",
+      "datum": "2026-12-16",
+      "titel": "Von Platz 52 ins WM-Finale: Idrissovs großer Sprung",
+      "teaser": "Bei der Junioren-WM landete Nurtan Idrissov aus Kasachstan weit hinten – ein Jahr später stand er bei den Großen im Mehrkampffinale.",
+      "text": [
+        "Nurtan Idrissov ist 19 Jahre alt und turnt für Kasachstan. Bei den Junioren-Weltmeisterschaften 2023 und 2025 kam er in der Mehrkampf-Qualifikation nur auf die Plätze 53 und 52. Im Herbst 2026 startete er zum ersten Mal bei der WM der Erwachsenen in Rotterdam. Dort schaffte er es ins Mehrkampffinale und wurde 23.",
+        "Wie geht das in nur einem Jahr? Im Magazin International Gymnast erzählt er, dass er vor allem im Kopf stärker geworden ist. Geholfen haben ihm Trainingslager in anderen Ländern: fremde Hallen, ungewohnte Geräte, eine neue Stimmung. Seine Übungen waren dagegen gar nicht viel schwerer als vorher.",
+        "Seine Vorbilder turnen im eigenen Team: Milad Karimi und Nariman Kurbanov. Mit ihnen möchte er sich aber noch nicht vergleichen, dafür sei es zu früh.",
+        "Sein großes Ziel ist Olympia 2028 in Los Angeles, am liebsten mit der ganzen Mannschaft. Kasachstan wurde in der WM-Qualifikation Zwölfter. Zwölf Teams dürfen nach Los Angeles – das könnte also richtig spannend werden."
+      ],
+      "quelle": "International Gymnast (intlgymnast.com)"
+    },
+    {
+      "id": "2026-12-13-trampolin-kadertest",
+      "rubrik": "TRA",
+      "motiv": "trampolin",
+      "datum": "2026-12-13",
+      "titel": "Springen, dehnen, Kraft zeigen: Trampolin-Talente im Kadertest",
+      "teaser": "Über 60 junge Springerinnen und Springer kämpften in München um Plätze im Bayern-Kader 2027.",
+      "text": [
+        "Nicht nur Gerätturner müssen zum Kadertest. Vom 11. bis 13. Dezember trafen sich über 60 Trampolin-Talente aus ganz Bayern in München. Sie zeigten ihr Können auf dem Trampolin und auf dem Doppel-Mini-Trampolin.",
+        "Schöne Sprünge allein reichten aber nicht. Geprüft wurden auch Beweglichkeit, Kraft und Kondition. Das kennt ihr bestimmt von euren eigenen Athletiktests!",
+        "Am Ende wurden beim Trampolin 34 Plätze in den verschiedenen Landeskadern vergeben. Auf dem Doppel-Mini-Trampolin kamen elf Talente direkt in den Kader für 2027.",
+        "Schon Ende November gab es in Frankfurt den Test für den Bundeskader. Auch Kinder und Jugendliche aus Cottbus und Potsdam waren dabei. Der jüngste Junge im Feld war erst neun Jahre alt und schaffte alle Mindestanforderungen."
+      ],
+      "quelle": "Bayerischer Turnverband (btv-turnen.de), Märkischer Turnerbund (maerkischer-turnerbund.de)"
+    },
+    {
+      "id": "2026-12-14-kolosov-besuch",
+      "rubrik": "RSG",
+      "motiv": "rsg",
+      "datum": "2026-12-14",
+      "titel": "Star zum Anfassen: Margarita Kolosov trainiert mit jungen Gymnastinnen",
+      "teaser": "Die Olympia-Vierte aus Potsdam besuchte im Dezember den Märkischen Turnerbund und verriet, was sie stark gemacht hat.",
+      "text": [
+        "Margarita Kolosov gehört zu den besten Gymnastinnen der Welt. Bei den Olympischen Spielen 2024 in Paris wurde sie Vierte im Mehrkampf. Mit der deutschen Mannschaft gewann sie 2022 und 2023 WM-Silber.",
+        "Angefangen hat alles ganz in der Nähe von Berlin: Mit sechs Jahren begann sie beim SC Potsdam mit der Rhythmischen Sportgymnastik. Im Dezember kam sie nun zu Besuch zum Turnerbund in Brandenburg.",
+        "Dort erzählte sie aus ihrem Alltag als Sportlerin und trainierte mit den Gymnastinnen. Die Jüngeren hörten ganz genau zu. Die Erwachsenen lernten neue Elemente und feilten an ihrer Technik.",
+        "Der Turnerbund schreibt, dass so eine Begegnung „der Anfang eines großen Traumes“ sein kann. Welchen Turnstar würdet ihr gern einmal in eurer Halle treffen?"
+      ],
+      "quelle": "Märkischer Turnerbund (maerkischer-turnerbund.de), de.wikipedia.org"
+    },
+    {
+      "id": "2026-12-22-turngala-premierenprobe",
+      "rubrik": "DE",
+      "motiv": "reck",
+      "datum": "2026-12-22",
+      "titel": "Blick hinter die Kulissen: Die TurnGala öffnet ihre Probe",
+      "teaser": "Am 28. Dezember startet die Show „LUMINA“ – und zum ersten Mal darf das Publikum schon bei der letzten Probe zuschauen.",
+      "text": [
+        "In vier Tagen geht es los: Die TurnGala reist wieder durch zwölf Städte in Baden-Württemberg. Die erste Show am 28. Dezember in Villingen-Schwenningen ist schon ausverkauft.",
+        "Dafür gibt es etwas Neues. Am Nachmittag vor der Premiere können Besucher bei der Probe zuschauen. Dann werden einzelne Szenen noch einmal geübt, und Licht und Musik werden aufeinander abgestimmt. Auch Profis müssen also bis zuletzt üben!",
+        "Im Programm sind Reck und Stufenbarren, ein Trampolin-Trio vom Olympiastützpunkt Stuttgart und Akrobaten am Schleuderbrett. Frühere Nationalgymnastinnen der Rhythmischen Sportgymnastik zeigen leuchtende LED-Bänder. Durch den Abend führt ein Zauberer.",
+        "An den Spielorten dürfen auch Kinder und Showgruppen aus der Region auf die große Bühne. Die Tour endet am 9. Januar in Freiburg."
+      ],
+      "quelle": "Schwäbischer Turnerbund (stb.de)"
+    },
+    {
+      "id": "2026-12-21-feuerwerk-stimme",
+      "rubrik": "BER",
+      "motiv": "salto",
+      "datum": "2026-12-21",
+      "titel": "Salto mit Livemusik: Das Feuerwerk der Turnkunst hat eine neue Stimme",
+      "teaser": "Sänger Juan Geck begleitet die neue Tournee „hope“, die am 24. Januar auch nach Berlin kommt.",
+      "text": [
+        "Beim Feuerwerk der Turnkunst kommt die Musik nicht einfach vom Band. Eine Liveband spielt, während die Artistinnen und Artisten durch die Luft fliegen. Für die neue Show „hope“ ist jetzt ein Sänger dazugekommen: Juan Geck. Viele kennen ihn aus der Fernsehsendung „The Voice of Germany“.",
+        "Musik und Bewegung müssen dabei gut zusammenpassen. Mal wird es laut und schnell, mal ganz ruhig.",
+        "Am 24. Januar 2027 macht die Show in der Uber Arena in Berlin Station, gleich zweimal an einem Tag. „Hope“ ist Englisch und heißt „Hoffnung“.",
+        "Viele der Stars haben früher selbst geturnt. Und auch Gruppen aus Vereinen treten bei der Tournee auf."
+      ],
+      "quelle": "Bayerischer Turnverband (btv-turnen.de), Berliner Turn- und Freizeitsport-Bund (btfb.de)"
+    },
+    {
       "id": "2026-12-21-dtb-pokal-25-nationen",
       "rubrik": "INT",
       "motiv": "team",
@@ -92,20 +167,6 @@
         "Welche Turnerinnen und Turner die Länder schicken, ist noch nicht bekannt. Die Namen kommen später."
       ],
       "quelle": "Schwäbischer Turnerbund (stb.de), Easy Ticket Service"
-    },
-    {
-      "id": "2026-12-10-kids-eskorte-stuttgart",
-      "rubrik": "NW",
-      "motiv": "medaille",
-      "datum": "2026-12-10",
-      "titel": "Hand in Hand mit den Turnstars: Kinder für Stuttgart gesucht",
-      "teaser": "Wer zwischen sechs und zwölf Jahre alt ist, kann sich als Einlaufkind für den DTB Pokal bewerben.",
-      "text": [
-        "Beim Fußball kennt man das: Kinder laufen zusammen mit den Profis ins Stadion ein. Beim DTB Pokal in Stuttgart gibt es das auch beim Turnen. Dort heißt die Gruppe „Kids Eskorte“.",
-        "Mitmachen können Kinder von sechs bis zwölf Jahren. Wer ausgewählt wird, läuft im März Hand in Hand mit den Turnstars in die Porsche-Arena ein. Dazu gibt es ein T-Shirt und je eine Eintrittskarte für das Kind und eine Begleitperson.",
-        "Bewerben kann man sich bis zum 24. Januar 2027 beim Schwäbischen Turnerbund. Fragt am besten eure Eltern, ob sie euch dabei helfen und ob die Reise nach Stuttgart passt."
-      ],
-      "quelle": "Schwäbischer Turnerbund (stb.de)"
     },
     {
       "id": "2026-12-22-quaas-podcast",
@@ -166,21 +227,6 @@
       "quelle": "Deutscher Turner-Bund (dtb.de)"
     },
     {
-      "id": "2026-12-21-schweiz-jahr-2026",
-      "rubrik": "INT",
-      "motiv": "team",
-      "datum": "2026-12-21",
-      "titel": "Ohne Sturz im WM-Finale: Das starke Turnjahr der Schweiz",
-      "teaser": "Der Schweizer Turnverband blickt auf 2026 zurück – mit einer EM-Medaille, einem WM-Finale ohne Sturz und zwei Aufsteigern im Nationalkader.",
-      "text": [
-        "Zum Jahresende hat der Schweizerische Turnverband auf 2026 zurückgeschaut. Die Männer standen bei der EM in Zagreb zum zweiten Mal hintereinander auf dem Podest. Bei der WM in Rotterdam wurden sie Fünfte.",
-        "Besonders stolz ist der Verband auf eine Sache: Im WM-Finale blieb die Schweiz als einzige Mannschaft ohne Sturz. Damit sicherte sie sich auch direkt den Platz für die WM 2027 in Chengdu. Die Schweizerinnen wurden bei der WM 14. – das war ihr bestes Ergebnis mit der Mannschaft seit 1983.",
-        "Richtig knapp war es im November beim Swiss Cup in Zürich. Dort turnen Frauen und Männer zusammen in einem Team. Die Schweiz hatte in der Vorrunde die meisten Punkte. Im Halbfinale fehlten dann nur 0,05 Punkte für das Finale.",
-        "Auch der Nationalkader für 2027 steht fest. Neu im A-Kader, der höchsten Stufe, sind die Turner Mattia Piffaretti und Dominic Tamsel. Schon dabei sind zum Beispiel Noe Seifert und Florian Langenegger."
-      ],
-      "quelle": "Schweizerischer Turnverband (stv-fsg.ch)"
-    },
-    {
       "id": "2026-12-20-chusovitina-turnschule",
       "rubrik": "INT",
       "motiv": "sprung",
@@ -209,51 +255,6 @@
         "Auch Gerätturnerin Helen Kevric schaffte es in die Top Ten: Sie wurde Neunte. 2026 war sie Europameisterin am Stufenbarren und holte bei der WM in Rotterdam Silber. Bei den Männern wurde Tennisspieler Alexander Zverev Sportler des Jahres."
       ],
       "quelle": "Deutscher Turner-Bund (dtb.de)"
-    },
-    {
-      "id": "2026-12-18-nbl-fahrplan-2027",
-      "rubrik": "NW",
-      "motiv": "team",
-      "datum": "2026-12-18",
-      "titel": "Fahrplan steht: So läuft die Nachwuchsbundesliga 2027",
-      "teaser": "Die Deutsche Turnliga hat die Regeln und Termine für die Nachwuchsbundesliga 2027 vorgestellt – mitmachen dürfen Turner ab der AK 12.",
-      "text": [
-        "In der Nachwuchsbundesliga turnen junge Turner in Vereinsmannschaften gegeneinander – fast wie die Großen in der Bundesliga. 2027 startet die Saison am 17. April. Der zweite Wettkampftag ist am 8. Mai, dann gibt es eine lange Sommerpause. Am 16. Oktober wird entschieden, wer ins Finale kommt.",
-        "Das Finale findet am 27. November in Heidelberg statt, zusammen mit dem DTL-Finale der Bundesliga. Dort turnen die sechs besten Mannschaften um den Titel. Ins Finale darf aber nur, wer an allen drei Wettkampftagen dabei war. Vereine können sich bis zum 31. Januar anmelden.",
-        "Starten dürfen Turner der Altersklassen 12 bis 16, also die Jahrgänge 2011 bis 2015. Eine Mannschaft darf in der Saison bis zu zehn Turner einsetzen. An jedem Gerät turnen vier, und die drei besten Noten zählen. Pro Gerät sind zwei Übungen der AK 12 bis 14 und zwei der AK 15 und 16 vorgesehen.",
-        "Wer einen ganzen Mehrkampf turnt, also an allen sechs Geräten, bringt seiner Mannschaft 2,50 Bonuspunkte. Jüngere Turner dürfen für ältere einspringen – andersherum gibt es Punktabzug. Für die Berliner ist das spannend: 2026 wurde das Turnteam Berlin-Halle im Finale Vierter."
-      ],
-      "quelle": "Deutsche Turnliga (deutsche-turnliga.de)"
-    },
-    {
-      "id": "2026-12-18-europaspiele-istanbul-2027",
-      "rubrik": "INT",
-      "motiv": "medaille",
-      "datum": "2026-12-18",
-      "titel": "Turnen bei den Europaspielen 2027 – und Parkour feiert Premiere",
-      "teaser": "Im Juni 2027 finden in Istanbul die Europaspiele statt, und Turnen ist mit vielen Sparten dabei.",
-      "text": [
-        "Die Europaspiele sind ein großes Sportfest mit vielen Sportarten, ein bisschen wie Olympische Spiele, aber nur für Europa. 2027 finden sie vom 16. bis 27. Juni in Istanbul in der Türkei statt. Der Europäische Turnverband hat jetzt bekannt gegeben, welche Turn-Sparten dabei sind.",
-        "Turnen war schon 2015 in Baku und 2019 in Minsk dabei. 2027 kommt es zurück: mit Gerätturnen der Männer und Frauen, Rhythmischer Sportgymnastik, Trampolin, Sportakrobatik und Aerobic. Neu dabei sind Tumbling und Doppel-Mini-Trampolin. Und Parkour ist zum allerersten Mal Teil der Europaspiele.",
-        "Das Gerätturnen ist laut vorläufigem Plan vom 15. bis 20. Juni an der Reihe – es beginnt also schon vor der Eröffnungsfeier. Trampolin, Tumbling und Doppel-Mini folgen am 22. und 23. Juni, die Rhythmische Sportgymnastik und die Akrobatik ganz am Ende vom 25. bis 27. Juni.",
-        "Übrigens: Auch für die Turn-EM vom 27. April bis 2. Mai 2027 in Jerewan (Armenien) gibt es jetzt Eintrittskarten."
-      ],
-      "quelle": "European Gymnastics"
-    },
-    {
-      "id": "2026-12-17-turngala-lumina",
-      "rubrik": "DE",
-      "motiv": "reck",
-      "datum": "2026-12-17",
-      "titel": "Leuchtende Seile und ein Reck: Die TurnGala geht auf Tour",
-      "teaser": "Ab dem 28. Dezember reist die Show „LUMINA“ durch zwölf Städte – mit Turnen, Trampolin und Rhythmischer Sportgymnastik.",
-      "text": [
-        "Rund um den Jahreswechsel ist in Baden-Württemberg Showzeit. Die TurnGala startet am 28. Dezember in Villingen-Schwenningen und endet am 9. Januar in Freiburg. Zwölf Städte stehen auf dem Plan, darunter Stuttgart und Ulm. Die Premiere ist schon ausverkauft.",
-        "Die neue Show heißt „LUMINA“, und Licht spielt darin eine große Rolle. Beim Rope Skipping, dem sportlichen Seilspringen, leuchten die Seile. In der Rhythmischen Sportgymnastik werden LED-Lichter eingesetzt. Auch Reck, Stufenbarren und Trampolin sind dabei.",
-        "Auf der Bühne stehen nicht nur Profis aus aller Welt. In jeder Stadt tritt auch eine Kindergruppe aus der Region auf. Regisseur Marc Klein sagt über die regionalen Gruppen: Sie seien „kein Zusatzprogramm, sondern ein fester Bestandteil der TurnGala“.",
-        "Die erste TurnGala gab es schon 1987. In Berlin könnt ihr am 24. Januar eine andere große Turnshow sehen: das Feuerwerk der Turnkunst."
-      ],
-      "quelle": "TurnGala (Schwäbischer und Badischer Turnerbund)"
     }
   ],
   "wettkaempfe": [
@@ -678,7 +679,7 @@
       "bis": "2027-01-09",
       "ebene": "national",
       "sparte": "Turnen",
-      "info": "Turn- und Akrobatik-Show ohne Wertung. Start in Villingen-Schwenningen, Ende in Freiburg."
+      "info": "Turn- und Akrobatik-Show ohne Wertung. Start in Villingen-Schwenningen (Premiere ausverkauft), Ende in Freiburg."
     },
     {
       "name": "European Club Cup Turner – Viertelfinale (online)",
@@ -762,7 +763,7 @@
       "bis": "2027-03-14",
       "ebene": "international",
       "sparte": "Turnen",
-      "info": "42. Ausgabe mit 25 Nationen. Laut Ticketverkauf: Donnerstag Männer-Teams, Freitag Frauen-Teams, Samstag Mixed Cup, Sonntag Gerätefinals.",
+      "info": "42. Ausgabe mit 25 Nationen. Laut Ticketverkauf: Donnerstag Männer-Teams, Freitag Frauen-Teams, Samstag Mixed Cup, Sonntag Gerätefinals. Bewerbung als Einlaufkind (6 bis 12 Jahre) bis 24. Januar.",
       "highlight": true
     },
     {
@@ -970,136 +971,136 @@
   "quiz": [
     {
       "rubrik": "INT",
-      "frage": "Aus wie vielen Nationen kommen die Teams zum DTB Pokal 2027 in Stuttgart?",
+      "frage": "Für welches Land turnt Nurtan Idrissov?",
       "antworten": [
-        "8",
-        "15",
-        "25",
-        "50"
+        "Usbekistan",
+        "Kasachstan",
+        "Türkei",
+        "Japan"
       ],
-      "richtig": 2,
-      "erklaerung": "25 Nationen haben sich angemeldet, darunter die USA, Japan und China."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Wie alt dürfen Kinder sein, die sich für die „Kids Eskorte“ in Stuttgart bewerben?",
-      "antworten": [
-        "6 bis 12 Jahre",
-        "3 bis 5 Jahre",
-        "13 bis 16 Jahre",
-        "Nur genau 10 Jahre"
-      ],
-      "richtig": 0,
-      "erklaerung": "Bewerben können sich Kinder von sechs bis zwölf Jahren, und zwar bis zum 24. Januar 2027."
+      "richtig": 1,
+      "erklaerung": "Er turnt für Kasachstan und wurde bei der WM 2026 in Rotterdam 23. im Mehrkampf."
     },
     {
       "rubrik": "INT",
-      "frage": "Bei wie vielen Olympischen Spielen ist Oksana Chusovitina schon gestartet?",
+      "frage": "Was hat Nurtan Idrissov nach eigener Aussage besonders stark gemacht?",
       "antworten": [
-        "3",
-        "5",
-        "6",
-        "8"
+        "Viel schwerere Übungen",
+        "Ein neues Reck",
+        "Ein anderer Verein",
+        "Er ist im Kopf stärker geworden"
       ],
       "richtig": 3,
-      "erklaerung": "Acht Teilnahmen – das hat keine andere Turnerin geschafft. 2028 möchte sie zum neunten Mal starten."
+      "erklaerung": "Vor allem Trainingslager in anderen Ländern haben ihm geholfen. Seine Übungen waren nicht viel schwerer als vorher."
     },
     {
-      "rubrik": "DE",
-      "frage": "Wie kam Lea Quaas zum Turnen?",
+      "rubrik": "RSG",
+      "frage": "In welchem Verein begann Margarita Kolosov mit der Rhythmischen Sportgymnastik?",
       "antworten": [
-        "Durch einen Film",
-        "Über die Breitensportgruppe ihres Onkels",
-        "Durch einen Schulwettkampf",
-        "Über das Trampolin im Garten"
-      ],
-      "richtig": 1,
-      "erklaerung": "Das erzählt sie im Podcast „Von Staub zu Gold“. Es war eher ein Zufall."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Zu welchem Datum kann man jetzt ein Einzelstartrecht für einen neuen Verein ohne Sperre beantragen?",
-      "antworten": [
-        "1. April",
-        "1. Juli",
-        "1. Januar",
-        "31. Oktober"
-      ],
-      "richtig": 2,
-      "erklaerung": "Zum 1. Januar entfällt die Sperre – wenn der alte Verein das Startrecht noch nicht verlängert hat."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Für welches Land gewann Oksana Chusovitina 2008 in Peking Olympia-Silber am Sprung?",
-      "antworten": [
-        "Deutschland",
-        "Usbekistan",
-        "Italien",
-        "Japan"
+        "SC Potsdam",
+        "TSV Schmiden",
+        "TSV Nürnberg",
+        "SC Cottbus"
       ],
       "richtig": 0,
-      "erklaerung": "Sie startete damals für Deutschland. Vorher und nachher turnte sie für Usbekistan."
+      "erklaerung": "Mit sechs Jahren fing sie beim SC Potsdam an. 2024 wurde sie Olympia-Vierte in Paris."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Was ist bei der TurnGala in diesem Jahr neu?",
+      "antworten": [
+        "Es gibt Noten für die Shows",
+        "Sie findet im Freien statt",
+        "Das Publikum darf bei einer Probe zuschauen",
+        "Es treten nur Kinder auf"
+      ],
+      "richtig": 2,
+      "erklaerung": "Am Nachmittag vor der Premiere am 28. Dezember dürfen Besucher zum ersten Mal bei der Probe dabei sein."
+    },
+    {
+      "rubrik": "TRA",
+      "frage": "Was wurde beim bayerischen Trampolin-Kadertest neben den Sprüngen noch geprüft?",
+      "antworten": [
+        "Schwimmen und Tauchen",
+        "Beweglichkeit, Kraft und Kondition",
+        "Tanzen und Singen",
+        "Nur das Schreiben"
+      ],
+      "richtig": 1,
+      "erklaerung": "Über 60 Talente machten mit. Gute Sprünge brauchen eben auch Kraft und Beweglichkeit."
     },
     {
       "rubrik": "Geschichte",
-      "frage": "An welchem Gerät wurde Roland Brückner 1980 in Moskau Olympiasieger?",
+      "frage": "Wie viele WM-Medaillen hat Simone Biles gewonnen?",
       "antworten": [
-        "Reck",
-        "Ringe",
-        "Pauschenpferd",
-        "Boden"
+        "12",
+        "18",
+        "24",
+        "30"
       ],
       "richtig": 3,
-      "erklaerung": "Brückner gewann für die DDR Gold am Boden."
+      "erklaerung": "30 WM-Medaillen – mehr hat niemand im Turnen. Dazu kommen 11 Olympia-Medaillen."
     },
     {
-      "rubrik": "Regeln",
-      "frage": "Wie viel wird für einen großen Fehler abgezogen, der kein Sturz ist?",
+      "rubrik": "Geschichte",
+      "frage": "Was macht ein Turner beim „Kovacs“ am Reck?",
       "antworten": [
-        "0,1 Punkte",
-        "0,5 Punkte",
-        "0,2 Punkte",
-        "2,0 Punkte"
+        "Doppelsalto rückwärts über die Stange und wieder fassen",
+        "Eine Riesenfelge mit nur einer Hand",
+        "Einen Handstand auf der Stange",
+        "Einen Abgang mit Rolle"
       ],
-      "richtig": 1,
-      "erklaerung": "Klein bedeutet 0,1, mittel 0,3 und groß 0,5 Punkte Abzug."
+      "richtig": 0,
+      "erklaerung": "Das Element ist nach dem Ungarn Péter Kovács benannt."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Was ist eine „Kreis-Flanke“?",
+      "frage": "Was passiert beim „Unterkreisen“ am Pauschenpferd?",
       "antworten": [
-        "Ein Sprung über den Barren",
-        "Eine Rolle am Boden",
-        "Die geschlossenen Beine kreisen um die stützenden Arme",
-        "Ein Umschwung am Reck"
+        "Der Turner läuft um das Pferd",
+        "Beide Beine schwingen über den Kopf",
+        "Ein Bein wird unter einer Hand hindurch zurückgeführt",
+        "Der Turner sitzt auf dem Pferd"
       ],
       "richtig": 2,
-      "erklaerung": "Kreis-Flanken turnst du vor allem am Pauschenpferd und am Pilz. In deiner Pflicht kommen sie auch am Boden vor."
+      "erklaerung": "Während ein Bein unter der einen Hand durchgeht, stützt die andere Hand."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "An welchem Gerät turnst du eine „Rückfallkippe“?",
+      "antworten": [
+        "Boden",
+        "Barren",
+        "Pauschenpferd",
+        "Sprung"
+      ],
+      "richtig": 1,
+      "erklaerung": "Du fällst aus dem Stütz rückwärts und kommst mit einer Kippbewegung wieder in den Stütz."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Reck, AK 11/12, Teil 3: Du turnst einen Felgumschwung bis nah an den Handstand. Wie viel ist er wert?",
+      "frage": "Boden, AK 11/12, Teil 3: Wie viele Kreis-Flanken turnst du aus dem Liegestütz?",
       "antworten": [
-        "0,2 Punkte",
-        "1,5 Punkte",
-        "0,5 Punkte",
-        "3,0 Punkte"
+        "2",
+        "4",
+        "6",
+        "10"
       ],
-      "richtig": 1,
-      "erklaerung": "Der Felgumschwung ist 1,5 Punkte wert – genauso viel wie der Bückumschwung in Teil 8."
+      "richtig": 0,
+      "erklaerung": "Es sind zwei Kreis-Flanken mit geschlossenen Beinen. Zusammen sind sie 0,6 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Hochstarten: Darf er mitturnen?",
-    "situation": "Ein Turner der AK 10 möchte beim Deutschland-Pokal schon in der AK 11/12 starten. Im Vorjahr hat er beim Deutschland-Pokal in der AK 9 geturnt und dort 53,90 Punkte geschafft.",
-    "frage": "Darf er in der AK 11/12 starten?",
+    "titel": "Handstand an den Ringen: Wann stoppt die Uhr?",
+    "situation": "Athletiktest der AK 11/12: Ein Turner hebt an den Ringen aus dem Winkelstütz in den Handstand. Nach 7 Sekunden lehnt er sich an die Seile an. Er bleibt aber noch oben, bis 10 Sekunden vorbei sind.",
+    "frage": "Welche Zeit zählt?",
     "antworten": [
-      "Ja, ab 50,00 Punkten ist das erlaubt",
-      "Nein, ihm fehlen 0,10 Punkte",
-      "Ja, aber nur an drei Geräten"
+      "10 Sekunden, er war ja die ganze Zeit oben",
+      "Gar keine, der Versuch ist ungültig",
+      "7 Sekunden, das Anlehnen beendet die Zeit"
     ],
-    "richtig": 1,
-    "erklaerung": "Zum Hochstarten braucht ein Turner der AK 10 mindestens 54,00 Punkte aus dem Vorjahr beim Deutschland-Pokal (AK 9). Mit 53,90 Punkten fehlt ihm ein einziger kleiner Fehler!"
+    "richtig": 2,
+    "erklaerung": "Sobald der Turner sich an die Seile anlehnt, stoppt die Uhr. Es zählen also 7 Sekunden. Für die vollen 10 Punkte muss er 10 Sekunden frei im Handstand bleiben."
   },
   "lexikon": [
     {
@@ -1521,9 +1522,31 @@
     {
       "begriff": "Mixed Cup",
       "erklaerung": "Ein Wettkampf, bei dem Turnerinnen und Turner eines Landes gemeinsam in einer Mannschaft antreten."
+    },
+    {
+      "begriff": "Kadertest",
+      "erklaerung": "Eine Prüfung, bei der Kinder und Jugendliche Technik, Kraft und Beweglichkeit zeigen. Wer gut genug ist, kommt in den Kader."
+    },
+    {
+      "begriff": "Trainingslager",
+      "erklaerung": "Mehrere Tage, an denen eine Gruppe zusammen an einem Ort trainiert – oft weit weg von zu Hause."
+    },
+    {
+      "begriff": "Premiere",
+      "erklaerung": "Die allererste Aufführung einer Show."
     }
   ],
   "quizGestellt": [
+    "Idrissov Kasachstan",
+    "Idrissov mentale Stärke Trainingslager",
+    "Kolosov Beginn SC Potsdam",
+    "TurnGala Premierenprobe Publikum",
+    "Trampolin-Kadertest Bayern Beweglichkeit Kraft",
+    "Biles 30 WM-Medaillen",
+    "Kovacs Reck Doppelsalto",
+    "Unterkreisen Bedeutung",
+    "Rückfallkippe Barren",
+    "Boden Teil 3 zwei Kreis-Flanken AK 11/12",
     "DTB Pokal 2027 25 Nationen",
     "Kids Eskorte Stuttgart 6 bis 12 Jahre",
     "Chusovitina acht Olympische Spiele",
@@ -1813,19 +1836,10 @@
     "Biles Element Boden",
     "Tumbling Bedeutung",
     "Kür ab AK 12 DJM",
-    "Boden Seitspagat 0,4 AK 11/12",
-    "U16 Troyes Platz zwei",
-    "U16 Troyes Sieger Großbritannien",
-    "U16 Troyes Reck verturnt",
-    "Adventspokal Falkensee erstmals",
-    "Adventspokal 62 Turner",
-    "Boy WM-Silber Mehrkampf 2010 2011",
-    "Tkatschow Reck Flugelement",
-    "Flick-Flack Bedeutung",
-    "Sprungfinale zwei Sprünge Männer",
-    "Rondatsprung Sprungüberschlag rückwärts 3,0 AK 11/12"
+    "Boden Seitspagat 0,4 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Athletik Handstand Ringe Anlehnen beendet Zeit AK 11/12",
     "Hochstarten AK 10 mindestens 54,00 Punkte Deutschland-Pokal",
     "Barren Endnote rechnen ein Bonusteil plus Standbonus 9,1 AK 11/12",
     "Sprung keine erleichterte Übung AK 11/12",
