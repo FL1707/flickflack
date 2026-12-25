@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-24T05:39:29+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-24",
-  "gruss": "Guten Morgen und frohe Weihnachten! Heute ist Heiligabend, und die Turnhallen haben Pause. Wir erzählen euch von einem Turner aus Kasachstan, der sich in einem Jahr riesig verbessert hat, von jungen Trampolin-Talenten beim Kadertest und von einem Star-Besuch in Brandenburg.",
-  "quizId": "2026-12-24",
+  "aktualisiert": "2026-12-25T05:39:41+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-25",
+  "gruss": "Guten Morgen und frohe Weihnachten! Heute haben auch die Stars frei: Darja Varfolomeev genießt sechs Tage Pause. Wir schauen nach Japan, wo die besten Vereine um den Mannschaftstitel geturnt haben, und nach Bayern zu einem Schauturnen mit Piraten und Engeln.",
+  "quizId": "2026-12-25",
   "zahlDesTages": {
-    "zahl": "23",
-    "text": "Auf diesen Platz turnte sich Nurtan Idrissov aus Kasachstan im WM-Mehrkampf 2026. Bei der Junioren-WM ein Jahr vorher war er noch 52. in der Qualifikation!"
+    "zahl": "255,996",
+    "text": "So viele Punkte turnte der japanische Meister Tokushukai mit der Mannschaft. Dafür zählten 18 Übungen: drei an jedem der sechs Geräte."
   },
   "turnerDerWoche": {
     "name": "Karina Schönmaier",
@@ -79,6 +79,66 @@
   },
   "news": [
     {
+      "id": "2026-12-24-varfolomeev-weihnachtspause",
+      "rubrik": "RSG",
+      "motiv": "rsg",
+      "datum": "2026-12-24",
+      "titel": "Sechs Tage nichts tun: So feiert Darja Varfolomeev Weihnachten",
+      "teaser": "Die dreimalige Weltmeisterin von 2026 freut sich auf Ruhe, Familie und schöne Worte.",
+      "text": [
+        "Auch die besten Sportlerinnen der Welt brauchen einmal Pause. Darja Varfolomeev aus der Rhythmischen Sportgymnastik hat über Weihnachten frei. „Sechs Tage Pause, da kann ich einfach mal nichts tun. Das fehlt sonst im Jahr“, sagt sie.",
+        "Worauf freut sie sich am meisten? Auf ganz einfache Dinge: „Einander schöne Worte sagen, Geschenke schenken und einfach nur genießen.“",
+        "Die Pause hat sie sich verdient. Bei der Heim-WM im August in Frankfurt gewann sie dreimal Gold. Und erst am Sonntag wurde sie bei der Wahl zur Sportlerin des Jahres Zweite.",
+        "Habt ihr gerade auch trainingsfrei? Dann macht es wie Darja und genießt die freien Tage!"
+      ],
+      "quelle": "Flashscore (flashscore.de), Deutscher Turner-Bund (dtb.de)"
+    },
+    {
+      "id": "2026-12-06-japan-mannschaftsmeister",
+      "rubrik": "INT",
+      "motiv": "team",
+      "datum": "2026-12-06",
+      "titel": "Olympiasieger gegen Olympiasieger: Japans Vereine turnen um den Titel",
+      "teaser": "Der Verein Tokushukai gewann Japans Mannschaftsmeisterschaft – mit Shinnosuke Oka im Team und gut sechs Punkten Vorsprung.",
+      "text": [
+        "In Japan turnen einige der besten Turner der Welt. Vom 3. bis 6. Dezember trafen sie sich in der Stadt Yokkaichi zur Mannschaftsmeisterschaft. Es gewann der Verein Tokushukai mit 255,996 Punkten. Im Team stand auch Shinnosuke Oka, der Mehrkampf-Olympiasieger von 2024.",
+        "Zweiter wurde Central Sports mit 249,828 Punkten. Dort turnt Daiki Hashimoto, der Olympiasieger von 2021. Er zeigte als Einziger in seinem Team alle sechs Geräte und kam auf 85,098 Punkte. Das war der beste Mehrkampf des Wettkampfs.",
+        "Auch die einzelnen Geräte wurden entschieden. Tomoharu Tsunogai von der Juntendo-Universität gewann gleich zweimal: am Barren mit 15,000 Punkten und am Reck mit 15,400 Punkten.",
+        "Am Reck sah man gut, wie D-Note und E-Note zusammenspielen. Fusuke Maeda hatte mit 6,9 die schwerste Übung im Finale. Weil die Ausführung aber nur 7,366 Punkte brachte, wurde er Fünfter. Sauber turnen lohnt sich!"
+      ],
+      "quelle": "The Gymternet (thegymter.net)"
+    },
+    {
+      "id": "2026-12-18-hayabusa-profiteam",
+      "rubrik": "INT",
+      "motiv": "reck",
+      "datum": "2026-12-18",
+      "titel": "Hayabusa: Japan hat sein erstes Profi-Turnteam",
+      "teaser": "Ein Olympiasieger von 2004 hat das Team mitgegründet. Im April soll die eigene Halle fertig sein.",
+      "text": [
+        "In Japan turnen viele Stars für Vereine, die zu großen Firmen gehören. Einer davon, Konami, hat sein Turnteam Ende 2024 aber praktisch geschlossen. Deshalb gibt es jetzt etwas Neues: Hayabusa S.C., das erste Profi-Turnteam des Landes. Profi heißt: Turnen ist der Beruf.",
+        "Mitgegründet hat es Hisashi Mizutori. Er gewann 2004 in Athen mit der japanischen Mannschaft Olympia-Gold. Das Team gibt es seit April 2026.",
+        "Zur Mannschaft gehören Kazuma Kaya, der 2024 in Paris Team-Olympiasieger wurde, und Reck-Spezialist Fusuke Maeda. Auch Turnerin Rina Kishi möchte dazukommen.",
+        "Eine eigene Halle wird gerade in der Stadt Kawaguchi gebaut. Sie soll im April öffnen. „Hayabusa“ ist übrigens das japanische Wort für Wanderfalke, einen der schnellsten Vögel der Welt. Ein guter Name für ein Turnteam, oder?"
+      ],
+      "quelle": "The Japan Times (japantimes.co.jp), Gymnastics Coaching (gymnasticscoaching.com), en.wikipedia.org"
+    },
+    {
+      "id": "2026-12-13-schauturnen-roedental",
+      "rubrik": "NW",
+      "motiv": "salto",
+      "datum": "2026-12-13",
+      "titel": "Piraten, Engel und Lava: 300 Kinder beim Schauturnen",
+      "teaser": "In Rödental in Bayern verwandelten 15 Turn- und Tanzgruppen die Halle in eine Abenteuerwelt.",
+      "text": [
+        "Kein Kampfgericht, keine Noten, aber ganz viel Applaus: Am dritten Advent lud die SG Rödental zu ihrem Schauturnen ein. Über 300 Kinder und Jugendliche aus 15 Gruppen machten mit. Das Motto hieß „Auf ins Abenteuer“.",
+        "Die Nachwuchsturner kamen als Piraten in die Halle. Die Leistungsturnerinnen zeigten sich als Engel mit leuchtenden Röcken und Flügeln. Eine andere Gruppe verwandelte den Boden in Lava, und die jungen Turnerinnen flogen sogar ins Weltall.",
+        "Ein Schauturnen ist eine tolle Übung für Wettkämpfe: Man lernt, vor vielen Menschen zu turnen.",
+        "Welches Motto würdet ihr euch für eure Halle aussuchen?"
+      ],
+      "quelle": "SG Rödental (sgroedental.de)"
+    },
+    {
       "id": "2026-12-16-idrissov-kasachstan",
       "rubrik": "INT",
       "motiv": "barren",
@@ -109,21 +169,6 @@
       "quelle": "Bayerischer Turnverband (btv-turnen.de), Märkischer Turnerbund (maerkischer-turnerbund.de)"
     },
     {
-      "id": "2026-12-14-kolosov-besuch",
-      "rubrik": "RSG",
-      "motiv": "rsg",
-      "datum": "2026-12-14",
-      "titel": "Star zum Anfassen: Margarita Kolosov trainiert mit jungen Gymnastinnen",
-      "teaser": "Die Olympia-Vierte aus Potsdam besuchte im Dezember den Märkischen Turnerbund und verriet, was sie stark gemacht hat.",
-      "text": [
-        "Margarita Kolosov gehört zu den besten Gymnastinnen der Welt. Bei den Olympischen Spielen 2024 in Paris wurde sie Vierte im Mehrkampf. Mit der deutschen Mannschaft gewann sie 2022 und 2023 WM-Silber.",
-        "Angefangen hat alles ganz in der Nähe von Berlin: Mit sechs Jahren begann sie beim SC Potsdam mit der Rhythmischen Sportgymnastik. Im Dezember kam sie nun zu Besuch zum Turnerbund in Brandenburg.",
-        "Dort erzählte sie aus ihrem Alltag als Sportlerin und trainierte mit den Gymnastinnen. Die Jüngeren hörten ganz genau zu. Die Erwachsenen lernten neue Elemente und feilten an ihrer Technik.",
-        "Der Turnerbund schreibt, dass so eine Begegnung „der Anfang eines großen Traumes“ sein kann. Welchen Turnstar würdet ihr gern einmal in eurer Halle treffen?"
-      ],
-      "quelle": "Märkischer Turnerbund (maerkischer-turnerbund.de), de.wikipedia.org"
-    },
-    {
       "id": "2026-12-22-turngala-premierenprobe",
       "rubrik": "DE",
       "motiv": "reck",
@@ -131,27 +176,12 @@
       "titel": "Blick hinter die Kulissen: Die TurnGala öffnet ihre Probe",
       "teaser": "Am 28. Dezember startet die Show „LUMINA“ – und zum ersten Mal darf das Publikum schon bei der letzten Probe zuschauen.",
       "text": [
-        "In vier Tagen geht es los: Die TurnGala reist wieder durch zwölf Städte in Baden-Württemberg. Die erste Show am 28. Dezember in Villingen-Schwenningen ist schon ausverkauft.",
+        "In drei Tagen geht es los: Die TurnGala reist wieder durch zwölf Städte in Baden-Württemberg. Die erste Show am 28. Dezember in Villingen-Schwenningen ist schon ausverkauft.",
         "Dafür gibt es etwas Neues. Am Nachmittag vor der Premiere können Besucher bei der Probe zuschauen. Dann werden einzelne Szenen noch einmal geübt, und Licht und Musik werden aufeinander abgestimmt. Auch Profis müssen also bis zuletzt üben!",
         "Im Programm sind Reck und Stufenbarren, ein Trampolin-Trio vom Olympiastützpunkt Stuttgart und Akrobaten am Schleuderbrett. Frühere Nationalgymnastinnen der Rhythmischen Sportgymnastik zeigen leuchtende LED-Bänder. Durch den Abend führt ein Zauberer.",
         "An den Spielorten dürfen auch Kinder und Showgruppen aus der Region auf die große Bühne. Die Tour endet am 9. Januar in Freiburg."
       ],
       "quelle": "Schwäbischer Turnerbund (stb.de)"
-    },
-    {
-      "id": "2026-12-21-feuerwerk-stimme",
-      "rubrik": "BER",
-      "motiv": "salto",
-      "datum": "2026-12-21",
-      "titel": "Salto mit Livemusik: Das Feuerwerk der Turnkunst hat eine neue Stimme",
-      "teaser": "Sänger Juan Geck begleitet die neue Tournee „hope“, die am 24. Januar auch nach Berlin kommt.",
-      "text": [
-        "Beim Feuerwerk der Turnkunst kommt die Musik nicht einfach vom Band. Eine Liveband spielt, während die Artistinnen und Artisten durch die Luft fliegen. Für die neue Show „hope“ ist jetzt ein Sänger dazugekommen: Juan Geck. Viele kennen ihn aus der Fernsehsendung „The Voice of Germany“.",
-        "Musik und Bewegung müssen dabei gut zusammenpassen. Mal wird es laut und schnell, mal ganz ruhig.",
-        "Am 24. Januar 2027 macht die Show in der Uber Arena in Berlin Station, gleich zweimal an einem Tag. „Hope“ ist Englisch und heißt „Hoffnung“.",
-        "Viele der Stars haben früher selbst geturnt. Und auch Gruppen aus Vereinen treten bei der Tournee auf."
-      ],
-      "quelle": "Bayerischer Turnverband (btv-turnen.de), Berliner Turn- und Freizeitsport-Bund (btfb.de)"
     },
     {
       "id": "2026-12-21-dtb-pokal-25-nationen",
@@ -180,20 +210,6 @@
         "Dort erzählt sie, dass sie eher zufällig zum Turnen kam: über die Breitensportgruppe ihres Onkels. Als Kind landete sie oft hinten. Heute findet sie, dass ihr das am Ende sogar geholfen hat.",
         "Ihr bisher größter Erfolg war die Silbermedaille mit der Mannschaft bei der Heim-EM 2025 in Leipzig. Im Podcast geht es auch darum, wie man lernt, mit Nervosität umzugehen – das kennen bestimmt viele von euch vor einem Wettkampf.",
         "Für 2027 hat sie ein klares Ziel: Sie möchte sich mit dem deutschen Team für die Olympischen Spiele qualifizieren."
-      ],
-      "quelle": "Deutscher Turner-Bund (dtb.de)"
-    },
-    {
-      "id": "2026-12-22-vereinswechsel-regel",
-      "rubrik": "DE",
-      "motiv": "kalender",
-      "datum": "2026-12-22",
-      "titel": "Neue Regel: Vereinswechsel zum 1. Januar ohne Sperre",
-      "teaser": "Wer den Turnverein wechselt, musste bisher oft drei Monate warten. Jetzt gibt es eine Ausnahme.",
-      "text": [
-        "Wer bei Wettkämpfen für einen Verein turnen will, braucht ein Startrecht. Bei einem Wechsel in einen anderen Verein gab es bisher oft eine Sperre von drei Monaten. So lange durfte man im Einzel nicht für den neuen Verein starten.",
-        "Der Deutsche Turner-Bund hat das nun geändert. Wer das Einzelstartrecht für den neuen Verein zum 1. Januar beantragt, wird nicht gesperrt. Das klappt aber nur, wenn der alte Verein das Startrecht für das neue Jahr noch nicht verlängert hat.",
-        "Für Mannschaften gilt die neue Regel nicht. Schon länger gibt es andere Ausnahmen, zum Beispiel wenn jemand gleichzeitig umzieht. Beschlossen wurde die Änderung beim Deutschen Turntag im November."
       ],
       "quelle": "Deutscher Turner-Bund (dtb.de)"
     },
@@ -227,21 +243,6 @@
       "quelle": "Deutscher Turner-Bund (dtb.de)"
     },
     {
-      "id": "2026-12-20-chusovitina-turnschule",
-      "rubrik": "INT",
-      "motiv": "sprung",
-      "datum": "2026-12-20",
-      "titel": "Mit 51 Jahren am Gerät: Chusovitina und ihre Turnschule",
-      "teaser": "Oksana Chusovitina leitet in Usbekistan eine Schule für 151 Turnkinder – und trainiert selbst für ihre neunten Olympischen Spiele.",
-      "text": [
-        "Oksana Chusovitina war schon bei acht Olympischen Spielen dabei. So oft hat das keine andere Turnerin geschafft. Sie ist 51 Jahre alt und will 2028 in Los Angeles noch einmal starten. Das Magazin International Gymnast hat sie jetzt in Taschkent besucht, der Hauptstadt von Usbekistan.",
-        "Dort leitet sie eine Turnschule, die ihren Namen trägt. 151 Kinder und Jugendliche lernen, trainieren, essen und schlafen dort. Es gibt Gerätturnen für Jungen und Mädchen und Rhythmische Sportgymnastik. Wer aufgenommen wird, muss nichts bezahlen.",
-        "Morgens trainiert Chusovitina selbst, neben den Kindern. Nachmittags arbeitet sie für die Schule und hilft beim Training. Die Freude der Kinder gebe ihr viel Energie, erzählt sie.",
-        "Auch in Deutschland kennt man sie gut: Einige Jahre startete sie für das deutsche Team und gewann 2008 in Peking Olympia-Silber am Sprung."
-      ],
-      "quelle": "International Gymnast (intlgymnast.com), en.wikipedia.org"
-    },
-    {
       "id": "2026-12-20-sportlerin-des-jahres",
       "rubrik": "DE",
       "motiv": "medaille",
@@ -258,6 +259,96 @@
     }
   ],
   "wettkaempfe": [
+    {
+      "id": "japan2026-team",
+      "name": "Japanische Mannschafts- und Gerätemeisterschaften",
+      "ort": "Yokkaichi (Japan)",
+      "von": "2026-12-03",
+      "bis": "2026-12-06",
+      "rubrik": "INT",
+      "sparte": "Turnen Männer",
+      "bericht": "Tokushukai mit Olympiasieger Shinnosuke Oka gewann den Mannschaftstitel mit gut sechs Punkten Vorsprung. Tomoharu Tsunogai siegte an Barren und Reck. In einigen Noten stecken 0,1 Punkte Bonus für eine sichere Landung.",
+      "entscheidungen": [
+        {
+          "titel": "Mannschaft",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "Tokushukai Gymnastics",
+              "note": 255.996
+            },
+            {
+              "platz": 2,
+              "name": "Central Sports",
+              "note": 249.828
+            },
+            {
+              "platz": 3,
+              "name": "Nippon Sport Science University",
+              "note": 245.361
+            }
+          ]
+        },
+        {
+          "titel": "Reck",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "Tomoharu Tsunogai",
+              "verein": "Juntendo University",
+              "note": 15.4,
+              "d": 6.2,
+              "e": 9.1
+            },
+            {
+              "platz": 2,
+              "name": "Takaaki Sugino",
+              "verein": "Tokushukai",
+              "note": 15.0,
+              "d": 6.6,
+              "e": 8.4
+            },
+            {
+              "platz": 3,
+              "name": "Shinnosuke Oka",
+              "verein": "Tokushukai",
+              "note": 14.633,
+              "d": 5.9,
+              "e": 8.633
+            }
+          ]
+        },
+        {
+          "titel": "Barren",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "Tomoharu Tsunogai",
+              "verein": "Juntendo University",
+              "note": 15.0,
+              "d": 6.0,
+              "e": 8.9
+            },
+            {
+              "platz": 2,
+              "name": "Daiki Hashimoto",
+              "verein": "Central Sports",
+              "note": 14.433,
+              "d": 5.8,
+              "e": 8.533
+            },
+            {
+              "platz": 3,
+              "name": "Taiki Kakutani",
+              "verein": "Juntendo University",
+              "note": 14.3,
+              "d": 5.5,
+              "e": 8.8
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "dtl2026-aufstiegsfinale",
       "name": "Aufstiegsfinale der Deutschen Turnliga („Supersamstag“)",
@@ -344,34 +435,6 @@
             {
               "platz": 3,
               "name": "KTV Koblenz"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dtl2026-finale-frauen",
-      "name": "DTL-Finale Frauen – Deutsche Mannschaftsmeisterschaft",
-      "ort": "Heidelberg, SNP dome",
-      "von": "2026-11-28",
-      "rubrik": "DTL",
-      "sparte": "Turnen Frauen",
-      "bericht": "Stuttgart gewann gegen Mannheim mit 35:26 Scorepunkten, die Wende kam am Schwebebalken (12:5). Chemnitz-Altendorf holte Bronze mit 37:9 gegen Karlsruhe-Söllingen.",
-      "entscheidungen": [
-        {
-          "titel": "Mannschaft",
-          "podium": [
-            {
-              "platz": 1,
-              "name": "MTV Stuttgart"
-            },
-            {
-              "platz": 2,
-              "name": "TG Mannheim"
-            },
-            {
-              "platz": 3,
-              "name": "TuS Chemnitz-Altendorf"
             }
           ]
         }
@@ -776,6 +839,14 @@
       "info": "Akrobatik mit Partnern. Laut Europäischem Turnverband: 18.–21. März Nachwuchs, 24.–28. März Junioren und Erwachsene."
     },
     {
+      "name": "European Cup Rhythmische Sportgymnastik",
+      "ort": "Varna (Bulgarien)",
+      "von": "2027-04-01",
+      "ebene": "international",
+      "sparte": "RSG",
+      "info": "Laut Wettkampfkalender des Europäischen Turnverbands. Das genaue Ende steht dort noch nicht."
+    },
+    {
       "name": "Saisonstart 1. Bundesliga Männer",
       "von": "2027-04-03",
       "ebene": "national",
@@ -971,136 +1042,136 @@
   "quiz": [
     {
       "rubrik": "INT",
-      "frage": "Für welches Land turnt Nurtan Idrissov?",
+      "frage": "Welcher Verein gewann im Dezember 2026 die japanische Mannschaftsmeisterschaft der Männer?",
       "antworten": [
-        "Usbekistan",
-        "Kasachstan",
-        "Türkei",
-        "Japan"
+        "Central Sports",
+        "Hayabusa S.C.",
+        "Tokushukai",
+        "Juntendo-Universität"
       ],
-      "richtig": 1,
-      "erklaerung": "Er turnt für Kasachstan und wurde bei der WM 2026 in Rotterdam 23. im Mehrkampf."
+      "richtig": 2,
+      "erklaerung": "Tokushukai siegte mit 255,996 Punkten vor Central Sports. Im Team turnte Olympiasieger Shinnosuke Oka."
     },
     {
       "rubrik": "INT",
-      "frage": "Was hat Nurtan Idrissov nach eigener Aussage besonders stark gemacht?",
+      "frage": "An welchen zwei Geräten gewann Tomoharu Tsunogai bei den japanischen Meisterschaften?",
       "antworten": [
-        "Viel schwerere Übungen",
-        "Ein neues Reck",
-        "Ein anderer Verein",
-        "Er ist im Kopf stärker geworden"
+        "Barren und Reck",
+        "Boden und Sprung",
+        "Ringe und Pauschenpferd",
+        "Reck und Boden"
+      ],
+      "richtig": 0,
+      "erklaerung": "Er bekam 15,000 Punkte am Barren und 15,400 Punkte am Reck."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Was ist an Hayabusa S.C. besonders?",
+      "antworten": [
+        "Dort turnen nur Kinder",
+        "Es ist das älteste Team der Welt",
+        "Es trainiert nur draußen",
+        "Es ist Japans erstes Profi-Turnteam"
       ],
       "richtig": 3,
-      "erklaerung": "Vor allem Trainingslager in anderen Ländern haben ihm geholfen. Seine Übungen waren nicht viel schwerer als vorher."
+      "erklaerung": "Das Team gibt es seit April 2026. Hayabusa ist das japanische Wort für Wanderfalke."
     },
     {
       "rubrik": "RSG",
-      "frage": "In welchem Verein begann Margarita Kolosov mit der Rhythmischen Sportgymnastik?",
+      "frage": "Wie viele Tage Pause hat Darja Varfolomeev an Weihnachten?",
       "antworten": [
-        "SC Potsdam",
-        "TSV Schmiden",
-        "TSV Nürnberg",
-        "SC Cottbus"
-      ],
-      "richtig": 0,
-      "erklaerung": "Mit sechs Jahren fing sie beim SC Potsdam an. 2024 wurde sie Olympia-Vierte in Paris."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Was ist bei der TurnGala in diesem Jahr neu?",
-      "antworten": [
-        "Es gibt Noten für die Shows",
-        "Sie findet im Freien statt",
-        "Das Publikum darf bei einer Probe zuschauen",
-        "Es treten nur Kinder auf"
-      ],
-      "richtig": 2,
-      "erklaerung": "Am Nachmittag vor der Premiere am 28. Dezember dürfen Besucher zum ersten Mal bei der Probe dabei sein."
-    },
-    {
-      "rubrik": "TRA",
-      "frage": "Was wurde beim bayerischen Trampolin-Kadertest neben den Sprüngen noch geprüft?",
-      "antworten": [
-        "Schwimmen und Tauchen",
-        "Beweglichkeit, Kraft und Kondition",
-        "Tanzen und Singen",
-        "Nur das Schreiben"
+        "Einen",
+        "Sechs",
+        "Vierzehn",
+        "Dreißig"
       ],
       "richtig": 1,
-      "erklaerung": "Über 60 Talente machten mit. Gute Sprünge brauchen eben auch Kraft und Beweglichkeit."
+      "erklaerung": "Sechs Tage. Sie freut sich darauf, einmal nichts zu tun."
     },
     {
-      "rubrik": "Geschichte",
-      "frage": "Wie viele WM-Medaillen hat Simone Biles gewonnen?",
+      "rubrik": "NW",
+      "frage": "Als was verkleidet traten die Nachwuchsturner beim Schauturnen in Rödental auf?",
       "antworten": [
-        "12",
-        "18",
-        "24",
-        "30"
-      ],
-      "richtig": 3,
-      "erklaerung": "30 WM-Medaillen – mehr hat niemand im Turnen. Dazu kommen 11 Olympia-Medaillen."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Was macht ein Turner beim „Kovacs“ am Reck?",
-      "antworten": [
-        "Doppelsalto rückwärts über die Stange und wieder fassen",
-        "Eine Riesenfelge mit nur einer Hand",
-        "Einen Handstand auf der Stange",
-        "Einen Abgang mit Rolle"
-      ],
-      "richtig": 0,
-      "erklaerung": "Das Element ist nach dem Ungarn Péter Kovács benannt."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Was passiert beim „Unterkreisen“ am Pauschenpferd?",
-      "antworten": [
-        "Der Turner läuft um das Pferd",
-        "Beide Beine schwingen über den Kopf",
-        "Ein Bein wird unter einer Hand hindurch zurückgeführt",
-        "Der Turner sitzt auf dem Pferd"
+        "Als Schneemänner",
+        "Als Roboter",
+        "Als Piraten",
+        "Als Löwen"
       ],
       "richtig": 2,
-      "erklaerung": "Während ein Bein unter der einen Hand durchgeht, stützt die andere Hand."
+      "erklaerung": "Das Motto hieß „Auf ins Abenteuer“. Über 300 Kinder und Jugendliche machten mit."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Zum wievielten Mal in Folge wurde Daiki Hashimoto 2026 Mehrkampf-Weltmeister?",
+      "antworten": [
+        "Zum ersten Mal",
+        "Zum zweiten Mal",
+        "Zum dritten Mal",
+        "Zum vierten Mal"
+      ],
+      "richtig": 3,
+      "erklaerung": "In Rotterdam holte der Japaner seinen vierten WM-Titel im Mehrkampf hintereinander."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Was macht ein Turner beim „Magyar“ am Pauschenpferd?",
+      "antworten": [
+        "Mit Kreis-Flanken über das ganze Pferd wandern",
+        "Einen Salto über das Pferd",
+        "Einen Handstand auf einer Pausche",
+        "Eine Rolle auf dem Pferd"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Element ist nach dem Ungarn Zoltán Magyar benannt."
     },
     {
       "rubrik": "Regeln",
-      "frage": "An welchem Gerät turnst du eine „Rückfallkippe“?",
+      "frage": "An welchem Gerät turnst du eine „Zugstemme“?",
       "antworten": [
         "Boden",
-        "Barren",
+        "Ringe",
         "Pauschenpferd",
         "Sprung"
       ],
       "richtig": 1,
-      "erklaerung": "Du fällst aus dem Stütz rückwärts und kommst mit einer Kippbewegung wieder in den Stütz."
+      "erklaerung": "Du ziehst und drückst dich mit Kraft aus dem Hang in den Stütz."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was passiert bei einem Flick-Flack?",
+      "antworten": [
+        "Du überschlägst dich rückwärts über die Hände",
+        "Du drehst dich auf einem Bein",
+        "Du springst in den Spagat",
+        "Du rollst vorwärts in den Stand"
+      ],
+      "richtig": 0,
+      "erklaerung": "Du springst nach hinten auf die Hände und drückst dich wieder auf die Füße. So heißt auch unsere App!"
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Boden, AK 11/12, Teil 3: Wie viele Kreis-Flanken turnst du aus dem Liegestütz?",
+      "frage": "Boden, AK 11/12, letzte Bahn (Teil 8): Wie viele Flick-Flacks turnst du nach dem zweiten Rondat?",
       "antworten": [
-        "2",
-        "4",
-        "6",
-        "10"
+        "Keinen",
+        "Einen",
+        "Zwei",
+        "Vier"
       ],
-      "richtig": 0,
-      "erklaerung": "Es sind zwei Kreis-Flanken mit geschlossenen Beinen. Zusammen sind sie 0,6 Punkte wert."
+      "richtig": 2,
+      "erklaerung": "Zwei Flick-Flacks und dann ein Strecksprung in den Stand. Jeder Flick-Flack ist 0,5 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Handstand an den Ringen: Wann stoppt die Uhr?",
-    "situation": "Athletiktest der AK 11/12: Ein Turner hebt an den Ringen aus dem Winkelstütz in den Handstand. Nach 7 Sekunden lehnt er sich an die Seile an. Er bleibt aber noch oben, bis 10 Sekunden vorbei sind.",
-    "frage": "Welche Zeit zählt?",
+    "titel": "Vier Saltos am Stück: Was zählt?",
+    "situation": "Athletiktest der AK 11/12: Ein Turner soll Saltos vorwärts gehockt in direkter Folge turnen. Er schafft drei hintereinander. Dann bleibt er stehen, holt Luft und turnt noch einen vierten Salto.",
+    "frage": "Wie viele Punkte bekommt er für diesen Versuch?",
     "antworten": [
-      "10 Sekunden, er war ja die ganze Zeit oben",
-      "Gar keine, der Versuch ist ungültig",
-      "7 Sekunden, das Anlehnen beendet die Zeit"
+      "7 Punkte, denn drei Saltos waren in direkter Folge",
+      "10 Punkte, es waren ja vier Saltos",
+      "2 Punkte, nur der letzte Salto zählt"
     ],
-    "richtig": 2,
-    "erklaerung": "Sobald der Turner sich an die Seile anlehnt, stoppt die Uhr. Es zählen also 7 Sekunden. Für die vollen 10 Punkte muss er 10 Sekunden frei im Handstand bleiben."
+    "richtig": 0,
+    "erklaerung": "Die Saltos müssen direkt aufeinander folgen. Vier in Folge bringen 10 Punkte, drei bringen 7, zwei bringen 4 und einer bringt 2. Der Salto nach der Pause gehört nicht mehr zur Folge."
   },
   "lexikon": [
     {
@@ -1534,9 +1605,31 @@
     {
       "begriff": "Premiere",
       "erklaerung": "Die allererste Aufführung einer Show."
+    },
+    {
+      "begriff": "Schauturnen",
+      "erklaerung": "Eine Vorführung ohne Wertung: Die Gruppen eines Vereins zeigen Familien und Freunden, was sie können."
+    },
+    {
+      "begriff": "Profi",
+      "erklaerung": "Jemand, für den der Sport der Beruf ist."
+    },
+    {
+      "begriff": "Mannschaftsmeisterschaft",
+      "erklaerung": "Ein Wettkampf, bei dem ganze Teams um den Titel turnen. Die Noten der Turner werden zusammengezählt."
     }
   ],
   "quizGestellt": [
+    "Tokushukai Japan Mannschaftsmeister 2026",
+    "Tsunogai Barren Reck Japan 2026",
+    "Hayabusa erstes Profi-Turnteam Japan",
+    "Varfolomeev Weihnachten sechs Tage Pause",
+    "Schauturnen Rödental Piraten",
+    "Hashimoto vierter WM-Mehrkampftitel in Folge 2026",
+    "Magyar Pauschenpferd wandern",
+    "Zugstemme Ringe",
+    "Flick-Flack Bedeutung",
+    "Boden Teil 8 zwei Flick-Flacks AK 11/12",
     "Idrissov Kasachstan",
     "Idrissov mentale Stärke Trainingslager",
     "Kolosov Beginn SC Potsdam",
@@ -1826,19 +1919,10 @@
     "Stalder Schweiz",
     "Dauser Olympia-Silber Tokio 2021",
     "Gerätefinale Bedeutung",
-    "Sprungtisch 1,20 m Überschlag AK 11/12",
-    "Efraimoglou Griechenland Tumbling-Gold",
-    "Efraimoglou 0,4 Vorsprung",
-    "Vasco Peso Tumbling-Weltmeister",
-    "Trampolin-WM 2027 Sofia",
-    "Jahrgangsbesten vier aus sechs Geräten",
-    "Jurtschenko Sprung Rondat",
-    "Biles Element Boden",
-    "Tumbling Bedeutung",
-    "Kür ab AK 12 DJM",
-    "Boden Seitspagat 0,4 AK 11/12"
+    "Sprungtisch 1,20 m Überschlag AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Athletik Salto vorwärts Folge drei Saltos 7 Punkte AK 11/12",
     "Athletik Handstand Ringe Anlehnen beendet Zeit AK 11/12",
     "Hochstarten AK 10 mindestens 54,00 Punkte Deutschland-Pokal",
     "Barren Endnote rechnen ein Bonusteil plus Standbonus 9,1 AK 11/12",
