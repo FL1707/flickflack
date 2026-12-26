@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-25T05:39:41+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-25",
-  "gruss": "Guten Morgen und frohe Weihnachten! Heute haben auch die Stars frei: Darja Varfolomeev genießt sechs Tage Pause. Wir schauen nach Japan, wo die besten Vereine um den Mannschaftstitel geturnt haben, und nach Bayern zu einem Schauturnen mit Piraten und Engeln.",
-  "quizId": "2026-12-25",
+  "aktualisiert": "2026-12-26T05:39:47+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-26",
+  "gruss": "Guten Morgen am zweiten Weihnachtstag! Heute reisen wir in die USA, wo Studenten nach dem alten 10-Punkte-System geturnt haben, und nach Österreich zu Samuel Wachter, der auch in den Ferien trainiert. Außerdem lernt ihr eine Turnerin kennen, die jetzt im Bob durch den Eiskanal saust.",
+  "quizId": "2026-12-26",
   "zahlDesTages": {
-    "zahl": "255,996",
-    "text": "So viele Punkte turnte der japanische Meister Tokushukai mit der Mannschaft. Dafür zählten 18 Übungen: drei an jedem der sechs Geräte."
+    "zahl": "9,925",
+    "text": "So viele Punkte bekam Brandon Dang am Pauschenpferd beim All-Star-Wettkampf in den USA. Dort war 10,0 die Höchstnote – es fehlten ihm also nur 0,075 Punkte."
   },
   "turnerDerWoche": {
     "name": "Karina Schönmaier",
@@ -79,6 +79,81 @@
   },
   "news": [
     {
+      "id": "2026-12-24-wachter-ziele-2027",
+      "rubrik": "NW",
+      "motiv": "sprung",
+      "datum": "2026-12-24",
+      "titel": "Dreimal Neunter, und jetzt? Samuel Wachters Plan für 2027",
+      "teaser": "Der 17-jährige Österreicher bleibt im Wettkampf ganz ruhig – und trainiert auch zwischen Weihnachten und Neujahr.",
+      "text": [
+        "Samuel Wachter aus Österreich hat eine lustige Serie: Beim Europäischen Olympischen Jugendfestival 2025, bei der Junioren-EM 2026 und bei den Olympischen Jugendspielen 2026 in Dakar wurde er im Mehrkampf jedes Mal Neunter. Am Sprung lief es noch besser: Bei der Junioren-EM in Zagreb holte er Silber.",
+        "Sein Geheimnis? Er ist im Wettkampf kaum nervös, erzählt er dem Magazin International Gymnast. Meistens fühlt er sich dann locker und konzentriert. In Dakar steigerte er sich im Finale um fast einen Punkt, obwohl ihm beim Abgang vom Pauschenpferd ein Fehler passierte.",
+        "Pferd und Ringe sind für ihn die schwierigsten Geräte. Am Pferd hat er deshalb schon neue Elemente gelernt. 2027 möchte er im Mehrkampf möglichst nah an 80 Punkte kommen. Und irgendwann will er zu den Olympischen Spielen.",
+        "Über Weihnachten ist er viel bei seiner Familie. Trainiert wird zwischen den Jahren trotzdem. Und die Schule vergisst er auch nicht: Bald steht eine wichtige Prüfung an."
+      ],
+      "quelle": "International Gymnast (intlgymnast.com), Turnsport Austria (turnsport-austria.at)"
+    },
+    {
+      "id": "2026-12-23-klein-turnen-bob",
+      "rubrik": "DE",
+      "motiv": "salto",
+      "datum": "2026-12-23",
+      "titel": "Von der Turnhalle in den Eiskanal: Leona Klein fährt jetzt Bob",
+      "teaser": "Früher turnte sie für Eintracht Frankfurt, heute lenkt sie einen Bob mit Leopardenmuster.",
+      "text": [
+        "Was kann man mit Turnen alles werden? Zum Beispiel Bobpilotin! Leona Klein aus Frankfurt turnte, bis sie 21 war. Als Kind trainierte sie bei der TGS Walldorf, mit 14 Jahren wechselte sie zu Eintracht Frankfurt. Zweimal wurde sie Deutsche Juniorenmeisterin.",
+        "Dann nahm ein Freund sie mit zum Bobtraining. Dort fiel sofort auf, wie viel Schnellkraft sie hat. Zuerst schob sie den Bob an, ein Jahr später saß sie selbst am Steuer. Ende November startete die 25-Jährige in Altenberg zum ersten Mal im Weltcup.",
+        "Beim Lenken half ihr das Gefühl für den eigenen Körper: „Da war das Turnen davor wirklich eine extreme Hilfe“, sagte sie der hessenschau. Am Mittwoch zeigte der Sender einen Film über ihren Weg.",
+        "Man erkennt sie übrigens leicht: Ihr Markenzeichen ist der Leopard. Das Muster hat sie oft selbst auf ihren Bob gemalt."
+      ],
+      "quelle": "hessenschau (hessenschau.de)"
+    },
+    {
+      "id": "2026-12-20-usa-all-star",
+      "rubrik": "INT",
+      "motiv": "reck",
+      "datum": "2026-12-20",
+      "titel": "Westen gegen Osten: Amerikas Studenten turnen um die Zehn",
+      "teaser": "Beim All-Star-Wettkampf in den USA gibt es keine D-Note – dafür die gute alte 10,0 als Traumziel.",
+      "text": [
+        "In den USA turnen viele der besten Männer für ihre Universität. Vor dem Saisonstart im Januar gibt es einen besonderen Wettkampf: Team West gegen Team Ost. Am Sonntag vor Weihnachten gewann der Westen mit 231,475 zu 229,550 Punkten. Insgesamt führt der Osten aber noch mit 3:2 Siegen.",
+        "Das Besondere ist die Wertung. Statt D-Note plus E-Note gibt es höchstens 10,0 Punkte – so wie früher auch bei Olympia. Wer den Abgang sicher steht, bekommt sogar einen kleinen Bonus. Das kennt ihr von eurem Standbonus!",
+        "Die höchste Note des Tages bekam Brandon Dang für seine Übung am Pauschenpferd: 9,925. Max Odden gewann am Reck mit 9,875. Zum wertvollsten Turner wurde Chase Mondi gewählt. Er landete am Boden alle Bahnen sicher und bekam 9,800 Punkte.",
+        "An jedem Gerät turnten vier Männer pro Team. Am Barren war es besonders eng: Da ging es unentschieden aus."
+      ],
+      "quelle": "College Gymnastics Association (collegegym.org), University of Nebraska (huskers.com)"
+    },
+    {
+      "id": "2026-12-21-oesterreich-olympia-rechnen",
+      "rubrik": "INT",
+      "motiv": "zahlen",
+      "datum": "2026-12-21",
+      "titel": "Olympia mit Taschenrechner: Wie viele Punkte braucht man?",
+      "teaser": "Österreichs Sportdirektor hat ausgerechnet, welche Mehrkampf-Punktzahl für Los Angeles 2028 reichen könnte.",
+      "text": [
+        "Im Herbst 2027 geht es bei der WM in Chengdu in China um sehr viele Startplätze für die Olympischen Spiele 2028. Fabian Leimlehner ist Sportdirektor im österreichischen Turnverband. Er rechnet jetzt schon.",
+        "Seine Schätzung: Ein Turner braucht im Mehrkampf ungefähr 78,5 Punkte, um als Einzelstarter einen Platz zu bekommen. Teilt das einmal durch sechs Geräte: Das sind im Schnitt rund 13,1 Punkte pro Übung. Bei den Frauen rechnet er mit etwa 50,3 bis 50,5 Punkten an vier Geräten.",
+        "Österreich hofft auf mindestens zwei Startplätze. Charlize Mörz hat bei der WM 2026 in Rotterdam zum ersten Mal mehr als 50 Punkte geschafft.",
+        "Damit es klappt, reisen die österreichischen Männer Anfang Januar ins Trainingslager nach Fukuoka in Japan. Dort üben sie zusammen mit einigen der besten Turner Asiens."
+      ],
+      "quelle": "Turnsport Austria (turnsport-austria.at)"
+    },
+    {
+      "id": "2026-12-15-gymotion-auswahl",
+      "rubrik": "INT",
+      "motiv": "team",
+      "datum": "2026-12-15",
+      "titel": "Eine Show wie ein Puzzle: 35 Gruppen wollten auf die große Bühne",
+      "teaser": "So sucht die größte Turnshow der Schweiz ihre Gruppen aus – und das Motto blieb geheim.",
+      "text": [
+        "Die Gymotion in Zürich ist die größte Turnshow der Schweiz. Die nächste steigt erst im Januar 2028, aber die Arbeit hat längst begonnen. 35 Gruppen haben sich mit einer Idee beworben: mit einer Zeichnung der Aufstellung, Gedanken zu Kostümen und einem Musikwunsch.",
+        "Eine Sache wussten sie nicht: das Motto. Das hielten die Macher absichtlich geheim, damit alle zuerst ihre eigenen Ideen aufschreiben. Inzwischen ist es verraten. Es heißt „Circles“, also Kreise.",
+        "Acht Gruppen waren sofort dabei. Andere wurden zum Gespräch eingeladen, und danach kamen noch einmal acht dazu. Es gewinnen nicht einfach die 16 besten Ideen. Wie bei einem Puzzle müssen alle Teile zusammenpassen: verschiedene Geräte, Regionen und Musikstücke.",
+        "Im Januar 2027 treffen sich alle zum ersten Mal in der Halle. Welche Übung würdet ihr zum Motto „Kreise“ zeigen? Uns fällt da sofort die Kreis-Flanke ein!"
+      ],
+      "quelle": "Schweizerischer Turnverband (stv-fsg.ch)"
+    },
+    {
       "id": "2026-12-24-varfolomeev-weihnachtspause",
       "rubrik": "RSG",
       "motiv": "rsg",
@@ -92,66 +167,6 @@
         "Habt ihr gerade auch trainingsfrei? Dann macht es wie Darja und genießt die freien Tage!"
       ],
       "quelle": "Flashscore (flashscore.de), Deutscher Turner-Bund (dtb.de)"
-    },
-    {
-      "id": "2026-12-06-japan-mannschaftsmeister",
-      "rubrik": "INT",
-      "motiv": "team",
-      "datum": "2026-12-06",
-      "titel": "Olympiasieger gegen Olympiasieger: Japans Vereine turnen um den Titel",
-      "teaser": "Der Verein Tokushukai gewann Japans Mannschaftsmeisterschaft – mit Shinnosuke Oka im Team und gut sechs Punkten Vorsprung.",
-      "text": [
-        "In Japan turnen einige der besten Turner der Welt. Vom 3. bis 6. Dezember trafen sie sich in der Stadt Yokkaichi zur Mannschaftsmeisterschaft. Es gewann der Verein Tokushukai mit 255,996 Punkten. Im Team stand auch Shinnosuke Oka, der Mehrkampf-Olympiasieger von 2024.",
-        "Zweiter wurde Central Sports mit 249,828 Punkten. Dort turnt Daiki Hashimoto, der Olympiasieger von 2021. Er zeigte als Einziger in seinem Team alle sechs Geräte und kam auf 85,098 Punkte. Das war der beste Mehrkampf des Wettkampfs.",
-        "Auch die einzelnen Geräte wurden entschieden. Tomoharu Tsunogai von der Juntendo-Universität gewann gleich zweimal: am Barren mit 15,000 Punkten und am Reck mit 15,400 Punkten.",
-        "Am Reck sah man gut, wie D-Note und E-Note zusammenspielen. Fusuke Maeda hatte mit 6,9 die schwerste Übung im Finale. Weil die Ausführung aber nur 7,366 Punkte brachte, wurde er Fünfter. Sauber turnen lohnt sich!"
-      ],
-      "quelle": "The Gymternet (thegymter.net)"
-    },
-    {
-      "id": "2026-12-18-hayabusa-profiteam",
-      "rubrik": "INT",
-      "motiv": "reck",
-      "datum": "2026-12-18",
-      "titel": "Hayabusa: Japan hat sein erstes Profi-Turnteam",
-      "teaser": "Ein Olympiasieger von 2004 hat das Team mitgegründet. Im April soll die eigene Halle fertig sein.",
-      "text": [
-        "In Japan turnen viele Stars für Vereine, die zu großen Firmen gehören. Einer davon, Konami, hat sein Turnteam Ende 2024 aber praktisch geschlossen. Deshalb gibt es jetzt etwas Neues: Hayabusa S.C., das erste Profi-Turnteam des Landes. Profi heißt: Turnen ist der Beruf.",
-        "Mitgegründet hat es Hisashi Mizutori. Er gewann 2004 in Athen mit der japanischen Mannschaft Olympia-Gold. Das Team gibt es seit April 2026.",
-        "Zur Mannschaft gehören Kazuma Kaya, der 2024 in Paris Team-Olympiasieger wurde, und Reck-Spezialist Fusuke Maeda. Auch Turnerin Rina Kishi möchte dazukommen.",
-        "Eine eigene Halle wird gerade in der Stadt Kawaguchi gebaut. Sie soll im April öffnen. „Hayabusa“ ist übrigens das japanische Wort für Wanderfalke, einen der schnellsten Vögel der Welt. Ein guter Name für ein Turnteam, oder?"
-      ],
-      "quelle": "The Japan Times (japantimes.co.jp), Gymnastics Coaching (gymnasticscoaching.com), en.wikipedia.org"
-    },
-    {
-      "id": "2026-12-13-schauturnen-roedental",
-      "rubrik": "NW",
-      "motiv": "salto",
-      "datum": "2026-12-13",
-      "titel": "Piraten, Engel und Lava: 300 Kinder beim Schauturnen",
-      "teaser": "In Rödental in Bayern verwandelten 15 Turn- und Tanzgruppen die Halle in eine Abenteuerwelt.",
-      "text": [
-        "Kein Kampfgericht, keine Noten, aber ganz viel Applaus: Am dritten Advent lud die SG Rödental zu ihrem Schauturnen ein. Über 300 Kinder und Jugendliche aus 15 Gruppen machten mit. Das Motto hieß „Auf ins Abenteuer“.",
-        "Die Nachwuchsturner kamen als Piraten in die Halle. Die Leistungsturnerinnen zeigten sich als Engel mit leuchtenden Röcken und Flügeln. Eine andere Gruppe verwandelte den Boden in Lava, und die jungen Turnerinnen flogen sogar ins Weltall.",
-        "Ein Schauturnen ist eine tolle Übung für Wettkämpfe: Man lernt, vor vielen Menschen zu turnen.",
-        "Welches Motto würdet ihr euch für eure Halle aussuchen?"
-      ],
-      "quelle": "SG Rödental (sgroedental.de)"
-    },
-    {
-      "id": "2026-12-16-idrissov-kasachstan",
-      "rubrik": "INT",
-      "motiv": "barren",
-      "datum": "2026-12-16",
-      "titel": "Von Platz 52 ins WM-Finale: Idrissovs großer Sprung",
-      "teaser": "Bei der Junioren-WM landete Nurtan Idrissov aus Kasachstan weit hinten – ein Jahr später stand er bei den Großen im Mehrkampffinale.",
-      "text": [
-        "Nurtan Idrissov ist 19 Jahre alt und turnt für Kasachstan. Bei den Junioren-Weltmeisterschaften 2023 und 2025 kam er in der Mehrkampf-Qualifikation nur auf die Plätze 53 und 52. Im Herbst 2026 startete er zum ersten Mal bei der WM der Erwachsenen in Rotterdam. Dort schaffte er es ins Mehrkampffinale und wurde 23.",
-        "Wie geht das in nur einem Jahr? Im Magazin International Gymnast erzählt er, dass er vor allem im Kopf stärker geworden ist. Geholfen haben ihm Trainingslager in anderen Ländern: fremde Hallen, ungewohnte Geräte, eine neue Stimmung. Seine Übungen waren dagegen gar nicht viel schwerer als vorher.",
-        "Seine Vorbilder turnen im eigenen Team: Milad Karimi und Nariman Kurbanov. Mit ihnen möchte er sich aber noch nicht vergleichen, dafür sei es zu früh.",
-        "Sein großes Ziel ist Olympia 2028 in Los Angeles, am liebsten mit der ganzen Mannschaft. Kasachstan wurde in der WM-Qualifikation Zwölfter. Zwölf Teams dürfen nach Los Angeles – das könnte also richtig spannend werden."
-      ],
-      "quelle": "International Gymnast (intlgymnast.com)"
     },
     {
       "id": "2026-12-13-trampolin-kadertest",
@@ -176,27 +191,12 @@
       "titel": "Blick hinter die Kulissen: Die TurnGala öffnet ihre Probe",
       "teaser": "Am 28. Dezember startet die Show „LUMINA“ – und zum ersten Mal darf das Publikum schon bei der letzten Probe zuschauen.",
       "text": [
-        "In drei Tagen geht es los: Die TurnGala reist wieder durch zwölf Städte in Baden-Württemberg. Die erste Show am 28. Dezember in Villingen-Schwenningen ist schon ausverkauft.",
+        "Übermorgen geht es los: Die TurnGala reist wieder durch zwölf Städte in Baden-Württemberg. Die erste Show am 28. Dezember in Villingen-Schwenningen ist schon ausverkauft.",
         "Dafür gibt es etwas Neues. Am Nachmittag vor der Premiere können Besucher bei der Probe zuschauen. Dann werden einzelne Szenen noch einmal geübt, und Licht und Musik werden aufeinander abgestimmt. Auch Profis müssen also bis zuletzt üben!",
         "Im Programm sind Reck und Stufenbarren, ein Trampolin-Trio vom Olympiastützpunkt Stuttgart und Akrobaten am Schleuderbrett. Frühere Nationalgymnastinnen der Rhythmischen Sportgymnastik zeigen leuchtende LED-Bänder. Durch den Abend führt ein Zauberer.",
         "An den Spielorten dürfen auch Kinder und Showgruppen aus der Region auf die große Bühne. Die Tour endet am 9. Januar in Freiburg."
       ],
       "quelle": "Schwäbischer Turnerbund (stb.de)"
-    },
-    {
-      "id": "2026-12-21-dtb-pokal-25-nationen",
-      "rubrik": "INT",
-      "motiv": "team",
-      "datum": "2026-12-21",
-      "titel": "25 Nationen: Der DTB Pokal wird richtig international",
-      "teaser": "Im März treffen sich Turnteams aus der ganzen Welt in Stuttgart – auch die USA, Japan und China haben sich angemeldet.",
-      "text": [
-        "Das Teilnehmerfeld für den DTB Pokal in Stuttgart steht fest. Vom 11. bis 14. März 2027 kommen Turnerinnen und Turner aus 25 Nationen in die Porsche-Arena. Es ist schon die 42. Ausgabe.",
-        "Neben Deutschland sind zum Beispiel die USA, Japan, China, Großbritannien, Italien und Brasilien dabei. Auch Australien, Indien, Kasachstan und Mexiko reisen an. Für manche Teams ist das ein ganz schön langer Weg!",
-        "Los geht es laut Ticketverkauf am Donnerstagabend mit dem Mannschaftswettkampf der Männer. Am Freitagabend folgen die Frauen. Am Samstag steht der Mixed Cup an, und am Sonntag werden die Gerätefinals geturnt.",
-        "Welche Turnerinnen und Turner die Länder schicken, ist noch nicht bekannt. Die Namen kommen später."
-      ],
-      "quelle": "Schwäbischer Turnerbund (stb.de), Easy Ticket Service"
     },
     {
       "id": "2026-12-22-quaas-podcast",
@@ -259,6 +259,101 @@
     }
   ],
   "wettkaempfe": [
+    {
+      "id": "usa2026-all-star",
+      "name": "All-Star-Wettkampf der US-Universitäten",
+      "ort": "USA (online übertragen)",
+      "von": "2026-12-20",
+      "rubrik": "INT",
+      "sparte": "Turnen Männer",
+      "bericht": "Team West schlug Team Ost und verkürzte im Gesamtstand auf 2:3 Siege. Geturnt wurde nach einem 10-Punkte-System, deshalb sind die Noten niedriger als bei internationalen Wettkämpfen.",
+      "entscheidungen": [
+        {
+          "titel": "Mannschaft",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "Team West",
+              "note": 231.475
+            },
+            {
+              "platz": 2,
+              "name": "Team Ost",
+              "note": 229.55
+            }
+          ]
+        },
+        {
+          "titel": "Pauschenpferd",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "Brandon Dang",
+              "verein": "Illinois",
+              "note": 9.925
+            },
+            {
+              "platz": 2,
+              "name": "Colby Aranda",
+              "verein": "Oklahoma",
+              "note": 9.8
+            },
+            {
+              "platz": 3,
+              "name": "Peyton Cramer",
+              "verein": "Penn State",
+              "note": 9.675
+            }
+          ]
+        },
+        {
+          "titel": "Reck",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "Max Odden",
+              "verein": "Nebraska",
+              "note": 9.875
+            },
+            {
+              "platz": 2,
+              "name": "Luke Tully",
+              "verein": "William & Mary",
+              "note": 9.825
+            },
+            {
+              "platz": 3,
+              "name": "Tate Costa",
+              "verein": "Illinois",
+              "note": 9.8
+            }
+          ]
+        },
+        {
+          "titel": "Boden",
+          "podium": [
+            {
+              "platz": 1,
+              "name": "Chase Mondi",
+              "verein": "Nebraska",
+              "note": 9.8
+            },
+            {
+              "platz": 2,
+              "name": "Nico Hamilton",
+              "verein": "Oklahoma",
+              "note": 9.65
+            },
+            {
+              "platz": 3,
+              "name": "Rome Whimpey",
+              "verein": "Nebraska",
+              "note": 9.55
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "japan2026-team",
       "name": "Japanische Mannschafts- und Gerätemeisterschaften",
@@ -407,34 +502,6 @@
               "platz": 3,
               "name": "USC München",
               "note": 244.6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dtl2026-finale-maenner",
-      "name": "DTL-Finale Männer – Deutsche Mannschaftsmeisterschaft",
-      "ort": "Heidelberg, SNP dome",
-      "von": "2026-11-28",
-      "rubrik": "DTL",
-      "sparte": "Turnen Männer",
-      "bericht": "Straubenhardt schlug Cottbus mit 42:24 Scorepunkten (8:4 Gerätepunkte) und holte den vierten Titel in Folge. Koblenz gewann Bronze mit 40:27 gegen die TG Saar.",
-      "entscheidungen": [
-        {
-          "titel": "Mannschaft",
-          "podium": [
-            {
-              "platz": 1,
-              "name": "KTV Straubenhardt"
-            },
-            {
-              "platz": 2,
-              "name": "SC Cottbus"
-            },
-            {
-              "platz": 3,
-              "name": "KTV Koblenz"
             }
           ]
         }
@@ -1042,136 +1109,136 @@
   "quiz": [
     {
       "rubrik": "INT",
-      "frage": "Welcher Verein gewann im Dezember 2026 die japanische Mannschaftsmeisterschaft der Männer?",
+      "frage": "Was ist beim All-Star-Wettkampf der US-Studenten anders als bei einer WM?",
       "antworten": [
-        "Central Sports",
-        "Hayabusa S.C.",
-        "Tokushukai",
-        "Juntendo-Universität"
-      ],
-      "richtig": 2,
-      "erklaerung": "Tokushukai siegte mit 255,996 Punkten vor Central Sports. Im Team turnte Olympiasieger Shinnosuke Oka."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "An welchen zwei Geräten gewann Tomoharu Tsunogai bei den japanischen Meisterschaften?",
-      "antworten": [
-        "Barren und Reck",
-        "Boden und Sprung",
-        "Ringe und Pauschenpferd",
-        "Reck und Boden"
-      ],
-      "richtig": 0,
-      "erklaerung": "Er bekam 15,000 Punkte am Barren und 15,400 Punkte am Reck."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Was ist an Hayabusa S.C. besonders?",
-      "antworten": [
-        "Dort turnen nur Kinder",
-        "Es ist das älteste Team der Welt",
-        "Es trainiert nur draußen",
-        "Es ist Japans erstes Profi-Turnteam"
-      ],
-      "richtig": 3,
-      "erklaerung": "Das Team gibt es seit April 2026. Hayabusa ist das japanische Wort für Wanderfalke."
-    },
-    {
-      "rubrik": "RSG",
-      "frage": "Wie viele Tage Pause hat Darja Varfolomeev an Weihnachten?",
-      "antworten": [
-        "Einen",
-        "Sechs",
-        "Vierzehn",
-        "Dreißig"
+        "Es wird draußen geturnt",
+        "Die Höchstnote ist 10,0",
+        "Es gibt nur drei Geräte",
+        "Die Zuschauer vergeben die Noten"
       ],
       "richtig": 1,
-      "erklaerung": "Sechs Tage. Sie freut sich darauf, einmal nichts zu tun."
+      "erklaerung": "Dort gibt es keine offene D-Note. Mehr als 10,0 Punkte sind nicht möglich."
     },
     {
-      "rubrik": "NW",
-      "frage": "Als was verkleidet traten die Nachwuchsturner beim Schauturnen in Rödental auf?",
-      "antworten": [
-        "Als Schneemänner",
-        "Als Roboter",
-        "Als Piraten",
-        "Als Löwen"
-      ],
-      "richtig": 2,
-      "erklaerung": "Das Motto hieß „Auf ins Abenteuer“. Über 300 Kinder und Jugendliche machten mit."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Zum wievielten Mal in Folge wurde Daiki Hashimoto 2026 Mehrkampf-Weltmeister?",
-      "antworten": [
-        "Zum ersten Mal",
-        "Zum zweiten Mal",
-        "Zum dritten Mal",
-        "Zum vierten Mal"
-      ],
-      "richtig": 3,
-      "erklaerung": "In Rotterdam holte der Japaner seinen vierten WM-Titel im Mehrkampf hintereinander."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Was macht ein Turner beim „Magyar“ am Pauschenpferd?",
-      "antworten": [
-        "Mit Kreis-Flanken über das ganze Pferd wandern",
-        "Einen Salto über das Pferd",
-        "Einen Handstand auf einer Pausche",
-        "Eine Rolle auf dem Pferd"
-      ],
-      "richtig": 0,
-      "erklaerung": "Das Element ist nach dem Ungarn Zoltán Magyar benannt."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "An welchem Gerät turnst du eine „Zugstemme“?",
+      "rubrik": "INT",
+      "frage": "An welchem Gerät turnte Brandon Dang die beste Note des Tages?",
       "antworten": [
         "Boden",
         "Ringe",
-        "Pauschenpferd",
-        "Sprung"
+        "Reck",
+        "Pauschenpferd"
+      ],
+      "richtig": 3,
+      "erklaerung": "Er bekam 9,925 Punkte – die höchste Note des ganzen Wettkampfs."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Welchen Platz belegte Samuel Wachter bei drei großen Wettkämpfen im Mehrkampf?",
+      "antworten": [
+        "Immer Platz 9",
+        "Immer Platz 1",
+        "Immer Platz 4",
+        "Immer Platz 20"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Österreicher wurde beim Jugendfestival, bei der Junioren-EM und bei den Olympischen Jugendspielen jeweils Neunter."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "In welcher Sportart startet die frühere Turnerin Leona Klein heute?",
+      "antworten": [
+        "Skispringen",
+        "Eiskunstlauf",
+        "Bob",
+        "Biathlon"
+      ],
+      "richtig": 2,
+      "erklaerung": "Sie lenkt einen Bob. Ihr Markenzeichen ist das Leopardenmuster."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Was wussten die Gruppen bei ihrer Bewerbung für die Gymotion 2028 nicht?",
+      "antworten": [
+        "Den Ort der Show",
+        "Das Motto der Show",
+        "Das Land der Show",
+        "Dass es Musik gibt"
       ],
       "richtig": 1,
-      "erklaerung": "Du ziehst und drückst dich mit Kraft aus dem Hang in den Stütz."
+      "erklaerung": "Das Motto „Circles“ (Kreise) blieb geheim, damit alle zuerst eigene Ideen entwickeln."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Wo eröffnete Friedrich Ludwig Jahn 1811 den ersten öffentlichen Turnplatz?",
+      "antworten": [
+        "In München am Olympiaberg",
+        "In Hamburg am Hafen",
+        "In Leipzig am Bahnhof",
+        "In Berlin in der Hasenheide"
+      ],
+      "richtig": 3,
+      "erklaerung": "Der Turnplatz lag in der Berliner Hasenheide. Deshalb nennt man Jahn auch „Turnvater“."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Womit beginnt ein Jurtschenko-Sprung?",
+      "antworten": [
+        "Mit einem Rondat aufs Sprungbrett",
+        "Mit einer Rolle vorwärts",
+        "Mit einem Handstand auf der Matte",
+        "Mit einem Spagatsprung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Danach folgt ein Flick-Flack auf den Tisch. Benannt ist der Sprung nach Natalja Jurtschenko."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Was passiert bei einem Flick-Flack?",
+      "frage": "Wie kommst du beim „Schweizer“ in den Handstand?",
       "antworten": [
-        "Du überschlägst dich rückwärts über die Hände",
-        "Du drehst dich auf einem Bein",
-        "Du springst in den Spagat",
-        "Du rollst vorwärts in den Stand"
+        "Mit Schwung aus dem Hang",
+        "Mit gebeugten Armen und geschlossenen Beinen",
+        "Mit gestreckten Armen und gegrätschten Beinen",
+        "Mit einem Salto"
+      ],
+      "richtig": 2,
+      "erklaerung": "Du hebst dich langsam nur mit Kraft hoch. Mit gebeugten Armen wäre es ein Drücker."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Welches Handgerät gehört zur Rhythmischen Sportgymnastik?",
+      "antworten": [
+        "Der Reifen",
+        "Der Schläger",
+        "Der Speer",
+        "Der Puck"
       ],
       "richtig": 0,
-      "erklaerung": "Du springst nach hinten auf die Hände und drückst dich wieder auf die Füße. So heißt auch unsere App!"
+      "erklaerung": "Außerdem gibt es Ball, Keulen und Band."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Boden, AK 11/12, letzte Bahn (Teil 8): Wie viele Flick-Flacks turnst du nach dem zweiten Rondat?",
+      "frage": "Ringe, AK 11/12, Teil 2: Welche zwei Positionen hältst du je 2 Sekunden?",
       "antworten": [
-        "Keinen",
-        "Einen",
-        "Zwei",
-        "Vier"
+        "Kreuzhang und Kopfstand",
+        "Standwaage und Spagat",
+        "Liegestütz und Brücke",
+        "Winkelstütz und Grätschwinkelstütz"
       ],
-      "richtig": 2,
-      "erklaerung": "Zwei Flick-Flacks und dann ein Strecksprung in den Stand. Jeder Flick-Flack ist 0,5 Punkte wert."
+      "richtig": 3,
+      "erklaerung": "Dazwischen hebst du dich in die Schweizeransatzposition. Die beiden Halteteile sind je 0,6 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Vier Saltos am Stück: Was zählt?",
-    "situation": "Athletiktest der AK 11/12: Ein Turner soll Saltos vorwärts gehockt in direkter Folge turnen. Er schafft drei hintereinander. Dann bleibt er stehen, holt Luft und turnt noch einen vierten Salto.",
-    "frage": "Wie viele Punkte bekommt er für diesen Versuch?",
+    "titel": "Arme hoch! Aber bitte gestreckt",
+    "situation": "Athletiktest der AK 11/12, Test 7b: Ein Turner hält einen Gymnastikstab im Kammgriff und öffnet den Arm-Rumpf-Winkel über 180°. Er hält die Position volle 10 Sekunden. Dabei sind seine Arme aber gebeugt.",
+    "frage": "Wie viele Punkte bekommt er?",
     "antworten": [
-      "7 Punkte, denn drei Saltos waren in direkter Folge",
-      "10 Punkte, es waren ja vier Saltos",
-      "2 Punkte, nur der letzte Salto zählt"
+      "10 Punkte, denn er hat 10 Sekunden gehalten",
+      "5 Punkte, weil nur die Hälfte stimmt",
+      "0 Punkte, denn die Arme waren gebeugt"
     ],
-    "richtig": 0,
-    "erklaerung": "Die Saltos müssen direkt aufeinander folgen. Vier in Folge bringen 10 Punkte, drei bringen 7, zwei bringen 4 und einer bringt 2. Der Salto nach der Pause gehört nicht mehr zur Folge."
+    "richtig": 2,
+    "erklaerung": "Bei diesem Test zählt nur die Position mit gestreckten Armen. Gebeugte Arme bedeuten 0 Punkte – auch wenn Zeit und Winkel stimmen."
   },
   "lexikon": [
     {
@@ -1617,9 +1684,27 @@
     {
       "begriff": "Mannschaftsmeisterschaft",
       "erklaerung": "Ein Wettkampf, bei dem ganze Teams um den Titel turnen. Die Noten der Turner werden zusammengezählt."
+    },
+    {
+      "begriff": "10-Punkte-System",
+      "erklaerung": "Eine Wertung, bei der 10,0 die Höchstnote ist. Bei großen internationalen Wettkämpfen gibt es sie seit 2006 nicht mehr – dort zählen D-Note und E-Note zusammen."
+    },
+    {
+      "begriff": "Schnellkraft",
+      "erklaerung": "Die Fähigkeit, in ganz kurzer Zeit viel Kraft einzusetzen. Turner brauchen sie zum Beispiel beim Absprung."
     }
   ],
   "quizGestellt": [
+    "US-All-Star 10-Punkte-System",
+    "Dang Pauschenpferd 9,925",
+    "Wachter dreimal Platz neun Mehrkampf",
+    "Leona Klein Turnen Bob",
+    "Gymotion 2028 Motto geheim",
+    "Jahn Turnplatz Hasenheide 1811",
+    "Jurtschenko Rondat Sprungbrett",
+    "Schweizer Bedeutung",
+    "RSG Handgerät Reifen",
+    "Ringe Teil 2 zwei Halteteile AK 11/12",
     "Tokushukai Japan Mannschaftsmeister 2026",
     "Tsunogai Barren Reck Japan 2026",
     "Hayabusa erstes Profi-Turnteam Japan",
@@ -1909,19 +1994,10 @@
     "Seitz WM-Bronze 2018 Doha",
     "Kleines Finale Bedeutung",
     "Boden Männer 70 Sekunden international",
-    "Ringe Drücker 2,0 AK 11/12",
-    "Hang und Stütz Unterschied",
-    "DTL-Finale Männer 18 Uhr",
-    "Nachwuchsbundesliga Heidelberg morgens",
-    "Gymnaestrada 2027 Lissabon",
-    "Gymnaestrada neun Berliner Vereine",
-    "DTL-Finale RSG 17:30 Uhr",
-    "Stalder Schweiz",
-    "Dauser Olympia-Silber Tokio 2021",
-    "Gerätefinale Bedeutung",
-    "Sprungtisch 1,20 m Überschlag AK 11/12"
+    "Ringe Drücker 2,0 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Athletik Test 7b Stab gebeugte Arme 0 Punkte AK 11/12",
     "Athletik Salto vorwärts Folge drei Saltos 7 Punkte AK 11/12",
     "Athletik Handstand Ringe Anlehnen beendet Zeit AK 11/12",
     "Hochstarten AK 10 mindestens 54,00 Punkte Deutschland-Pokal",
