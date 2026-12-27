@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-26T05:39:47+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-26",
-  "gruss": "Guten Morgen am zweiten Weihnachtstag! Heute reisen wir in die USA, wo Studenten nach dem alten 10-Punkte-System geturnt haben, und nach Österreich zu Samuel Wachter, der auch in den Ferien trainiert. Außerdem lernt ihr eine Turnerin kennen, die jetzt im Bob durch den Eiskanal saust.",
-  "quizId": "2026-12-26",
+  "aktualisiert": "2026-12-27T05:39:42+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-27",
+  "gruss": "Guten Morgen! Morgen hebt sich der Vorhang für die TurnGala, und wir zeigen euch, wie Kinder aus zwölf Städten dort auf die große Bühne kommen. Außerdem erfahrt ihr, wo es 2027 noch freie Turncamp-Plätze für Jungs gibt und wer weltweit nationale Mehrkampfmeister geworden sind.",
+  "quizId": "2026-12-27",
   "zahlDesTages": {
-    "zahl": "9,925",
-    "text": "So viele Punkte bekam Brandon Dang am Pauschenpferd beim All-Star-Wettkampf in den USA. Dort war 10,0 die Höchstnote – es fehlten ihm also nur 0,075 Punkte."
+    "zahl": "18",
+    "text": "So viele Shows zeigt die TurnGala vom 28. Dezember bis zum 9. Januar – in zwölf Städten und nur 13 Tagen. An sechs Orten wird sogar zweimal am Tag geturnt."
   },
   "turnerDerWoche": {
     "name": "Karina Schönmaier",
@@ -79,19 +79,92 @@
   },
   "news": [
     {
-      "id": "2026-12-24-wachter-ziele-2027",
-      "rubrik": "NW",
-      "motiv": "sprung",
-      "datum": "2026-12-24",
-      "titel": "Dreimal Neunter, und jetzt? Samuel Wachters Plan für 2027",
-      "teaser": "Der 17-jährige Österreicher bleibt im Wettkampf ganz ruhig – und trainiert auch zwischen Weihnachten und Neujahr.",
+      "id": "2026-12-27-turngala-kinder",
+      "rubrik": "DE",
+      "motiv": "team",
+      "datum": "2026-12-27",
+      "titel": "Morgen geht es los: Bei der TurnGala machen Kinder den Anfang",
+      "teaser": "Zwölf Städte, 18 Shows – und in jeder Stadt eröffnet eine andere Kindergruppe das Programm.",
       "text": [
-        "Samuel Wachter aus Österreich hat eine lustige Serie: Beim Europäischen Olympischen Jugendfestival 2025, bei der Junioren-EM 2026 und bei den Olympischen Jugendspielen 2026 in Dakar wurde er im Mehrkampf jedes Mal Neunter. Am Sprung lief es noch besser: Bei der Junioren-EM in Zagreb holte er Silber.",
-        "Sein Geheimnis? Er ist im Wettkampf kaum nervös, erzählt er dem Magazin International Gymnast. Meistens fühlt er sich dann locker und konzentriert. In Dakar steigerte er sich im Finale um fast einen Punkt, obwohl ihm beim Abgang vom Pauschenpferd ein Fehler passierte.",
-        "Pferd und Ringe sind für ihn die schwierigsten Geräte. Am Pferd hat er deshalb schon neue Elemente gelernt. 2027 möchte er im Mehrkampf möglichst nah an 80 Punkte kommen. Und irgendwann will er zu den Olympischen Spielen.",
-        "Über Weihnachten ist er viel bei seiner Familie. Trainiert wird zwischen den Jahren trotzdem. Und die Schule vergisst er auch nicht: Bald steht eine wichtige Prüfung an."
+        "Morgen Abend startet die TurnGala „LUMINA“ in Villingen-Schwenningen. Bevor die Profis auf die Bühne kommen, sind die Jüngsten dran: Das „Kinderbild“ eröffnet jede Show. In jeder Stadt turnt dafür eine andere Kindergruppe aus der Gegend. Die Grundidee ist überall gleich, aber jede Gruppe macht etwas Eigenes daraus.",
+        "Regisseur Marc Klein findet das wichtig. Die Gruppen aus der Region sind für ihn „kein Zusatzprogramm, sondern ein fester Bestandteil der TurnGala“.",
+        "Im Programm steckt diesmal besonders viel Turnen: Reck, Stufenbarren, Trampolin, Rhythmische Sportgymnastik und Rope Skipping mit leuchtenden Seilen. Knifflig ist, dass jede Halle anders ist. Für Reck, Trampolin und Schleuderbrett muss das Team deshalb an jedem Ort genau planen, wie hoch und wie breit der Platz ist.",
+        "Die TurnGala gibt es schon seit 1987. Damals fand sie in Sindelfingen statt. Seit 1999 reist sie jedes Jahr rund um Silvester durchs Land. Schluss ist diesmal am 9. Januar in Freiburg."
       ],
-      "quelle": "International Gymnast (intlgymnast.com), Turnsport Austria (turnsport-austria.at)"
+      "quelle": "Schwäbischer Turnerbund (stb.de)"
+    },
+    {
+      "id": "2026-12-14-turncamps-osterburg",
+      "rubrik": "NW",
+      "motiv": "reck",
+      "datum": "2026-12-14",
+      "titel": "Turnen in den Ferien: Für Jungs gibt es noch Camp-Plätze",
+      "teaser": "Sechs Wochen Turncamp plant Sachsen-Anhalt für 2027 – zwei davon sind schon ausgebucht.",
+      "text": [
+        "Sechs Stunden Training am Tag, und danach Freizeit mit anderen Turnkindern: Das sind die Turncamps in Osterburg in Sachsen-Anhalt. 2027 soll es wieder sechs Camp-Wochen geben, vier im Sommer und zwei im Herbst. Gewohnt wird in der Landessportschule, trainiert in einer eigenen Gerätturnhalle.",
+        "Die ersten beiden Sommerwochen im Juli sind schon ausgebucht. Für die anderen vier Wochen gab es Mitte Dezember noch Plätze für Jungs. Mädchen kommen dort zurzeit nur auf die Warteliste.",
+        "Diese Wochen waren für Turner noch offen: 25. bis 31. Juli, 1. bis 7. August, 10. bis 16. Oktober und 17. bis 23. Oktober. Vergleicht die Termine aber zuerst mit euren Schulferien. Wenn ihr Lust habt, sprecht mit euren Eltern und eurem Trainer darüber."
+      ],
+      "quelle": "Landesturnverband Sachsen-Anhalt (landesturnverband-sachsen-anhalt.de)"
+    },
+    {
+      "id": "2026-12-19-klessing-weihnachtsturnen",
+      "rubrik": "DE",
+      "motiv": "ringe",
+      "datum": "2026-12-19",
+      "titel": "Letzter Auftritt zu Hause: Der „Herr der Ringe“ sagt Tschüss",
+      "teaser": "Nick Klessing wollte sich beim Weihnachtsturnen in Halle noch einmal von seinem Publikum verabschieden.",
+      "text": [
+        "14 Jahre lang hat Nick Klessing beim SV Halle trainiert. Nun ist Schluss mit dem Leistungssport. Für den 19. Dezember plante der 28-Jährige noch einen letzten Auftritt in seiner Heimhalle: beim Weihnachtsturnen des Vereins.",
+        "Die Ringe waren immer sein bestes Gerät. 2016 gewann er dort als erster deutscher Turner Gold bei einer Junioren-EM. 2019 turnte er im WM-Finale in Stuttgart. „Das war mein Karrierehöhepunkt. Die WM im eigenen Land, die Familie vor Ort“, sagte er der Mitteldeutschen Zeitung.",
+        "Es lief nicht immer glatt. Seine Laufbahn nennt er selbst eine „wilde Achterbahnfahrt“. Aber das Ende war schön: Im November wurde er mit der KTV Straubenhardt noch einmal Deutscher Mannschaftsmeister."
+      ],
+      "quelle": "Mitteldeutsche Zeitung, Landesturnverband Sachsen-Anhalt"
+    },
+    {
+      "id": "2026-12-22-oesterreich-wahl",
+      "rubrik": "INT",
+      "motiv": "medaille",
+      "datum": "2026-12-22",
+      "titel": "Österreich wählt: Zum ersten Mal gibt es ein „Team des Jahres“",
+      "teaser": "Turner, Akrobatinnen und Trampolinspringer stehen zur Wahl – abgestimmt wird bis zum 8. Januar.",
+      "text": [
+        "Nicht nur in Deutschland werden gerade die Besten des Turnjahres gesucht. Auch Österreich wählt die Turnsportlerin und den Turnsportler des Jahres. Neu ist 2026 eine dritte Gruppe: das Team des Jahres.",
+        "Bei den Männern gibt es drei Kandidaten. Samuel Wachter gewann bei der Junioren-EM Silber am Sprung. Martin Miggitsch holte am Boden seine ersten beiden Weltcup-Medaillen. Und Gino Vetter turnte als einziger Österreicher bei der WM in Rotterdam.",
+        "Bei den Teams treten ganz verschiedene Sportarten gegeneinander an: ein Duo aus der Sportakrobatik, die Juniorinnen im Team-Turnen und ein Synchron-Duo vom Trampolin.",
+        "Die Regel ist einfach: Die Stimmen aus dem Internet zählen zur Hälfte, die andere Hälfte entscheidet eine Fachjury. Wen hättet ihr gewählt?"
+      ],
+      "quelle": "Turnsport Austria (turnsport-austria.at)"
+    },
+    {
+      "id": "2026-12-17-schweiz-nationalkader",
+      "rubrik": "INT",
+      "motiv": "barren",
+      "datum": "2026-12-17",
+      "titel": "Aufstieg geschafft: Zwei Schweizer springen ins A-Kader",
+      "teaser": "Mattia Piffaretti und Dominic Tamsel gehören 2027 zur höchsten Kadergruppe der Schweiz.",
+      "text": [
+        "Im Dezember werden in vielen Ländern die Kader für das neue Jahr eingeteilt. Die Schweiz hat ihre Liste am 17. Dezember veröffentlicht. Es gibt die Gruppen A, B und C, und A ist die höchste.",
+        "Zwei Turner haben den Sprung nach ganz oben geschafft: Mattia Piffaretti und Dominic Tamsel. Der Verband lobt ihre starken Leistungen und ihre Medaillen in der vergangenen Saison.",
+        "Im A-Kader stehen damit sechs Männer und eine Frau. Dazu gehören auch Noe Seifert, Florian Langenegger und Matteo Giubellini. Die einzige Turnerin ist Lena Bickel.",
+        "Die Schweizer Männer hatten ein tolles Jahr: Bei der EM in Zagreb gewann das Team Bronze, bei der WM in Rotterdam wurde es Fünfter. Damit sind sie auch für die WM 2027 in Chengdu qualifiziert."
+      ],
+      "quelle": "Schweizerischer Turnverband (stv-fsg.ch)"
+    },
+    {
+      "id": "2026-12-09-landesmeister-2026",
+      "rubrik": "INT",
+      "motiv": "zahlen",
+      "datum": "2026-12-09",
+      "titel": "Von Argentinien bis Wales: Das sind die Mehrkampfmeister 2026",
+      "teaser": "Eine Turn-Webseite hat die nationalen Meister aus fast 50 Verbänden gesammelt – auch viele Stars sind dabei.",
+      "text": [
+        "Wer ist in seinem Land der beste Mehrkämpfer? Die Webseite The Gymternet hat für 2026 eine riesige Liste gemacht. Darin stehen die Meisterinnen und Meister im Mehrkampf aus fast 50 Verbänden. England, Schottland und Wales werden sogar einzeln gezählt.",
+        "Für Deutschland stehen Radomyr Stelmakh und Silja Stöhr auf der Liste. In Japan war Daiki Hashimoto wieder vorne, in Kanada Félix Dolci, in Großbritannien Joe Fraser und in der Schweiz Matteo Giubellini.",
+        "Bei den Frauen findet man zum Beispiel Flavia Saraiva aus Brasilien, Naomi Visser aus den Niederlanden und Ruby Evans aus Großbritannien.",
+        "Ein Tipp für die Ferien: Sucht euch fünf Länder aus und findet sie auf der Weltkarte. Geturnt wird wirklich fast überall, auch in Island, Singapur und Neuseeland!"
+      ],
+      "quelle": "The Gymternet (thegymter.net)"
     },
     {
       "id": "2026-12-23-klein-turnen-bob",
@@ -103,7 +176,7 @@
       "text": [
         "Was kann man mit Turnen alles werden? Zum Beispiel Bobpilotin! Leona Klein aus Frankfurt turnte, bis sie 21 war. Als Kind trainierte sie bei der TGS Walldorf, mit 14 Jahren wechselte sie zu Eintracht Frankfurt. Zweimal wurde sie Deutsche Juniorenmeisterin.",
         "Dann nahm ein Freund sie mit zum Bobtraining. Dort fiel sofort auf, wie viel Schnellkraft sie hat. Zuerst schob sie den Bob an, ein Jahr später saß sie selbst am Steuer. Ende November startete die 25-Jährige in Altenberg zum ersten Mal im Weltcup.",
-        "Beim Lenken half ihr das Gefühl für den eigenen Körper: „Da war das Turnen davor wirklich eine extreme Hilfe“, sagte sie der hessenschau. Am Mittwoch zeigte der Sender einen Film über ihren Weg.",
+        "Beim Lenken half ihr das Gefühl für den eigenen Körper: „Da war das Turnen davor wirklich eine extreme Hilfe“, sagte sie der hessenschau. Am 23. Dezember zeigte der Sender einen Film über ihren Weg.",
         "Man erkennt sie übrigens leicht: Ihr Markenzeichen ist der Leopard. Das Muster hat sie oft selbst auf ihren Bob gemalt."
       ],
       "quelle": "hessenschau (hessenschau.de)"
@@ -124,36 +197,6 @@
       "quelle": "College Gymnastics Association (collegegym.org), University of Nebraska (huskers.com)"
     },
     {
-      "id": "2026-12-21-oesterreich-olympia-rechnen",
-      "rubrik": "INT",
-      "motiv": "zahlen",
-      "datum": "2026-12-21",
-      "titel": "Olympia mit Taschenrechner: Wie viele Punkte braucht man?",
-      "teaser": "Österreichs Sportdirektor hat ausgerechnet, welche Mehrkampf-Punktzahl für Los Angeles 2028 reichen könnte.",
-      "text": [
-        "Im Herbst 2027 geht es bei der WM in Chengdu in China um sehr viele Startplätze für die Olympischen Spiele 2028. Fabian Leimlehner ist Sportdirektor im österreichischen Turnverband. Er rechnet jetzt schon.",
-        "Seine Schätzung: Ein Turner braucht im Mehrkampf ungefähr 78,5 Punkte, um als Einzelstarter einen Platz zu bekommen. Teilt das einmal durch sechs Geräte: Das sind im Schnitt rund 13,1 Punkte pro Übung. Bei den Frauen rechnet er mit etwa 50,3 bis 50,5 Punkten an vier Geräten.",
-        "Österreich hofft auf mindestens zwei Startplätze. Charlize Mörz hat bei der WM 2026 in Rotterdam zum ersten Mal mehr als 50 Punkte geschafft.",
-        "Damit es klappt, reisen die österreichischen Männer Anfang Januar ins Trainingslager nach Fukuoka in Japan. Dort üben sie zusammen mit einigen der besten Turner Asiens."
-      ],
-      "quelle": "Turnsport Austria (turnsport-austria.at)"
-    },
-    {
-      "id": "2026-12-15-gymotion-auswahl",
-      "rubrik": "INT",
-      "motiv": "team",
-      "datum": "2026-12-15",
-      "titel": "Eine Show wie ein Puzzle: 35 Gruppen wollten auf die große Bühne",
-      "teaser": "So sucht die größte Turnshow der Schweiz ihre Gruppen aus – und das Motto blieb geheim.",
-      "text": [
-        "Die Gymotion in Zürich ist die größte Turnshow der Schweiz. Die nächste steigt erst im Januar 2028, aber die Arbeit hat längst begonnen. 35 Gruppen haben sich mit einer Idee beworben: mit einer Zeichnung der Aufstellung, Gedanken zu Kostümen und einem Musikwunsch.",
-        "Eine Sache wussten sie nicht: das Motto. Das hielten die Macher absichtlich geheim, damit alle zuerst ihre eigenen Ideen aufschreiben. Inzwischen ist es verraten. Es heißt „Circles“, also Kreise.",
-        "Acht Gruppen waren sofort dabei. Andere wurden zum Gespräch eingeladen, und danach kamen noch einmal acht dazu. Es gewinnen nicht einfach die 16 besten Ideen. Wie bei einem Puzzle müssen alle Teile zusammenpassen: verschiedene Geräte, Regionen und Musikstücke.",
-        "Im Januar 2027 treffen sich alle zum ersten Mal in der Halle. Welche Übung würdet ihr zum Motto „Kreise“ zeigen? Uns fällt da sofort die Kreis-Flanke ein!"
-      ],
-      "quelle": "Schweizerischer Turnverband (stv-fsg.ch)"
-    },
-    {
       "id": "2026-12-24-varfolomeev-weihnachtspause",
       "rubrik": "RSG",
       "motiv": "rsg",
@@ -163,7 +206,7 @@
       "text": [
         "Auch die besten Sportlerinnen der Welt brauchen einmal Pause. Darja Varfolomeev aus der Rhythmischen Sportgymnastik hat über Weihnachten frei. „Sechs Tage Pause, da kann ich einfach mal nichts tun. Das fehlt sonst im Jahr“, sagt sie.",
         "Worauf freut sie sich am meisten? Auf ganz einfache Dinge: „Einander schöne Worte sagen, Geschenke schenken und einfach nur genießen.“",
-        "Die Pause hat sie sich verdient. Bei der Heim-WM im August in Frankfurt gewann sie dreimal Gold. Und erst am Sonntag wurde sie bei der Wahl zur Sportlerin des Jahres Zweite.",
+        "Die Pause hat sie sich verdient. Bei der Heim-WM im August in Frankfurt gewann sie dreimal Gold. Und am 20. Dezember wurde sie bei der Wahl zur Sportlerin des Jahres Zweite.",
         "Habt ihr gerade auch trainingsfrei? Dann macht es wie Darja und genießt die freien Tage!"
       ],
       "quelle": "Flashscore (flashscore.de), Deutscher Turner-Bund (dtb.de)"
@@ -182,21 +225,6 @@
         "Schon Ende November gab es in Frankfurt den Test für den Bundeskader. Auch Kinder und Jugendliche aus Cottbus und Potsdam waren dabei. Der jüngste Junge im Feld war erst neun Jahre alt und schaffte alle Mindestanforderungen."
       ],
       "quelle": "Bayerischer Turnverband (btv-turnen.de), Märkischer Turnerbund (maerkischer-turnerbund.de)"
-    },
-    {
-      "id": "2026-12-22-turngala-premierenprobe",
-      "rubrik": "DE",
-      "motiv": "reck",
-      "datum": "2026-12-22",
-      "titel": "Blick hinter die Kulissen: Die TurnGala öffnet ihre Probe",
-      "teaser": "Am 28. Dezember startet die Show „LUMINA“ – und zum ersten Mal darf das Publikum schon bei der letzten Probe zuschauen.",
-      "text": [
-        "Übermorgen geht es los: Die TurnGala reist wieder durch zwölf Städte in Baden-Württemberg. Die erste Show am 28. Dezember in Villingen-Schwenningen ist schon ausverkauft.",
-        "Dafür gibt es etwas Neues. Am Nachmittag vor der Premiere können Besucher bei der Probe zuschauen. Dann werden einzelne Szenen noch einmal geübt, und Licht und Musik werden aufeinander abgestimmt. Auch Profis müssen also bis zuletzt üben!",
-        "Im Programm sind Reck und Stufenbarren, ein Trampolin-Trio vom Olympiastützpunkt Stuttgart und Akrobaten am Schleuderbrett. Frühere Nationalgymnastinnen der Rhythmischen Sportgymnastik zeigen leuchtende LED-Bänder. Durch den Abend führt ein Zauberer.",
-        "An den Spielorten dürfen auch Kinder und Showgruppen aus der Region auf die große Bühne. Die Tour endet am 9. Januar in Freiburg."
-      ],
-      "quelle": "Schwäbischer Turnerbund (stb.de)"
     },
     {
       "id": "2026-12-22-quaas-podcast",
@@ -226,36 +254,6 @@
         "Danach blicken die beiden nach vorne: auf neue Ideen für den Schulsport und auf sportliche Höhepunkte im Jahr 2027. Was in Berlin schon geplant ist, findet ihr im Tab „Upcoming“ – zum Beispiel das Berlin Team Masters im Februar."
       ],
       "quelle": "Berliner Turn- und Freizeitsport-Bund (btfb.de)"
-    },
-    {
-      "id": "2026-12-22-terminplan-2027",
-      "rubrik": "NW",
-      "motiv": "kalender",
-      "datum": "2026-12-22",
-      "titel": "Kalender raus: Das sind die Nachwuchs-Termine 2027",
-      "teaser": "Turn-Talentschul-Pokal in Berlin, Jugendmeisterschaften in Heidelberg, Deutschland-Pokal in Halle: So plant der Turner-Bund das Jahr 2027.",
-      "text": [
-        "Der Deutsche Turner-Bund (DTB) hat einen vorläufigen Terminplan für 2027 im Gerätturnen. Er hat den Stand Dezember 2026. Vorläufig heißt: Es kann sich noch etwas ändern. Wir haben für euch die Termine der Turner herausgesucht.",
-        "Los geht es fast vor der Haustür: Am 3. April ist der Turn-Talentschul-Pokal der Region Ost in Berlin geplant. Die Regionen Süd und Nord turnen in Frankfurt und Heidelberg, dort steht das genaue Datum noch nicht fest.",
-        "Vom 18. bis 20. Juni folgen die Deutschen Jugendmeisterschaften der Turner in Heidelberg. Dort gehört ab der AK 12 auch die Kür dazu. Im Herbst kommt dann der Deutschland-Pokal: Er soll am 30. und 31. Oktober in Halle stattfinden.",
-        "Die Großen turnen ihre Deutschen Meisterschaften bei den Finals vom 29. Juli bis 1. August in Stuttgart. Alle Termine findet ihr auch im Tab „Upcoming“."
-      ],
-      "quelle": "Deutscher Turner-Bund (dtb.de)"
-    },
-    {
-      "id": "2026-12-20-sportlerin-des-jahres",
-      "rubrik": "DE",
-      "motiv": "medaille",
-      "datum": "2026-12-20",
-      "titel": "Sportlerin des Jahres: Varfolomeev wieder Zweite, Kevric in den Top Ten",
-      "teaser": "Bei der großen Gala in Baden-Baden landete die RSG-Weltmeisterin Darja Varfolomeev auf Platz zwei – Turnerin Helen Kevric wurde Neunte.",
-      "text": [
-        "Jedes Jahr wählen Sportjournalistinnen und Sportjournalisten die „Sportler des Jahres“ in Deutschland. Am Sonntagabend wurden die Ergebnisse bei einer Gala im Kurhaus von Baden-Baden verkündet – schon zum 80. Mal.",
-        "Darja Varfolomeev aus der Rhythmischen Sportgymnastik bekam 1.892 Punkte und wurde Zweite. Gewonnen hat die Skirennläuferin Emma Aicher mit 2.018 Punkten. Nur 126 Punkte lagen dazwischen. Für Darja ist es schon das vierte Jahr in Folge unter den besten zwei: 2024 war sie sogar Sportlerin des Jahres.",
-        "Ihr größter Moment 2026 war die Heim-WM im August in Frankfurt. Dort gewann sie dreimal Gold und einmal Bronze und war die erfolgreichste Gymnastin der ganzen WM. Sie sagte, der zweite Platz bedeute ihr „ebenfalls sehr viel“.",
-        "Auch Gerätturnerin Helen Kevric schaffte es in die Top Ten: Sie wurde Neunte. 2026 war sie Europameisterin am Stufenbarren und holte bei der WM in Rotterdam Silber. Bei den Männern wurde Tennisspieler Alexander Zverev Sportler des Jahres."
-      ],
-      "quelle": "Deutscher Turner-Bund (dtb.de)"
     }
   ],
   "wettkaempfe": [
@@ -1108,137 +1106,137 @@
   ],
   "quiz": [
     {
-      "rubrik": "INT",
-      "frage": "Was ist beim All-Star-Wettkampf der US-Studenten anders als bei einer WM?",
+      "rubrik": "DE",
+      "frage": "Wer eröffnet bei der TurnGala jede Show?",
       "antworten": [
-        "Es wird draußen geturnt",
-        "Die Höchstnote ist 10,0",
-        "Es gibt nur drei Geräte",
-        "Die Zuschauer vergeben die Noten"
+        "Ein Feuerwerk",
+        "Der Bürgermeister",
+        "Eine Kindergruppe aus der Region",
+        "Die Nationalmannschaft"
       ],
-      "richtig": 1,
-      "erklaerung": "Dort gibt es keine offene D-Note. Mehr als 10,0 Punkte sind nicht möglich."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "An welchem Gerät turnte Brandon Dang die beste Note des Tages?",
-      "antworten": [
-        "Boden",
-        "Ringe",
-        "Reck",
-        "Pauschenpferd"
-      ],
-      "richtig": 3,
-      "erklaerung": "Er bekam 9,925 Punkte – die höchste Note des ganzen Wettkampfs."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Welchen Platz belegte Samuel Wachter bei drei großen Wettkämpfen im Mehrkampf?",
-      "antworten": [
-        "Immer Platz 9",
-        "Immer Platz 1",
-        "Immer Platz 4",
-        "Immer Platz 20"
-      ],
-      "richtig": 0,
-      "erklaerung": "Der Österreicher wurde beim Jugendfestival, bei der Junioren-EM und bei den Olympischen Jugendspielen jeweils Neunter."
+      "richtig": 2,
+      "erklaerung": "Das „Kinderbild“ steht immer am Anfang. In jeder Stadt turnt eine andere Gruppe."
     },
     {
       "rubrik": "DE",
-      "frage": "In welcher Sportart startet die frühere Turnerin Leona Klein heute?",
+      "frage": "Seit welchem Jahr gibt es die TurnGala?",
       "antworten": [
-        "Skispringen",
-        "Eiskunstlauf",
-        "Bob",
-        "Biathlon"
+        "1987",
+        "1811",
+        "2019",
+        "1936"
       ],
-      "richtig": 2,
-      "erklaerung": "Sie lenkt einen Bob. Ihr Markenzeichen ist das Leopardenmuster."
+      "richtig": 0,
+      "erklaerung": "Sie begann 1987 in Sindelfingen. Seit 1999 geht sie jedes Jahr auf Tour."
     },
     {
       "rubrik": "INT",
-      "frage": "Was wussten die Gruppen bei ihrer Bewerbung für die Gymotion 2028 nicht?",
+      "frage": "Welche Auszeichnung vergibt Österreichs Turnverband für 2026 zum ersten Mal?",
       "antworten": [
-        "Den Ort der Show",
-        "Das Motto der Show",
-        "Das Land der Show",
-        "Dass es Musik gibt"
-      ],
-      "richtig": 1,
-      "erklaerung": "Das Motto „Circles“ (Kreise) blieb geheim, damit alle zuerst eigene Ideen entwickeln."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Wo eröffnete Friedrich Ludwig Jahn 1811 den ersten öffentlichen Turnplatz?",
-      "antworten": [
-        "In München am Olympiaberg",
-        "In Hamburg am Hafen",
-        "In Leipzig am Bahnhof",
-        "In Berlin in der Hasenheide"
+        "Halle des Jahres",
+        "Musik des Jahres",
+        "Kostüm des Jahres",
+        "Team des Jahres"
       ],
       "richtig": 3,
-      "erklaerung": "Der Turnplatz lag in der Berliner Hasenheide. Deshalb nennt man Jahn auch „Turnvater“."
+      "erklaerung": "Zur Wahl stehen Teams aus Sportakrobatik, Team-Turnen und Trampolin."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Welcher Turner steht für Deutschland auf der Liste der Mehrkampfmeister 2026?",
+      "antworten": [
+        "Félix Dolci",
+        "Radomyr Stelmakh",
+        "Joe Fraser",
+        "Matteo Giubellini"
+      ],
+      "richtig": 1,
+      "erklaerung": "Bei den Frauen ist es Silja Stöhr. Dolci turnt für Kanada, Fraser für Großbritannien und Giubellini für die Schweiz."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "An welchem Gerät stand Nick Klessing 2019 im WM-Finale?",
+      "antworten": [
+        "Ringe",
+        "Pauschenpferd",
+        "Reck",
+        "Sprung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Finale war in Stuttgart. Der Deutsche Turner-Bund nannte ihn einmal „Herr der Ringe“."
     },
     {
       "rubrik": "Geschichte",
-      "frage": "Womit beginnt ein Jurtschenko-Sprung?",
+      "frage": "Aus welchem Land kam Josef Stalder, nach dem ein Reck-Element benannt ist?",
       "antworten": [
-        "Mit einem Rondat aufs Sprungbrett",
-        "Mit einer Rolle vorwärts",
-        "Mit einem Handstand auf der Matte",
-        "Mit einem Spagatsprung"
-      ],
-      "richtig": 0,
-      "erklaerung": "Danach folgt ein Flick-Flack auf den Tisch. Benannt ist der Sprung nach Natalja Jurtschenko."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Wie kommst du beim „Schweizer“ in den Handstand?",
-      "antworten": [
-        "Mit Schwung aus dem Hang",
-        "Mit gebeugten Armen und geschlossenen Beinen",
-        "Mit gestreckten Armen und gegrätschten Beinen",
-        "Mit einem Salto"
+        "Japan",
+        "USA",
+        "Schweiz",
+        "Ungarn"
       ],
       "richtig": 2,
-      "erklaerung": "Du hebst dich langsam nur mit Kraft hoch. Mit gebeugten Armen wäre es ein Drücker."
+      "erklaerung": "Beim Stalder geht es mit gegrätschten Beinen um die Stange in den Handstand."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Wer gewann bei den Olympischen Spielen in Tokio 2021 Gold am Boden?",
+      "antworten": [
+        "Fabian Hambüchen",
+        "Artem Dolgopyat",
+        "Kurt Thomas",
+        "Marcel Nguyen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Dolgopyat turnt für Israel. 2026 wurde er dort auch Mehrkampfmeister."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Welches Handgerät gehört zur Rhythmischen Sportgymnastik?",
+      "frage": "Was ist eine Felgrolle?",
       "antworten": [
-        "Der Reifen",
-        "Der Schläger",
-        "Der Speer",
-        "Der Puck"
+        "Eine Rolle vorwärts mit Anlauf",
+        "Ein Sprung mit ganzer Drehung",
+        "Ein Umschwung am Reck",
+        "Eine Rolle rückwärts durch den Handstand"
+      ],
+      "richtig": 3,
+      "erklaerung": "In der Pflicht AK 11/12 kommt sie am Boden vor. Die Arme sollen dabei gestreckt bleiben."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was machst du bei einer Standwaage?",
+      "antworten": [
+        "Auf einem Bein stehen und das andere hoch halten",
+        "Im Handstand laufen",
+        "Im Hang schwingen",
+        "Auf den Knien drehen"
       ],
       "richtig": 0,
-      "erklaerung": "Außerdem gibt es Ball, Keulen und Band."
+      "erklaerung": "Bei der Standwaage seitlings hältst du das Bein zur Seite."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Ringe, AK 11/12, Teil 2: Welche zwei Positionen hältst du je 2 Sekunden?",
+      "frage": "Pauschenpferd, AK 11/12, Teil 5a: Wie viele Kreis-Flanken turnst du hintereinander?",
       "antworten": [
-        "Kreuzhang und Kopfstand",
-        "Standwaage und Spagat",
-        "Liegestütz und Brücke",
-        "Winkelstütz und Grätschwinkelstütz"
+        "Zwei",
+        "Zehn",
+        "Fünf",
+        "Acht"
       ],
-      "richtig": 3,
-      "erklaerung": "Dazwischen hebst du dich in die Schweizeransatzposition. Die beiden Halteteile sind je 0,6 Punkte wert."
+      "richtig": 2,
+      "erklaerung": "Es sind fünf Kreis-Flanken. Jede ist 0,7 Punkte wert."
     }
   ],
   "kampfrichter": {
-    "titel": "Arme hoch! Aber bitte gestreckt",
-    "situation": "Athletiktest der AK 11/12, Test 7b: Ein Turner hält einen Gymnastikstab im Kammgriff und öffnet den Arm-Rumpf-Winkel über 180°. Er hält die Position volle 10 Sekunden. Dabei sind seine Arme aber gebeugt.",
-    "frage": "Wie viele Punkte bekommt er?",
+    "titel": "Zehn Schweizer – oder doch nicht?",
+    "situation": "Athletiktest der AK 11/12, Test 16c: Ein Turner hebt sich am Handstandbarren zehnmal hintereinander als Schweizer in den Handstand. Bei den letzten beiden Versuchen werden seine Arme müde, und er beugt sie deutlich.",
+    "frage": "Wie viele Wiederholungen zählen?",
     "antworten": [
-      "10 Punkte, denn er hat 10 Sekunden gehalten",
-      "5 Punkte, weil nur die Hälfte stimmt",
-      "0 Punkte, denn die Arme waren gebeugt"
+      "Alle zehn, denn er kam immer in den Handstand",
+      "Acht, denn mit gebeugten Armen zählt es nicht",
+      "Keine, denn der ganze Test ist ungültig"
     ],
-    "richtig": 2,
-    "erklaerung": "Bei diesem Test zählt nur die Position mit gestreckten Armen. Gebeugte Arme bedeuten 0 Punkte – auch wenn Zeit und Winkel stimmen."
+    "richtig": 1,
+    "erklaerung": "Beim Schweizer müssen Arme und Knie gestreckt sein. Wiederholungen mit gebeugten Armen zählen nicht, die acht sauberen aber schon. Für volle 10 Punkte braucht man zehn richtige Schweizer."
   },
   "lexikon": [
     {
@@ -1692,9 +1690,31 @@
     {
       "begriff": "Schnellkraft",
       "erklaerung": "Die Fähigkeit, in ganz kurzer Zeit viel Kraft einzusetzen. Turner brauchen sie zum Beispiel beim Absprung."
+    },
+    {
+      "begriff": "Turncamp",
+      "erklaerung": "Eine Trainingswoche in den Ferien: Du wohnst mit anderen Turnkindern zusammen und trainierst jeden Tag."
+    },
+    {
+      "begriff": "Schleuderbrett",
+      "erklaerung": "Eine Art große Wippe für Akrobaten: Springt einer auf das eine Ende, fliegt der andere am anderen Ende hoch in die Luft."
+    },
+    {
+      "begriff": "A-Kader",
+      "erklaerung": "Die höchste Kadergruppe in manchen Ländern, zum Beispiel in der Schweiz. Darunter kommen B- und C-Kader."
     }
   ],
   "quizGestellt": [
+    "TurnGala Kinderbild eröffnet Show",
+    "TurnGala Beginn 1987 Sindelfingen",
+    "Österreich Team des Jahres erstmals 2026",
+    "Stelmakh Mehrkampfmeister 2026",
+    "Klessing WM-Finale Ringe 2019",
+    "Stalder Schweiz Namensgeber",
+    "Dolgopyat Boden-Gold 2021 Tokio",
+    "Felgrolle Bedeutung",
+    "Standwaage Bedeutung",
+    "Pferd Teil 5a fünf Kreis-Flanken AK 11/12",
     "US-All-Star 10-Punkte-System",
     "Dang Pauschenpferd 9,925",
     "Wachter dreimal Platz neun Mehrkampf",
@@ -1984,19 +2004,10 @@
     "Gienger Weltmeister Reck 1974",
     "Code de Pointage Bedeutung",
     "Scorepunkte Wertungsdifferenz Duell",
-    "Pferd ½ Unterkreisen 1,0 AK 11/12",
-    "Kleines Finale Chemnitz Karlsruhe",
-    "Uljee Niederlande Chemnitz",
-    "DTL-Finale Frauen 14 Uhr",
-    "Wevers Balken-Gold 2016",
-    "Wevers Abschied WM Rotterdam",
-    "Hambüchen Bronze 2008 Peking",
-    "Seitz WM-Bronze 2018 Doha",
-    "Kleines Finale Bedeutung",
-    "Boden Männer 70 Sekunden international",
-    "Ringe Drücker 2,0 AK 11/12"
+    "Pferd ½ Unterkreisen 1,0 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Athletik Schweizer gebeugte Arme zählen nicht 16c AK 11/12",
     "Athletik Test 7b Stab gebeugte Arme 0 Punkte AK 11/12",
     "Athletik Salto vorwärts Folge drei Saltos 7 Punkte AK 11/12",
     "Athletik Handstand Ringe Anlehnen beendet Zeit AK 11/12",
