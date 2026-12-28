@@ -1,97 +1,125 @@
 {
-  "aktualisiert": "2026-12-27T05:39:42+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-27",
-  "gruss": "Guten Morgen! Morgen hebt sich der Vorhang für die TurnGala, und wir zeigen euch, wie Kinder aus zwölf Städten dort auf die große Bühne kommen. Außerdem erfahrt ihr, wo es 2027 noch freie Turncamp-Plätze für Jungs gibt und wer weltweit nationale Mehrkampfmeister geworden sind.",
-  "quizId": "2026-12-27",
+  "aktualisiert": "2026-12-28T05:39:19+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-28",
+  "gruss": "Guten Morgen! Heute Abend feiert die TurnGala ihre Premiere, und für das große Turnfest in München steht endlich der Termin fest. Außerdem stellen wir euch unseren neuen Turner der Woche vor: Radomyr Stelmakh aus Cottbus, den Deutschen Meister im Mehrkampf.",
+  "quizId": "2026-12-28",
   "zahlDesTages": {
-    "zahl": "18",
-    "text": "So viele Shows zeigt die TurnGala vom 28. Dezember bis zum 9. Januar – in zwölf Städten und nur 13 Tagen. An sechs Orten wird sogar zweimal am Tag geturnt."
+    "zahl": "79,700",
+    "text": "So viele Punkte holte Radomyr Stelmakh, als er im Juli 2026 in Hannover zum ersten Mal Deutscher Mehrkampfmeister wurde. Bei sechs Geräten sind das im Schnitt rund 13,3 Punkte pro Übung."
   },
   "turnerDerWoche": {
-    "name": "Karina Schönmaier",
-    "land": "Deutschland · TuS Chemnitz-Altendorf",
+    "name": "Radomyr Stelmakh",
+    "land": "Deutschland · SC Cottbus",
     "sparte": "Gerätturnen",
-    "text": "Sie steht auf der Liste für die Wahl zur Turnerin des Jahres 2026. In diesem Jahr wurde sie Deutsche Meisterin am Sprung und am Boden.",
+    "text": "Er ist Deutscher Mehrkampfmeister 2026 und steht zur Wahl als Turner des Jahres. Seit diesem Sommer turnt er für das deutsche Nationalteam.",
     "profil": {
-      "geboren": "2005-08-04",
-      "geburtsort": "Bremen",
+      "geboren": "2005-08-18",
+      "geburtsort": "Saporischschja (Ukraine)",
       "nation": "Deutschland",
-      "verein": "TuS Chemnitz-Altendorf",
-      "trainer": "Anatol Ashurkov und Tatjana Bachmayer",
+      "verein": "SC Cottbus",
+      "trainer": "Alexander Suprun",
       "sparte": "Gerätturnen",
-      "paradegeraet": "Sprung",
       "erfolge": [
-        "Europameisterin am Sprung 2025 in Leipzig",
-        "Europameisterin im Mixed-Wettbewerb 2025 in Leipzig (zusammen mit Timo Eder)",
-        "EM-Silber mit der Mannschaft 2025 in Leipzig",
-        "Deutsche Meisterin im Mehrkampf und am Boden 2025 in Dresden",
-        "Deutsche Meisterin am Sprung und am Boden 2026 in Hannover",
-        "Teil des Olympiateams 2024 in Paris (als Reserveturnerin)"
+        "Deutscher Meister im Mehrkampf 2026 in Hannover",
+        "Mannschafts-Europameister 2024 in Rimini (mit der Ukraine)",
+        "Olympia-Fünfter mit der Mannschaft 2024 in Paris (mit der Ukraine)",
+        "EM-Achter im Mehrkampf und am Reck 2026 in Zagreb",
+        "Gold im Mehrkampf beim Europäischen Olympischen Jugendfestival (EYOF) 2022"
       ],
       "fakten": [
-        "Mit fünf Jahren hat sie beim TuS Huchting in Bremen mit dem Turnen angefangen.",
-        "Ende 2022 zog sie für bessere Trainingsbedingungen nach Chemnitz an den Olympiastützpunkt.",
-        "Der Mixed-Wettbewerb wurde bei der EM 2025 zum ersten Mal ausgetragen – und sie gewann ihn gleich zusammen mit Timo Eder.",
-        "Beim DTL-Finale 2026 holte sie für Chemnitz 14 Scorepunkte, obwohl sie nur an drei von vier Geräten turnte.",
-        "2021 wurde sie in Bremen zur Sportlerin des Jahres gewählt."
+        "Mit sechs Jahren hat er mit dem Turnen angefangen.",
+        "Seit 2022 lebt und trainiert er in Cottbus. Noch im selben Jahr startete er für den SC Cottbus in der Bundesliga.",
+        "Bei der EM 2026 turnte er zum ersten Mal für Deutschland – und traf dort frühere Teamkollegen aus der Ukraine wieder.",
+        "In Cottbus trainiert er zusammen mit Lucas Kochan. Der findet ihn zielstrebig und konzentriert.",
+        "Bei seinem Meistertitel lag er lange knapp zurück. Erst ein perfekt gestandener Barren-Abgang (14,000 Punkte) und ein sicheres Reck brachten Gold."
       ],
       "stationen": [
         {
-          "zeit": "Mit 5 Jahren",
-          "text": "Erste Turnstunden beim TuS Huchting in Bremen"
+          "zeit": "Mit 6 Jahren",
+          "text": "Erstes Turntraining in Saporischschja"
         },
         {
-          "zeit": "Mit 8 Jahren",
-          "text": "Zusätzliches Training beim Verein Blau-Weiss Buchholz"
+          "zeit": "2020",
+          "text": "Junioren-Europameister mit der ukrainischen Mannschaft"
         },
         {
-          "zeit": "Ende 2022",
-          "text": "Wechsel an den Olympiastützpunkt Chemnitz"
+          "zeit": "2022",
+          "text": "Umzug nach Cottbus, Mehrkampf-Gold beim EYOF"
         },
         {
           "zeit": "2024",
-          "text": "Mit dem Olympiateam in Paris"
+          "text": "EM-Gold mit dem Team und Olympia in Paris"
         },
         {
-          "zeit": "2025",
-          "text": "Zweimal EM-Gold und Deutsche Mehrkampfmeisterin"
+          "zeit": "Juli 2026",
+          "text": "Startrecht für Deutschland und erster Deutscher Meistertitel"
         },
         {
-          "zeit": "2026",
-          "text": "Deutsche Meisterin an Sprung und Boden, Nominierung zur Turnerin des Jahres"
+          "zeit": "Oktober 2026",
+          "text": "Mit dem deutschen Team bei der WM in Rotterdam"
         }
       ],
       "bild": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Karina_Sch%C3%B6nmaier_%28GER%29_2025.jpg/500px-Karina_Sch%C3%B6nmaier_%28GER%29_2025.jpg",
-        "seite": "https://commons.wikimedia.org/wiki/File:Karina_Sch%C3%B6nmaier_(GER)_2025.jpg",
-        "autor": "Steffen Prößdorf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Radomyr_Stelmakh_%28UKR%29_2022.jpg",
+        "seite": "https://commons.wikimedia.org/wiki/File:Radomyr_Stelmakh_(UKR)_2022.jpg",
+        "autor": "Norman Seibert",
         "lizenz": "CC BY-SA 4.0",
         "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "hinweis": "Bei einer Pressekonferenz zu den Finals in Dresden, 24. Juli 2025"
+        "hinweis": "Bei der Junioren-EM in München, 19. August 2022 – damals noch für die Ukraine"
       },
       "quellen": [
-        "de.wikipedia.org",
         "dtb.de",
-        "deutsche-turnliga.de",
+        "en.wikipedia.org",
+        "volksstimme.de",
         "commons.wikimedia.org"
       ]
     }
   },
   "news": [
     {
-      "id": "2026-12-27-turngala-kinder",
+      "id": "2026-12-28-turngala-premiere",
       "rubrik": "DE",
-      "motiv": "team",
-      "datum": "2026-12-27",
-      "titel": "Morgen geht es los: Bei der TurnGala machen Kinder den Anfang",
-      "teaser": "Zwölf Städte, 18 Shows – und in jeder Stadt eröffnet eine andere Kindergruppe das Programm.",
+      "motiv": "trampolin",
+      "datum": "2026-12-28",
+      "titel": "Heute Abend: Vorhang auf für die TurnGala",
+      "teaser": "Um 18.30 Uhr beginnt in Villingen-Schwenningen die Premiere von „LUMINA“ – sie ist ausverkauft.",
       "text": [
-        "Morgen Abend startet die TurnGala „LUMINA“ in Villingen-Schwenningen. Bevor die Profis auf die Bühne kommen, sind die Jüngsten dran: Das „Kinderbild“ eröffnet jede Show. In jeder Stadt turnt dafür eine andere Kindergruppe aus der Gegend. Die Grundidee ist überall gleich, aber jede Gruppe macht etwas Eigenes daraus.",
-        "Regisseur Marc Klein findet das wichtig. Die Gruppen aus der Region sind für ihn „kein Zusatzprogramm, sondern ein fester Bestandteil der TurnGala“.",
-        "Im Programm steckt diesmal besonders viel Turnen: Reck, Stufenbarren, Trampolin, Rhythmische Sportgymnastik und Rope Skipping mit leuchtenden Seilen. Knifflig ist, dass jede Halle anders ist. Für Reck, Trampolin und Schleuderbrett muss das Team deshalb an jedem Ort genau planen, wie hoch und wie breit der Platz ist.",
-        "Die TurnGala gibt es schon seit 1987. Damals fand sie in Sindelfingen statt. Seit 1999 reist sie jedes Jahr rund um Silvester durchs Land. Schluss ist diesmal am 9. Januar in Freiburg."
+        "Monatelang wurde geplant, heute Abend ist es so weit: In Villingen-Schwenningen startet die TurnGala „LUMINA“. Alle Karten für die Premiere sind weg. Am Nachmittag dürfen Besucher zum ersten Mal auch bei der letzten Probe zuschauen.",
+        "Viel Turnen steckt im Programm. Am Schleuderbrett fliegen die Catwall Acrobats durch die Luft. Ein Trampolin-Trio vom Olympiastützpunkt Stuttgart zeigt schwierige Sprungfolgen. Dazu kommen Übungen am Reck und am Stufenbarren.",
+        "Leuchten soll es auch: Frühere Nationalmannschafts-Gymnastinnen schwingen Bänder mit LED-Lichtern. Durch den Abend führt kein normaler Ansager, sondern der Zauberer Chris Stark.",
+        "Morgen geht es gleich weiter, dann mit zwei Shows in Konstanz. Und in jeder Stadt turnen Kinder und Gruppen aus der Gegend mit. Die letzte Vorstellung ist am 9. Januar in Freiburg."
       ],
       "quelle": "Schwäbischer Turnerbund (stb.de)"
+    },
+    {
+      "id": "2026-12-27-turnfest-muenchen-2029",
+      "rubrik": "DE",
+      "motiv": "kalender",
+      "datum": "2026-12-27",
+      "titel": "Termin steht: 2029 wird München zur Turnfest-Stadt",
+      "teaser": "Vom 22. bis 26. Mai 2029 treffen sich Turnfans aus ganz Deutschland in Bayern.",
+      "text": [
+        "Dass das nächste Internationale Deutsche Turnfest in München stattfindet, war schon länger klar. Jetzt gibt es auch das genaue Datum: Es dauert fünf Tage, vom 22. bis 26. Mai 2029.",
+        "Ein Turnfest ist viel mehr als ein Wettkampf. Es gibt Meisterschaften, Shows und Angebote zum Mitmachen. Spitzenturner und Breitensport-Gruppen sind zur gleichen Zeit in derselben Stadt. Zum letzten Turnfest 2025 in Leipzig wurden rund 80.000 Teilnehmer erwartet.",
+        "DTB-Präsident Alfons Hölzl freut sich auf den Ort: „Ich denke, München ist eine hervorragende Wahl für das Turnfest 2029.“ Vor allem das Olympia-Gelände findet er gut geeignet. Dort gab es 2022 schon die European Championships, bei denen auch geturnt wurde.",
+        "Bis dahin ist noch viel Zeit. Rechnet doch mal aus: Wie alt seid ihr im Mai 2029 – und in welcher Altersklasse turnt ihr dann?"
+      ],
+      "quelle": "Deutscher Turner-Bund (dtb.de), ZDF (zdfheute.de)"
+    },
+    {
+      "id": "2026-12-27-moreno-viertes-olympia",
+      "rubrik": "INT",
+      "motiv": "sprung",
+      "datum": "2026-12-27",
+      "titel": "Mit 32 noch einmal los: Alexa Moreno will zu ihren vierten Spielen",
+      "teaser": "Die Mexikanerin trainiert für Olympia 2028 in Los Angeles – und spricht offen über ihre Fehler.",
+      "text": [
+        "Alexa Moreno aus Mexiko war schon dreimal bei Olympia: 2016 in Rio, 2021 in Tokio und 2024 in Paris. Jetzt trainiert die 32-Jährige für ein viertes Mal. Das hat sie dem Magazin International Gymnast erzählt.",
+        "Ihr bestes Gerät ist der Sprung. 2018 gewann sie dort WM-Bronze und war damit die erste Turnerin aus Mexiko mit einer WM-Medaille. In Tokio wurde sie am Sprung Vierte. Zum Podest fehlte weniger als ein Zehntel.",
+        "War immer alles leicht? Nein, sagt sie. Es gab viele Fehler und viele Stürze, aber aus jedem hat sie etwas gelernt. Als die Hallen in der Corona-Zeit geschlossen waren, lief sie im Park und machte Kraftübungen im Wohnzimmer.",
+        "Auf Los Angeles freut sie sich besonders. Sie kennt die Stadt gut, und viele aus ihrer Familie könnten zuschauen. Trotzdem will sie nichts überstürzen: Welche Wettkämpfe sie 2027 turnt, weiß sie noch nicht."
+      ],
+      "quelle": "International Gymnast (intlgymnast.com), en.wikipedia.org"
     },
     {
       "id": "2026-12-14-turncamps-osterburg",
@@ -106,20 +134,6 @@
         "Diese Wochen waren für Turner noch offen: 25. bis 31. Juli, 1. bis 7. August, 10. bis 16. Oktober und 17. bis 23. Oktober. Vergleicht die Termine aber zuerst mit euren Schulferien. Wenn ihr Lust habt, sprecht mit euren Eltern und eurem Trainer darüber."
       ],
       "quelle": "Landesturnverband Sachsen-Anhalt (landesturnverband-sachsen-anhalt.de)"
-    },
-    {
-      "id": "2026-12-19-klessing-weihnachtsturnen",
-      "rubrik": "DE",
-      "motiv": "ringe",
-      "datum": "2026-12-19",
-      "titel": "Letzter Auftritt zu Hause: Der „Herr der Ringe“ sagt Tschüss",
-      "teaser": "Nick Klessing wollte sich beim Weihnachtsturnen in Halle noch einmal von seinem Publikum verabschieden.",
-      "text": [
-        "14 Jahre lang hat Nick Klessing beim SV Halle trainiert. Nun ist Schluss mit dem Leistungssport. Für den 19. Dezember plante der 28-Jährige noch einen letzten Auftritt in seiner Heimhalle: beim Weihnachtsturnen des Vereins.",
-        "Die Ringe waren immer sein bestes Gerät. 2016 gewann er dort als erster deutscher Turner Gold bei einer Junioren-EM. 2019 turnte er im WM-Finale in Stuttgart. „Das war mein Karrierehöhepunkt. Die WM im eigenen Land, die Familie vor Ort“, sagte er der Mitteldeutschen Zeitung.",
-        "Es lief nicht immer glatt. Seine Laufbahn nennt er selbst eine „wilde Achterbahnfahrt“. Aber das Ende war schön: Im November wurde er mit der KTV Straubenhardt noch einmal Deutscher Mannschaftsmeister."
-      ],
-      "quelle": "Mitteldeutsche Zeitung, Landesturnverband Sachsen-Anhalt"
     },
     {
       "id": "2026-12-22-oesterreich-wahl",
@@ -150,21 +164,6 @@
         "Die Schweizer Männer hatten ein tolles Jahr: Bei der EM in Zagreb gewann das Team Bronze, bei der WM in Rotterdam wurde es Fünfter. Damit sind sie auch für die WM 2027 in Chengdu qualifiziert."
       ],
       "quelle": "Schweizerischer Turnverband (stv-fsg.ch)"
-    },
-    {
-      "id": "2026-12-09-landesmeister-2026",
-      "rubrik": "INT",
-      "motiv": "zahlen",
-      "datum": "2026-12-09",
-      "titel": "Von Argentinien bis Wales: Das sind die Mehrkampfmeister 2026",
-      "teaser": "Eine Turn-Webseite hat die nationalen Meister aus fast 50 Verbänden gesammelt – auch viele Stars sind dabei.",
-      "text": [
-        "Wer ist in seinem Land der beste Mehrkämpfer? Die Webseite The Gymternet hat für 2026 eine riesige Liste gemacht. Darin stehen die Meisterinnen und Meister im Mehrkampf aus fast 50 Verbänden. England, Schottland und Wales werden sogar einzeln gezählt.",
-        "Für Deutschland stehen Radomyr Stelmakh und Silja Stöhr auf der Liste. In Japan war Daiki Hashimoto wieder vorne, in Kanada Félix Dolci, in Großbritannien Joe Fraser und in der Schweiz Matteo Giubellini.",
-        "Bei den Frauen findet man zum Beispiel Flavia Saraiva aus Brasilien, Naomi Visser aus den Niederlanden und Ruby Evans aus Großbritannien.",
-        "Ein Tipp für die Ferien: Sucht euch fünf Länder aus und findet sie auf der Weltkarte. Geturnt wird wirklich fast überall, auch in Island, Singapur und Neuseeland!"
-      ],
-      "quelle": "The Gymternet (thegymter.net)"
     },
     {
       "id": "2026-12-23-klein-turnen-bob",
@@ -1107,136 +1106,136 @@
   "quiz": [
     {
       "rubrik": "DE",
-      "frage": "Wer eröffnet bei der TurnGala jede Show?",
+      "frage": "In welcher Stadt findet 2029 das Internationale Deutsche Turnfest statt?",
       "antworten": [
-        "Ein Feuerwerk",
-        "Der Bürgermeister",
-        "Eine Kindergruppe aus der Region",
-        "Die Nationalmannschaft"
-      ],
-      "richtig": 2,
-      "erklaerung": "Das „Kinderbild“ steht immer am Anfang. In jeder Stadt turnt eine andere Gruppe."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Seit welchem Jahr gibt es die TurnGala?",
-      "antworten": [
-        "1987",
-        "1811",
-        "2019",
-        "1936"
-      ],
-      "richtig": 0,
-      "erklaerung": "Sie begann 1987 in Sindelfingen. Seit 1999 geht sie jedes Jahr auf Tour."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Welche Auszeichnung vergibt Österreichs Turnverband für 2026 zum ersten Mal?",
-      "antworten": [
-        "Halle des Jahres",
-        "Musik des Jahres",
-        "Kostüm des Jahres",
-        "Team des Jahres"
-      ],
-      "richtig": 3,
-      "erklaerung": "Zur Wahl stehen Teams aus Sportakrobatik, Team-Turnen und Trampolin."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Welcher Turner steht für Deutschland auf der Liste der Mehrkampfmeister 2026?",
-      "antworten": [
-        "Félix Dolci",
-        "Radomyr Stelmakh",
-        "Joe Fraser",
-        "Matteo Giubellini"
+        "Hamburg",
+        "München",
+        "Leipzig",
+        "Köln"
       ],
       "richtig": 1,
-      "erklaerung": "Bei den Frauen ist es Silja Stöhr. Dolci turnt für Kanada, Fraser für Großbritannien und Giubellini für die Schweiz."
+      "erklaerung": "Vom 22. bis 26. Mai 2029 ist München an der Reihe. Das letzte Turnfest war 2025 in Leipzig."
     },
     {
       "rubrik": "DE",
-      "frage": "An welchem Gerät stand Nick Klessing 2019 im WM-Finale?",
+      "frage": "Für welchen Verein turnt Radomyr Stelmakh?",
       "antworten": [
+        "TG Saar",
+        "KTV Straubenhardt",
+        "MTV Ludwigsburg",
+        "SC Cottbus"
+      ],
+      "richtig": 3,
+      "erklaerung": "Seit 2022 lebt und trainiert er in Cottbus."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "An welchem Gerät gewann Alexa Moreno aus Mexiko 2018 WM-Bronze?",
+      "antworten": [
+        "Sprung",
+        "Schwebebalken",
+        "Boden",
+        "Stufenbarren"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sie war damit die erste Turnerin aus Mexiko mit einer WM-Medaille."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Wer führt bei der TurnGala „LUMINA“ durch den Abend?",
+      "antworten": [
+        "Ein Roboter",
+        "Ein Kampfrichter",
+        "Ein Zauberer",
+        "Ein Clown"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der Zauberer Chris Stark verbindet die einzelnen Auftritte miteinander."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Zu ihren wievielten Olympischen Spielen möchte Alexa Moreno 2028?",
+      "antworten": [
+        "Zu den zweiten",
+        "Zu den vierten",
+        "Zu den sechsten",
+        "Zu den ersten"
+      ],
+      "richtig": 1,
+      "erklaerung": "Rio 2016, Tokio 2021 und Paris 2024 hat sie schon erlebt."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Welches Land gewann bei Olympia 2024 in Paris Gold mit der Männer-Mannschaft?",
+      "antworten": [
+        "USA",
+        "China",
+        "Großbritannien",
+        "Japan"
+      ],
+      "richtig": 3,
+      "erklaerung": "Japan überholte China erst am letzten Gerät, dem Reck."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "An welchem Gerät turnt man einen „Diamidov“?",
+      "antworten": [
+        "Barren",
         "Ringe",
         "Pauschenpferd",
-        "Reck",
         "Sprung"
       ],
       "richtig": 0,
-      "erklaerung": "Das Finale war in Stuttgart. Der Deutsche Turner-Bund nannte ihn einmal „Herr der Ringe“."
+      "erklaerung": "Das ist eine ganze Drehung im Handstand auf einem Holm, benannt nach Sergei Diamidov."
     },
     {
-      "rubrik": "Geschichte",
-      "frage": "Aus welchem Land kam Josef Stalder, nach dem ein Reck-Element benannt ist?",
+      "rubrik": "Regeln",
+      "frage": "Wie viel wird für einen kleinen Fehler abgezogen?",
       "antworten": [
-        "Japan",
-        "USA",
-        "Schweiz",
-        "Ungarn"
+        "0,5 Punkte",
+        "1,0 Punkte",
+        "0,1 Punkte",
+        "0,3 Punkte"
       ],
       "richtig": 2,
-      "erklaerung": "Beim Stalder geht es mit gegrätschten Beinen um die Stange in den Handstand."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Wer gewann bei den Olympischen Spielen in Tokio 2021 Gold am Boden?",
-      "antworten": [
-        "Fabian Hambüchen",
-        "Artem Dolgopyat",
-        "Kurt Thomas",
-        "Marcel Nguyen"
-      ],
-      "richtig": 1,
-      "erklaerung": "Dolgopyat turnt für Israel. 2026 wurde er dort auch Mehrkampfmeister."
+      "erklaerung": "Klein kostet 0,1, mittel 0,3 und groß 0,5 Punkte."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Was ist eine Felgrolle?",
+      "frage": "Wie sind die Beine bei einem Bückumschwung am Reck?",
       "antworten": [
-        "Eine Rolle vorwärts mit Anlauf",
-        "Ein Sprung mit ganzer Drehung",
-        "Ein Umschwung am Reck",
-        "Eine Rolle rückwärts durch den Handstand"
-      ],
-      "richtig": 3,
-      "erklaerung": "In der Pflicht AK 11/12 kommt sie am Boden vor. Die Arme sollen dabei gestreckt bleiben."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Was machst du bei einer Standwaage?",
-      "antworten": [
-        "Auf einem Bein stehen und das andere hoch halten",
-        "Im Handstand laufen",
-        "Im Hang schwingen",
-        "Auf den Knien drehen"
+        "Gestreckt und geschlossen",
+        "Gegrätscht",
+        "Angehockt",
+        "Überkreuzt"
       ],
       "richtig": 0,
-      "erklaerung": "Bei der Standwaage seitlings hältst du das Bein zur Seite."
+      "erklaerung": "Du beugst nur die Hüfte. Gebeugte Knie sind ein Fehler. Mit gegrätschten Beinen wäre es ein Stalder."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Pauschenpferd, AK 11/12, Teil 5a: Wie viele Kreis-Flanken turnst du hintereinander?",
+      "frage": "Pauschenpferd, AK 11/12, Teil 7: Wie viele Kreis-Flanken turnst du im Querstütz vor der Wende?",
       "antworten": [
-        "Zwei",
-        "Zehn",
+        "Eine",
+        "Drei",
         "Fünf",
-        "Acht"
+        "Sieben"
       ],
-      "richtig": 2,
-      "erklaerung": "Es sind fünf Kreis-Flanken. Jede ist 0,7 Punkte wert."
+      "richtig": 1,
+      "erklaerung": "Jede der drei Kreis-Flanken ist 0,5 Punkte wert. Dann folgt die Wende als Abgang."
     }
   ],
   "kampfrichter": {
-    "titel": "Zehn Schweizer – oder doch nicht?",
-    "situation": "Athletiktest der AK 11/12, Test 16c: Ein Turner hebt sich am Handstandbarren zehnmal hintereinander als Schweizer in den Handstand. Bei den letzten beiden Versuchen werden seine Arme müde, und er beugt sie deutlich.",
-    "frage": "Wie viele Wiederholungen zählen?",
+    "titel": "Leichter, aber sauberer?",
+    "situation": "Barren, AK 11/12: Turner A zeigt die normale Pflichtübung ohne Bonusteile (10,0 Punkte). Das Kampfgericht zieht ihm 2,5 Punkte ab. Turner B hat die erleichterte Übung angemeldet (Ausgangswert 8,0). Er turnt sehr sauber und bekommt nur 0,3 Punkte Abzug. Einen Standbonus gibt es für beide nicht.",
+    "frage": "Wer bekommt die höhere Note?",
     "antworten": [
-      "Alle zehn, denn er kam immer in den Handstand",
-      "Acht, denn mit gebeugten Armen zählt es nicht",
-      "Keine, denn der ganze Test ist ungültig"
+      "Turner A, denn die normale Übung zählt immer mehr",
+      "Beide bekommen gleich viel",
+      "Turner B mit 7,7 Punkten"
     ],
-    "richtig": 1,
-    "erklaerung": "Beim Schweizer müssen Arme und Knie gestreckt sein. Wiederholungen mit gebeugten Armen zählen nicht, die acht sauberen aber schon. Für volle 10 Punkte braucht man zehn richtige Schweizer."
+    "richtig": 2,
+    "erklaerung": "Turner A kommt auf 10,0 − 2,5 = 7,5 Punkte. Turner B kommt auf 8,0 − 0,3 = 7,7 Punkte. Sauber turnen lohnt sich also! Wichtig: Welche Übung man turnt, muss dem Kampfgericht vorher gesagt werden."
   },
   "lexikon": [
     {
@@ -1702,9 +1701,27 @@
     {
       "begriff": "A-Kader",
       "erklaerung": "Die höchste Kadergruppe in manchen Ländern, zum Beispiel in der Schweiz. Darunter kommen B- und C-Kader."
+    },
+    {
+      "begriff": "Turnfest",
+      "erklaerung": "Ein riesiges Treffen für Turnerinnen und Turner mit Wettkämpfen, Shows und Mitmach-Angeboten. Das Internationale Deutsche Turnfest findet normalerweise alle vier Jahre in einer anderen Stadt statt."
+    },
+    {
+      "begriff": "EYOF",
+      "erklaerung": "Das Europäische Olympische Jugendfestival: ein großes Sportfest für junge Athletinnen und Athleten aus ganz Europa, auch mit Turnen."
     }
   ],
   "quizGestellt": [
+    "Turnfest 2029 München",
+    "Stelmakh Verein SC Cottbus",
+    "Moreno Sprung-Bronze WM 2018",
+    "TurnGala LUMINA Zauberer",
+    "Moreno viertes Olympia 2028",
+    "Japan Mannschaftsgold 2024 Paris",
+    "Diamidov Barren",
+    "Kleiner Fehler 0,1",
+    "Bückumschwung Bedeutung",
+    "Pferd Teil 7 drei Kreis-Flanken Querstütz AK 11/12",
     "TurnGala Kinderbild eröffnet Show",
     "TurnGala Beginn 1987 Sindelfingen",
     "Österreich Team des Jahres erstmals 2026",
@@ -1994,19 +2011,10 @@
     "Urzică Pauschenpferd 2000",
     "Schwebebalken 5 m lang",
     "Frauen-Bundesliga Saison Summe Finale Duelle",
-    "Barren Teil 7 Schwungdrehung AK 11/12",
-    "Straubenhardt vier Titel in Folge 53 Jahre",
-    "Dauser Teammanager Straubenhardt",
-    "Stuttgart 13 Titel in Folge 2012-2024",
-    "Leverkusen drei Finalniederlagen Schmiden",
-    "Koblenz vor einem Jahr 2. Bundesliga",
-    "Cottbus Meister 2010 gegen Straubenhardt",
-    "Gienger Weltmeister Reck 1974",
-    "Code de Pointage Bedeutung",
-    "Scorepunkte Wertungsdifferenz Duell",
-    "Pferd ½ Unterkreisen 1,0 AK 11/12"
+    "Barren Teil 7 Schwungdrehung AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Erleichterte Übung 8,0 sauber schlägt normale Übung Barren 7,7 zu 7,5 AK 11/12",
     "Athletik Schweizer gebeugte Arme zählen nicht 16c AK 11/12",
     "Athletik Test 7b Stab gebeugte Arme 0 Punkte AK 11/12",
     "Athletik Salto vorwärts Folge drei Saltos 7 Punkte AK 11/12",
