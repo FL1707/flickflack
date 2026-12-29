@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-28T05:39:19+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-28",
-  "gruss": "Guten Morgen! Heute Abend feiert die TurnGala ihre Premiere, und für das große Turnfest in München steht endlich der Termin fest. Außerdem stellen wir euch unseren neuen Turner der Woche vor: Radomyr Stelmakh aus Cottbus, den Deutschen Meister im Mehrkampf.",
-  "quizId": "2026-12-28",
+  "aktualisiert": "2026-12-29T05:39:03+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-29",
+  "gruss": "Guten Morgen! Zwischen den Jahren gehört die Bühne den großen Turnshows: Gleich zwei sind gerade auf Tour, und in einer davon turnt ein Mann am Stufenbarren. Außerdem erfahrt ihr, wie der Weltverband das Turnen für Menschen mit Behinderung aufbaut und warum in Nürnberg bald viele Vereinsfahnen wehen.",
+  "quizId": "2026-12-29",
   "zahlDesTages": {
-    "zahl": "79,700",
-    "text": "So viele Punkte holte Radomyr Stelmakh, als er im Juli 2026 in Hannover zum ersten Mal Deutscher Mehrkampfmeister wurde. Bei sechs Geräten sind das im Schnitt rund 13,3 Punkte pro Übung."
+    "zahl": "119",
+    "text": "So viele Tage sind es heute noch bis zum Beginn der Turn-Europameisterschaften in Jerewan. Am 27. April 2027 geht es in der Hauptstadt von Armenien los."
   },
   "turnerDerWoche": {
     "name": "Radomyr Stelmakh",
@@ -77,19 +77,34 @@
   },
   "news": [
     {
-      "id": "2026-12-28-turngala-premiere",
+      "id": "2026-12-28-feuerwerk-hope-tour",
       "rubrik": "DE",
-      "motiv": "trampolin",
+      "motiv": "stufenbarren",
       "datum": "2026-12-28",
-      "titel": "Heute Abend: Vorhang auf für die TurnGala",
-      "teaser": "Um 18.30 Uhr beginnt in Villingen-Schwenningen die Premiere von „LUMINA“ – sie ist ausverkauft.",
+      "titel": "Ein Mann am Stufenbarren: Das Feuerwerk der Turnkunst ist auf Tour",
+      "teaser": "Die Show „hope“ reist durch 23 Städte – am 24. Januar kommt sie nach Berlin.",
       "text": [
-        "Monatelang wurde geplant, heute Abend ist es so weit: In Villingen-Schwenningen startet die TurnGala „LUMINA“. Alle Karten für die Premiere sind weg. Am Nachmittag dürfen Besucher zum ersten Mal auch bei der letzten Probe zuschauen.",
-        "Viel Turnen steckt im Programm. Am Schleuderbrett fliegen die Catwall Acrobats durch die Luft. Ein Trampolin-Trio vom Olympiastützpunkt Stuttgart zeigt schwierige Sprungfolgen. Dazu kommen Übungen am Reck und am Stufenbarren.",
-        "Leuchten soll es auch: Frühere Nationalmannschafts-Gymnastinnen schwingen Bänder mit LED-Lichtern. Durch den Abend führt kein normaler Ansager, sondern der Zauberer Chris Stark.",
-        "Morgen geht es gleich weiter, dann mit zwei Shows in Konstanz. Und in jeder Stadt turnen Kinder und Gruppen aus der Gegend mit. Die letzte Vorstellung ist am 9. Januar in Freiburg."
+        "„Hope“ ist Englisch und heißt Hoffnung. So heißt die neue Show vom Feuerwerk der Turnkunst. Der Tourstart war für den 28. Dezember in Oldenburg angesetzt. Danach geht es quer durch Deutschland, bis zum letzten Auftritt am 30. Januar in Hamburg.",
+        "Besonders spannend ist der Auftritt von Kilian. Er kommt vom Gerätturnen und war neugierig auf die Geräte der Frauen. Also probierte er den Stufenbarren aus. Im Wettkampf turnen Männer dort nicht, in der Show darf er es zeigen.",
+        "Auch Meolie Jauch ist dabei. Sie wurde 2025 Deutsche Meisterin am Stufenbarren. Dazu gibt es eine Konstruktion mit gleich sechs Reckstangen und eine Schaukel hoch in der Luft, die Cloud Swing heißt.",
+        "In Berlin gibt es am 24. Januar zwei Vorstellungen in der Uber Arena, um 14 und um 19 Uhr. Noten werden dort keine vergeben – staunen reicht."
       ],
-      "quelle": "Schwäbischer Turnerbund (stb.de)"
+      "quelle": "Joyn (joyn.de), Feuerwerk der Turnkunst (feuerwerkderturnkunst.de), de.wikipedia.org"
+    },
+    {
+      "id": "2026-12-29-turngala-konstanz",
+      "rubrik": "DE",
+      "motiv": "team",
+      "datum": "2026-12-29",
+      "titel": "TurnGala: Heute zwei Shows in Konstanz",
+      "teaser": "Um 14 und um 18.30 Uhr heißt es „Vorhang auf“ – mit Salto-Künstlern auf einer biegsamen Stange.",
+      "text": [
+        "Die TurnGala „LUMINA“ zieht weiter. Nach dem Start in Villingen-Schwenningen stehen heute gleich zwei Vorstellungen in Konstanz am Bodensee auf dem Plan. Morgen ist Tübingen dran.",
+        "Ein Gerät kennt ihr bestimmt nicht aus eurer Halle: den Russischen Barren. Das ist eine lange, biegsame Stange, die zwei Menschen auf den Schultern halten. Eine dritte Person steht darauf, wird hochgefedert und landet wieder auf der schmalen Stange. In der Show zeigt das ein Trio.",
+        "Auch zwei Teams im Rope Skipping sind dabei, also mit dem Springseil. Dazu kommen Akrobatik zu zweit, Jonglage und Handstandkünste.",
+        "Zwölf Städte in Baden-Württemberg stehen auf dem Tourplan. An Neujahr wird in Aalen geturnt, am 9. Januar endet die Reise in Freiburg."
+      ],
+      "quelle": "TurnGala (turngala.de)"
     },
     {
       "id": "2026-12-27-turnfest-muenchen-2029",
@@ -122,48 +137,33 @@
       "quelle": "International Gymnast (intlgymnast.com), en.wikipedia.org"
     },
     {
-      "id": "2026-12-14-turncamps-osterburg",
-      "rubrik": "NW",
-      "motiv": "reck",
-      "datum": "2026-12-14",
-      "titel": "Turnen in den Ferien: Für Jungs gibt es noch Camp-Plätze",
-      "teaser": "Sechs Wochen Turncamp plant Sachsen-Anhalt für 2027 – zwei davon sind schon ausgebucht.",
-      "text": [
-        "Sechs Stunden Training am Tag, und danach Freizeit mit anderen Turnkindern: Das sind die Turncamps in Osterburg in Sachsen-Anhalt. 2027 soll es wieder sechs Camp-Wochen geben, vier im Sommer und zwei im Herbst. Gewohnt wird in der Landessportschule, trainiert in einer eigenen Gerätturnhalle.",
-        "Die ersten beiden Sommerwochen im Juli sind schon ausgebucht. Für die anderen vier Wochen gab es Mitte Dezember noch Plätze für Jungs. Mädchen kommen dort zurzeit nur auf die Warteliste.",
-        "Diese Wochen waren für Turner noch offen: 25. bis 31. Juli, 1. bis 7. August, 10. bis 16. Oktober und 17. bis 23. Oktober. Vergleicht die Termine aber zuerst mit euren Schulferien. Wenn ihr Lust habt, sprecht mit euren Eltern und eurem Trainer darüber."
-      ],
-      "quelle": "Landesturnverband Sachsen-Anhalt (landesturnverband-sachsen-anhalt.de)"
-    },
-    {
-      "id": "2026-12-22-oesterreich-wahl",
-      "rubrik": "INT",
-      "motiv": "medaille",
-      "datum": "2026-12-22",
-      "titel": "Österreich wählt: Zum ersten Mal gibt es ein „Team des Jahres“",
-      "teaser": "Turner, Akrobatinnen und Trampolinspringer stehen zur Wahl – abgestimmt wird bis zum 8. Januar.",
-      "text": [
-        "Nicht nur in Deutschland werden gerade die Besten des Turnjahres gesucht. Auch Österreich wählt die Turnsportlerin und den Turnsportler des Jahres. Neu ist 2026 eine dritte Gruppe: das Team des Jahres.",
-        "Bei den Männern gibt es drei Kandidaten. Samuel Wachter gewann bei der Junioren-EM Silber am Sprung. Martin Miggitsch holte am Boden seine ersten beiden Weltcup-Medaillen. Und Gino Vetter turnte als einziger Österreicher bei der WM in Rotterdam.",
-        "Bei den Teams treten ganz verschiedene Sportarten gegeneinander an: ein Duo aus der Sportakrobatik, die Juniorinnen im Team-Turnen und ein Synchron-Duo vom Trampolin.",
-        "Die Regel ist einfach: Die Stimmen aus dem Internet zählen zur Hälfte, die andere Hälfte entscheidet eine Fachjury. Wen hättet ihr gewählt?"
-      ],
-      "quelle": "Turnsport Austria (turnsport-austria.at)"
-    },
-    {
-      "id": "2026-12-17-schweiz-nationalkader",
+      "id": "2026-12-08-disability-gymnastics",
       "rubrik": "INT",
       "motiv": "barren",
-      "datum": "2026-12-17",
-      "titel": "Aufstieg geschafft: Zwei Schweizer springen ins A-Kader",
-      "teaser": "Mattia Piffaretti und Dominic Tamsel gehören 2027 zur höchsten Kadergruppe der Schweiz.",
+      "datum": "2026-12-08",
+      "titel": "Turnen für alle: Weltverband baut eine neue Disziplin auf",
+      "teaser": "Für Menschen mit Behinderung gibt es jetzt eigene Wertungsregeln, einen neuen Namen und eigene Internetseiten.",
       "text": [
-        "Im Dezember werden in vielen Ländern die Kader für das neue Jahr eingeteilt. Die Schweiz hat ihre Liste am 17. Dezember veröffentlicht. Es gibt die Gruppen A, B und C, und A ist die höchste.",
-        "Zwei Turner haben den Sprung nach ganz oben geschafft: Mattia Piffaretti und Dominic Tamsel. Der Verband lobt ihre starken Leistungen und ihre Medaillen in der vergangenen Saison.",
-        "Im A-Kader stehen damit sechs Männer und eine Frau. Dazu gehören auch Noe Seifert, Florian Langenegger und Matteo Giubellini. Die einzige Turnerin ist Lena Bickel.",
-        "Die Schweizer Männer hatten ein tolles Jahr: Bei der EM in Zagreb gewann das Team Bronze, bei der WM in Rotterdam wurde es Fünfter. Damit sind sie auch für die WM 2027 in Chengdu qualifiziert."
+        "Turnen mit nur einem Arm? Oder ohne gut sehen zu können? Der Weltverband World Gymnastics arbeitet daran, dass es dafür faire Wettkämpfe gibt. Im November hat er die ersten Regeln veröffentlicht. Es gibt je einen eigenen Code de Pointage für Männer und für Frauen.",
+        "Am Anfang geht es um drei Gruppen: Menschen mit einer Einschränkung an den Armen, an den Beinen oder beim Sehen. Fachleute prüfen vorher, wer starten darf. Das nennt man Klassifizierung.",
+        "Die Regeln haben drei Stufen. Das Schlaue daran: Man darf an jedem Gerät eine andere Stufe turnen. Wem ein Gerät wegen der Behinderung schwerer fällt, der wählt dort einfach eine leichtere.",
+        "Seit Dezember heißt die Disziplin offiziell „Disability Gymnastics“, auf Deutsch etwa „Turnen mit Behinderung“. Noch ist alles in der Testphase. Bis Oktober 2027 wird ausprobiert, was gut klappt und was noch besser werden muss."
       ],
-      "quelle": "Schweizerischer Turnverband (stv-fsg.ch)"
+      "quelle": "World Gymnastics (gymnastics.sport), sportanddev.org"
+    },
+    {
+      "id": "2026-12-17-turnfest-nuernberg-festzug",
+      "rubrik": "DE",
+      "motiv": "kalender",
+      "datum": "2026-12-17",
+      "titel": "Fahnen hoch: Nürnberg plant einen Festzug der Turnvereine",
+      "teaser": "Beim Bayerischen Turnfest 2027 ziehen Hunderte Turnerinnen und Turner durch die Altstadt.",
+      "text": [
+        "Hat euer Verein eine eigene Fahne? Viele alte Turnvereine haben eine, oft gut versteckt im Schrank. In Nürnberg sollen sie wieder ans Licht. Dort findet vom 27. bis 30. Mai 2027 das Bayerische Turnfest statt.",
+        "Los geht es mit einem Festzug. Hunderte Menschen aus den Vereinen laufen gemeinsam durch die Altstadt bis zum Hauptmarkt. Dort beginnt gleich danach die Eröffnungsfeier mit Musik, Tanz und Show.",
+        "Nach dem Umzug kommen die Fahnen nicht sofort wieder in den Schrank: Sie sollen in einer Ausstellung gezeigt werden. Fragt doch mal in eurem Verein nach, wie alt er ist und ob es dort auch eine Fahne gibt!"
+      ],
+      "quelle": "Bayerischer Turnverband (btv-turnen.de)"
     },
     {
       "id": "2026-12-23-klein-turnen-bob",
@@ -806,7 +806,7 @@
       "bis": "2027-01-09",
       "ebene": "national",
       "sparte": "Turnen",
-      "info": "Turn- und Akrobatik-Show ohne Wertung. Start in Villingen-Schwenningen (Premiere ausverkauft), Ende in Freiburg."
+      "info": "Turn- und Akrobatik-Show ohne Wertung. 29. Dezember: zwei Shows in Konstanz, danach unter anderem Tübingen, Stuttgart und zum Schluss Freiburg."
     },
     {
       "name": "European Club Cup Turner – Viertelfinale (online)",
@@ -829,7 +829,7 @@
       "von": "2027-01-24",
       "ebene": "berlin",
       "sparte": "Turnen",
-      "info": "Turn- und Akrobatik-Show ohne Wertung, zwei Vorstellungen um 14 und 19 Uhr."
+      "info": "Turn- und Akrobatik-Show ohne Wertung, zwei Vorstellungen um 14 und 19 Uhr. Die Tour endet am 30. Januar in Hamburg."
     },
     {
       "name": "European Club Cup Turner – Online-Finale (Final 4)",
@@ -957,6 +957,15 @@
       "ebene": "international",
       "sparte": "RSG",
       "info": "Laut Wettkampfkalender des Europäischen Turnverbands. Das genaue Ende steht dort noch nicht."
+    },
+    {
+      "name": "Bayerisches Turnfest",
+      "ort": "Nürnberg",
+      "von": "2027-05-27",
+      "bis": "2027-05-30",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Großes Turnfest des Bayerischen Turnverbands. Start am 27. Mai mit Festzug durch die Altstadt und Eröffnungsfeier."
     },
     {
       "name": "Deutschland-Cup Gerätturnen",
@@ -1106,136 +1115,136 @@
   "quiz": [
     {
       "rubrik": "DE",
-      "frage": "In welcher Stadt findet 2029 das Internationale Deutsche Turnfest statt?",
+      "frage": "An welchem Gerät turnt Kilian in der Show „hope“, obwohl es im Wettkampf ein Frauengerät ist?",
       "antworten": [
-        "Hamburg",
-        "München",
-        "Leipzig",
-        "Köln"
-      ],
-      "richtig": 1,
-      "erklaerung": "Vom 22. bis 26. Mai 2029 ist München an der Reihe. Das letzte Turnfest war 2025 in Leipzig."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Für welchen Verein turnt Radomyr Stelmakh?",
-      "antworten": [
-        "TG Saar",
-        "KTV Straubenhardt",
-        "MTV Ludwigsburg",
-        "SC Cottbus"
-      ],
-      "richtig": 3,
-      "erklaerung": "Seit 2022 lebt und trainiert er in Cottbus."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "An welchem Gerät gewann Alexa Moreno aus Mexiko 2018 WM-Bronze?",
-      "antworten": [
-        "Sprung",
         "Schwebebalken",
-        "Boden",
-        "Stufenbarren"
-      ],
-      "richtig": 0,
-      "erklaerung": "Sie war damit die erste Turnerin aus Mexiko mit einer WM-Medaille."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Wer führt bei der TurnGala „LUMINA“ durch den Abend?",
-      "antworten": [
-        "Ein Roboter",
-        "Ein Kampfrichter",
-        "Ein Zauberer",
-        "Ein Clown"
+        "Pauschenpferd",
+        "Stufenbarren",
+        "Ringe"
       ],
       "richtig": 2,
-      "erklaerung": "Der Zauberer Chris Stark verbindet die einzelnen Auftritte miteinander."
+      "erklaerung": "Männer turnen im Wettkampf am Barren und am Reck, aber nicht am Stufenbarren. In der Show ist das egal."
     },
     {
       "rubrik": "INT",
-      "frage": "Zu ihren wievielten Olympischen Spielen möchte Alexa Moreno 2028?",
+      "frage": "Wie viele Stufen haben die neuen Regeln für das Turnen mit Behinderung?",
       "antworten": [
-        "Zu den zweiten",
-        "Zu den vierten",
-        "Zu den sechsten",
-        "Zu den ersten"
+        "Drei",
+        "Fünf",
+        "Acht",
+        "Zehn"
       ],
-      "richtig": 1,
-      "erklaerung": "Rio 2016, Tokio 2021 und Paris 2024 hat sie schon erlebt."
+      "richtig": 0,
+      "erklaerung": "Man darf sogar an jedem Gerät eine andere Stufe turnen."
     },
     {
-      "rubrik": "Geschichte",
-      "frage": "Welches Land gewann bei Olympia 2024 in Paris Gold mit der Männer-Mannschaft?",
+      "rubrik": "DE",
+      "frage": "In welcher Stadt findet 2027 das Bayerische Turnfest statt?",
       "antworten": [
-        "USA",
-        "China",
-        "Großbritannien",
-        "Japan"
+        "Augsburg",
+        "Würzburg",
+        "Regensburg",
+        "Nürnberg"
       ],
       "richtig": 3,
-      "erklaerung": "Japan überholte China erst am letzten Gerät, dem Reck."
+      "erklaerung": "Vom 27. bis 30. Mai 2027. Zum Start gibt es einen Festzug durch die Altstadt."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Was ist ein Russischer Barren?",
+      "antworten": [
+        "Ein Barren mit drei Holmen",
+        "Eine biegsame Stange, die zwei Menschen auf den Schultern halten",
+        "Ein besonders hoher Stufenbarren",
+        "Ein Barren aus Eis"
+      ],
+      "richtig": 1,
+      "erklaerung": "Eine dritte Person wird darauf hochgefedert und landet wieder auf der Stange. Zu sehen ist das bei der TurnGala."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "In welcher Stadt beginnt am 27. April 2027 die Turn-EM?",
+      "antworten": [
+        "Jerewan",
+        "Leipzig",
+        "Antalya",
+        "Zagreb"
+      ],
+      "richtig": 0,
+      "erklaerung": "Jerewan ist die Hauptstadt von Armenien. Dort turnen Frauen und Männer um EM-Medaillen."
     },
     {
       "rubrik": "Geschichte",
-      "frage": "An welchem Gerät turnt man einen „Diamidov“?",
+      "frage": "Nach Mitch Gaylord ist ein Flugelement am Reck benannt. Mit welchem Land gewann er 1984 Olympia-Gold in der Mannschaft?",
       "antworten": [
-        "Barren",
-        "Ringe",
-        "Pauschenpferd",
+        "Kanada",
+        "Großbritannien",
+        "USA",
+        "Australien"
+      ],
+      "richtig": 2,
+      "erklaerung": "Das war in Los Angeles – also genau dort, wo auch 2028 die Olympischen Spiele stattfinden."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "An welchem Gerät zeigt man das Element „Seitz“?",
+      "antworten": [
+        "Boden",
+        "Stufenbarren",
+        "Schwebebalken",
         "Sprung"
       ],
-      "richtig": 0,
-      "erklaerung": "Das ist eine ganze Drehung im Handstand auf einem Holm, benannt nach Sergei Diamidov."
+      "richtig": 1,
+      "erklaerung": "Es ist ein Flug vom unteren zum oberen Holm mit ganzer Drehung, benannt nach Elisabeth Seitz."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Wie viel wird für einen kleinen Fehler abgezogen?",
+      "frage": "Was bedeutet es, eine Übung „gegengleich“ zu turnen?",
       "antworten": [
-        "0,5 Punkte",
-        "1,0 Punkte",
-        "0,1 Punkte",
-        "0,3 Punkte"
+        "Zu zweit nebeneinander",
+        "Rückwärts vom Abgang bis zum Anfang",
+        "Ganz ohne Pause",
+        "Seitenverkehrt, also zum Beispiel mit Drehung nach rechts statt nach links"
       ],
-      "richtig": 2,
-      "erklaerung": "Klein kostet 0,1, mittel 0,3 und groß 0,5 Punkte."
+      "richtig": 3,
+      "erklaerung": "Alle Pflichtübungen darfst du auch gegengleich turnen. Dafür gibt es keinen Abzug."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Wie sind die Beine bei einem Bückumschwung am Reck?",
+      "frage": "Wohin zeigen die Beine beim Seitspagat?",
       "antworten": [
-        "Gestreckt und geschlossen",
-        "Gegrätscht",
-        "Angehockt",
-        "Überkreuzt"
+        "Eins nach links, eins nach rechts",
+        "Eins nach vorne, eins nach hinten",
+        "Beide nach vorne",
+        "Beide nach oben"
       ],
       "richtig": 0,
-      "erklaerung": "Du beugst nur die Hüfte. Gebeugte Knie sind ein Fehler. Mit gegrätschten Beinen wäre es ein Stalder."
+      "erklaerung": "Zeigt ein Bein nach vorne und eins nach hinten, ist es ein Querspagat."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Pauschenpferd, AK 11/12, Teil 7: Wie viele Kreis-Flanken turnst du im Querstütz vor der Wende?",
+      "frage": "Wie hoch ist der Sprungtisch in der Pflicht der AK 11/12?",
       "antworten": [
-        "Eine",
-        "Drei",
-        "Fünf",
-        "Sieben"
+        "1,00 m",
+        "1,10 m",
+        "1,20 m",
+        "1,35 m"
       ],
-      "richtig": 1,
-      "erklaerung": "Jede der drei Kreis-Flanken ist 0,5 Punkte wert. Dann folgt die Wende als Abgang."
+      "richtig": 2,
+      "erklaerung": "Dahinter liegt ein Mattenaufbau, der 1,00 Meter hoch ist."
     }
   ],
   "kampfrichter": {
-    "titel": "Leichter, aber sauberer?",
-    "situation": "Barren, AK 11/12: Turner A zeigt die normale Pflichtübung ohne Bonusteile (10,0 Punkte). Das Kampfgericht zieht ihm 2,5 Punkte ab. Turner B hat die erleichterte Übung angemeldet (Ausgangswert 8,0). Er turnt sehr sauber und bekommt nur 0,3 Punkte Abzug. Einen Standbonus gibt es für beide nicht.",
-    "frage": "Wer bekommt die höhere Note?",
+    "titel": "Aus acht mach sechs?",
+    "situation": "Athletische Tests, AK 11/12: Beim Seitspreizen hebt ein Turner das gestreckte Bein links und rechts bis auf Schulterhöhe und hält es jeweils 10 Sekunden. Dafür gibt es 8 Punkte. Der Test gehört zu den Beweglichkeitstests 1 bis 6.",
+    "frage": "Wie viel bringen ihm diese 8 Punkte für seine Gesamtwertung?",
     "antworten": [
-      "Turner A, denn die normale Übung zählt immer mehr",
-      "Beide bekommen gleich viel",
-      "Turner B mit 7,7 Punkten"
+      "8 Punkte, sie zählen ganz normal",
+      "6 Punkte, denn Beweglichkeit zählt hier nur zu 75 Prozent",
+      "4 Punkte, denn Beweglichkeit zählt nur halb"
     ],
-    "richtig": 2,
-    "erklaerung": "Turner A kommt auf 10,0 − 2,5 = 7,5 Punkte. Turner B kommt auf 8,0 − 0,3 = 7,7 Punkte. Sauber turnen lohnt sich also! Wichtig: Welche Übung man turnt, muss dem Kampfgericht vorher gesagt werden."
+    "richtig": 1,
+    "erklaerung": "In der AK 11/12 zählen die Beweglichkeitstests 1 bis 6 nur zu 75 Prozent, also zu drei Vierteln. Drei Viertel von 8 sind 6 Punkte. Hebt er das Bein bis Kopfhöhe, gibt es 10 Punkte – davon zählen dann 7,5."
   },
   "lexikon": [
     {
@@ -1709,9 +1718,39 @@
     {
       "begriff": "EYOF",
       "erklaerung": "Das Europäische Olympische Jugendfestival: ein großes Sportfest für junge Athletinnen und Athleten aus ganz Europa, auch mit Turnen."
+    },
+    {
+      "begriff": "Russischer Barren",
+      "erklaerung": "Eine lange, biegsame Stange aus der Akrobatik. Zwei Personen halten sie auf den Schultern, eine dritte springt darauf hoch und landet wieder darauf."
+    },
+    {
+      "begriff": "Cloud Swing",
+      "erklaerung": "Eine Schaukel aus einem locker hängenden Seil, hoch in der Luft. Man sieht sie im Zirkus und in Turnshows."
+    },
+    {
+      "begriff": "Disability Gymnastics",
+      "erklaerung": "Turnen für Menschen mit Behinderung mit eigenen Wertungsregeln. Der Weltverband baut diese Disziplin gerade auf."
+    },
+    {
+      "begriff": "Klassifizierung",
+      "erklaerung": "Fachleute prüfen, welche Behinderung jemand hat und in welcher Gruppe sie oder er starten darf. So werden Wettkämpfe fairer."
+    },
+    {
+      "begriff": "Festzug",
+      "erklaerung": "Ein Umzug durch die Stadt, zum Beispiel zum Beginn eines Turnfests. Viele Vereine laufen mit ihren Fahnen mit."
     }
   ],
   "quizGestellt": [
+    "Kilian Stufenbarren Show hope",
+    "Disability Gymnastics drei Stufen",
+    "Bayerisches Turnfest 2027 Nürnberg",
+    "Russischer Barren biegsame Stange",
+    "EM 2027 Jerewan",
+    "Gaylord USA Mannschaftsgold 1984",
+    "Seitz Stufenbarren Element",
+    "Gegengleich Bedeutung",
+    "Seitspagat Bedeutung",
+    "Sprungtisch 1,20 m AK 11/12",
     "Turnfest 2029 München",
     "Stelmakh Verein SC Cottbus",
     "Moreno Sprung-Bronze WM 2018",
@@ -2001,19 +2040,10 @@
     "Erste Junioren-WM 2019 Győr",
     "Boden Frauen Musik 90 s",
     "Kür Barren Weichmatte 10 cm Abgang AK 12",
-    "Ringe Abgang Salto rückwärts gestreckt AK 11/12",
-    "Straubenhardt 42:24 Cottbus Finale",
-    "Stuttgart Balken 12:5 Finale",
-    "Varfolomeev Musikpanne Keulenmusik",
-    "Koblenz Reck 15:0 Bronze",
-    "Nachwuchsbundesliga Nord 0,95 Vorsprung",
-    "Flatow Barren 1896",
-    "Urzică Pauschenpferd 2000",
-    "Schwebebalken 5 m lang",
-    "Frauen-Bundesliga Saison Summe Finale Duelle",
-    "Barren Teil 7 Schwungdrehung AK 11/12"
+    "Ringe Abgang Salto rückwärts gestreckt AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Athletik Beweglichkeit zählt 75 Prozent Seitspreizen 8 wird 6 AK 11/12",
     "Erleichterte Übung 8,0 sauber schlägt normale Übung Barren 7,7 zu 7,5 AK 11/12",
     "Athletik Schweizer gebeugte Arme zählen nicht 16c AK 11/12",
     "Athletik Test 7b Stab gebeugte Arme 0 Punkte AK 11/12",
