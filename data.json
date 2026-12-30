@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-29T05:39:03+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-29",
-  "gruss": "Guten Morgen! Zwischen den Jahren gehört die Bühne den großen Turnshows: Gleich zwei sind gerade auf Tour, und in einer davon turnt ein Mann am Stufenbarren. Außerdem erfahrt ihr, wie der Weltverband das Turnen für Menschen mit Behinderung aufbaut und warum in Nürnberg bald viele Vereinsfahnen wehen.",
-  "quizId": "2026-12-29",
+  "aktualisiert": "2026-12-30T05:40:32+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-30",
+  "gruss": "Guten Morgen! Heute schauen wir weit nach vorne: Auch bei Olympia 2032 in Brisbane soll geturnt werden. Außerdem lest ihr, wie Deutschlands Turntalente in Kienbaum eine Woche lang neue Elemente geübt haben – und wer bei der TurnGala ganz kurzfristig eingesprungen ist.",
+  "quizId": "2026-12-30",
   "zahlDesTages": {
-    "zahl": "119",
-    "text": "So viele Tage sind es heute noch bis zum Beginn der Turn-Europameisterschaften in Jerewan. Am 27. April 2027 geht es in der Hauptstadt von Armenien los."
+    "zahl": "30",
+    "text": "Ungefähr so viele Stunden trainierten junge Turner beim Lehrgang des DTB-Talentkaders in Kienbaum – in nur sieben Tagen."
   },
   "turnerDerWoche": {
     "name": "Radomyr Stelmakh",
@@ -77,6 +77,36 @@
   },
   "news": [
     {
+      "id": "2026-12-28-turngala-premiere-schwestern",
+      "rubrik": "DE",
+      "motiv": "team",
+      "datum": "2026-12-28",
+      "titel": "TurnGala gestartet: Zwei Schwestern retten eine Nummer",
+      "teaser": "Bei der ausverkauften Premiere fiel ein Trio krank aus – da sprangen Daria und Oleksandra ein.",
+      "text": [
+        "Die Halle war voll, um 18.30 Uhr ging der Vorhang auf: Am Montagabend feierte die TurnGala „LUMINA“ in Villingen-Schwenningen ihre Premiere. Zu sehen waren Übungen am Stufenbarren und am Reck, Trampolinsprünge und Rhythmische Sportgymnastik mit leuchtenden Bändern.",
+        "Eine Nummer musste kurzfristig ausgetauscht werden: Ein Trio war krankheitsbedingt ausgefallen. Dafür kamen die Schwestern Daria und Oleksandra aus der Ukraine auf die Bühne. Sie zeigten Akrobatik zu zweit und waren dabei unglaublich beweglich.",
+        "Auch Kinder hatten ihren großen Auftritt. Eine Gruppe vom TSV Dunningen turnte eine Choreografie, die sie extra für die Show einstudiert hatte.",
+        "Heute Abend ist Tübingen an der Reihe. Nach einem Tag Pause geht es an Neujahr in Aalen weiter, am 9. Januar ist in Freiburg Schluss."
+      ],
+      "quelle": "TurnGala (turngala.de)"
+    },
+    {
+      "id": "2026-12-15-olympia-2032-turnen",
+      "rubrik": "INT",
+      "motiv": "medaille",
+      "datum": "2026-12-15",
+      "titel": "Olympia 2032: Turnen, Trampolin und RSG sollen dabei sein",
+      "teaser": "Während andere Sportarten noch zittern, können sich Turnfans schon auf Brisbane freuen.",
+      "text": [
+        "Die übernächsten Olympischen Sommerspiele finden 2032 in Brisbane in Australien statt. Welche Sportarten dort gezeigt werden, wird gerade festgelegt. Mitte Dezember hat die Spitze des Internationalen Olympischen Komitees (IOC) eine erste Liste mit 38 Disziplinen vorgeschlagen.",
+        "Die gute Nachricht: Gerätturnen, Rhythmische Sportgymnastik und Trampolin gehören dazu. Andere müssen noch warten. Hockey, Wasserball und Golf zum Beispiel kämpfen mit 15 weiteren Disziplinen um neun freie Plätze.",
+        "Geprüft wurde unter anderem, wie beliebt eine Sportart auf der Welt ist und wie aufwendig ihre Wettkämpfe sind. Ganz fest ist das Programm noch nicht: Endgültig wird im April 2027 entschieden.",
+        "Vorher kommt natürlich noch Los Angeles 2028. Und jetzt rechnet mal: Wie alt seid ihr im Sommer 2032?"
+      ],
+      "quelle": "Internationales Olympisches Komitee (über worldofshowjumping.com), Turnsport Austria (turnsport-austria.at)"
+    },
+    {
       "id": "2026-12-28-feuerwerk-hope-tour",
       "rubrik": "DE",
       "motiv": "stufenbarren",
@@ -90,21 +120,6 @@
         "In Berlin gibt es am 24. Januar zwei Vorstellungen in der Uber Arena, um 14 und um 19 Uhr. Noten werden dort keine vergeben – staunen reicht."
       ],
       "quelle": "Joyn (joyn.de), Feuerwerk der Turnkunst (feuerwerkderturnkunst.de), de.wikipedia.org"
-    },
-    {
-      "id": "2026-12-29-turngala-konstanz",
-      "rubrik": "DE",
-      "motiv": "team",
-      "datum": "2026-12-29",
-      "titel": "TurnGala: Heute zwei Shows in Konstanz",
-      "teaser": "Um 14 und um 18.30 Uhr heißt es „Vorhang auf“ – mit Salto-Künstlern auf einer biegsamen Stange.",
-      "text": [
-        "Die TurnGala „LUMINA“ zieht weiter. Nach dem Start in Villingen-Schwenningen stehen heute gleich zwei Vorstellungen in Konstanz am Bodensee auf dem Plan. Morgen ist Tübingen dran.",
-        "Ein Gerät kennt ihr bestimmt nicht aus eurer Halle: den Russischen Barren. Das ist eine lange, biegsame Stange, die zwei Menschen auf den Schultern halten. Eine dritte Person steht darauf, wird hochgefedert und landet wieder auf der schmalen Stange. In der Show zeigt das ein Trio.",
-        "Auch zwei Teams im Rope Skipping sind dabei, also mit dem Springseil. Dazu kommen Akrobatik zu zweit, Jonglage und Handstandkünste.",
-        "Zwölf Städte in Baden-Württemberg stehen auf dem Tourplan. An Neujahr wird in Aalen geturnt, am 9. Januar endet die Reise in Freiburg."
-      ],
-      "quelle": "TurnGala (turngala.de)"
     },
     {
       "id": "2026-12-27-turnfest-muenchen-2029",
@@ -122,6 +137,21 @@
       "quelle": "Deutscher Turner-Bund (dtb.de), ZDF (zdfheute.de)"
     },
     {
+      "id": "2026-11-28-talentkader-kienbaum",
+      "rubrik": "NW",
+      "motiv": "reck",
+      "datum": "2026-11-28",
+      "titel": "30 Stunden in sieben Tagen: Turntalente üben in Kienbaum",
+      "teaser": "Beim Lehrgang des DTB-Talentkaders ging es vor allem um eines: neue Elemente lernen.",
+      "text": [
+        "Eine ganze Woche turnen, zusammen mit den besten Nachwuchsturnern Deutschlands: Das gab es Ende November in Kienbaum. Das große Trainingszentrum liegt in Brandenburg, nicht weit von Berlin. Der Badische Turner-Bund hat davon erzählt.",
+        "In sieben Tagen kamen rund 30 Trainingsstunden zusammen. Im Mittelpunkt standen neue Elemente an den verschiedenen Geräten. Jeder arbeitete an dem, was für ihn gerade wichtig ist. Mit dabei war auch der Bundestrainer für den Nachwuchs, Robert Hirsch.",
+        "Aus Baden kamen neun Turner. Fünf gehören schon zum Talentkader. Vier sind im Landeskader und wollten zeigen, dass sie auch dorthin gehören.",
+        "Der Höhepunkt war das letzte Training: Da führten die Turner den Trainern und den anderen vor, was sie in dieser Woche Neues gelernt hatten. Das wäre doch auch eine schöne Idee für eure Halle!"
+      ],
+      "quelle": "Badischer Turner-Bund (badischer-turner-bund.de)"
+    },
+    {
       "id": "2026-12-27-moreno-viertes-olympia",
       "rubrik": "INT",
       "motiv": "sprung",
@@ -135,35 +165,6 @@
         "Auf Los Angeles freut sie sich besonders. Sie kennt die Stadt gut, und viele aus ihrer Familie könnten zuschauen. Trotzdem will sie nichts überstürzen: Welche Wettkämpfe sie 2027 turnt, weiß sie noch nicht."
       ],
       "quelle": "International Gymnast (intlgymnast.com), en.wikipedia.org"
-    },
-    {
-      "id": "2026-12-08-disability-gymnastics",
-      "rubrik": "INT",
-      "motiv": "barren",
-      "datum": "2026-12-08",
-      "titel": "Turnen für alle: Weltverband baut eine neue Disziplin auf",
-      "teaser": "Für Menschen mit Behinderung gibt es jetzt eigene Wertungsregeln, einen neuen Namen und eigene Internetseiten.",
-      "text": [
-        "Turnen mit nur einem Arm? Oder ohne gut sehen zu können? Der Weltverband World Gymnastics arbeitet daran, dass es dafür faire Wettkämpfe gibt. Im November hat er die ersten Regeln veröffentlicht. Es gibt je einen eigenen Code de Pointage für Männer und für Frauen.",
-        "Am Anfang geht es um drei Gruppen: Menschen mit einer Einschränkung an den Armen, an den Beinen oder beim Sehen. Fachleute prüfen vorher, wer starten darf. Das nennt man Klassifizierung.",
-        "Die Regeln haben drei Stufen. Das Schlaue daran: Man darf an jedem Gerät eine andere Stufe turnen. Wem ein Gerät wegen der Behinderung schwerer fällt, der wählt dort einfach eine leichtere.",
-        "Seit Dezember heißt die Disziplin offiziell „Disability Gymnastics“, auf Deutsch etwa „Turnen mit Behinderung“. Noch ist alles in der Testphase. Bis Oktober 2027 wird ausprobiert, was gut klappt und was noch besser werden muss."
-      ],
-      "quelle": "World Gymnastics (gymnastics.sport), sportanddev.org"
-    },
-    {
-      "id": "2026-12-17-turnfest-nuernberg-festzug",
-      "rubrik": "DE",
-      "motiv": "kalender",
-      "datum": "2026-12-17",
-      "titel": "Fahnen hoch: Nürnberg plant einen Festzug der Turnvereine",
-      "teaser": "Beim Bayerischen Turnfest 2027 ziehen Hunderte Turnerinnen und Turner durch die Altstadt.",
-      "text": [
-        "Hat euer Verein eine eigene Fahne? Viele alte Turnvereine haben eine, oft gut versteckt im Schrank. In Nürnberg sollen sie wieder ans Licht. Dort findet vom 27. bis 30. Mai 2027 das Bayerische Turnfest statt.",
-        "Los geht es mit einem Festzug. Hunderte Menschen aus den Vereinen laufen gemeinsam durch die Altstadt bis zum Hauptmarkt. Dort beginnt gleich danach die Eröffnungsfeier mit Musik, Tanz und Show.",
-        "Nach dem Umzug kommen die Fahnen nicht sofort wieder in den Schrank: Sie sollen in einer Ausstellung gezeigt werden. Fragt doch mal in eurem Verein nach, wie alt er ist und ob es dort auch eine Fahne gibt!"
-      ],
-      "quelle": "Bayerischer Turnverband (btv-turnen.de)"
     },
     {
       "id": "2026-12-23-klein-turnen-bob",
@@ -181,21 +182,6 @@
       "quelle": "hessenschau (hessenschau.de)"
     },
     {
-      "id": "2026-12-20-usa-all-star",
-      "rubrik": "INT",
-      "motiv": "reck",
-      "datum": "2026-12-20",
-      "titel": "Westen gegen Osten: Amerikas Studenten turnen um die Zehn",
-      "teaser": "Beim All-Star-Wettkampf in den USA gibt es keine D-Note – dafür die gute alte 10,0 als Traumziel.",
-      "text": [
-        "In den USA turnen viele der besten Männer für ihre Universität. Vor dem Saisonstart im Januar gibt es einen besonderen Wettkampf: Team West gegen Team Ost. Am Sonntag vor Weihnachten gewann der Westen mit 231,475 zu 229,550 Punkten. Insgesamt führt der Osten aber noch mit 3:2 Siegen.",
-        "Das Besondere ist die Wertung. Statt D-Note plus E-Note gibt es höchstens 10,0 Punkte – so wie früher auch bei Olympia. Wer den Abgang sicher steht, bekommt sogar einen kleinen Bonus. Das kennt ihr von eurem Standbonus!",
-        "Die höchste Note des Tages bekam Brandon Dang für seine Übung am Pauschenpferd: 9,925. Max Odden gewann am Reck mit 9,875. Zum wertvollsten Turner wurde Chase Mondi gewählt. Er landete am Boden alle Bahnen sicher und bekam 9,800 Punkte.",
-        "An jedem Gerät turnten vier Männer pro Team. Am Barren war es besonders eng: Da ging es unentschieden aus."
-      ],
-      "quelle": "College Gymnastics Association (collegegym.org), University of Nebraska (huskers.com)"
-    },
-    {
       "id": "2026-12-24-varfolomeev-weihnachtspause",
       "rubrik": "RSG",
       "motiv": "rsg",
@@ -209,6 +195,21 @@
         "Habt ihr gerade auch trainingsfrei? Dann macht es wie Darja und genießt die freien Tage!"
       ],
       "quelle": "Flashscore (flashscore.de), Deutscher Turner-Bund (dtb.de)"
+    },
+    {
+      "id": "2026-12-09-schuelerliga-kiel",
+      "rubrik": "NW",
+      "motiv": "pferd",
+      "datum": "2026-12-09",
+      "titel": "Schülerliga im Norden: So viele Teams wie noch nie",
+      "teaser": "In Kiel turnten Jungs ab zehn Jahren ihr Ligafinale – die SV Friedrichsort holte den Titel.",
+      "text": [
+        "Eine eigene Liga für Schüler? In Schleswig-Holstein gibt es das. In der Schülerliga starten Turner zwischen zehn und 14 Jahren. Jedes Team darf außerdem einen etwas älteren Turner melden.",
+        "Nach dem Saisonfinale im November in Kiel berichtete der Landesverband von einem Rekord: Fünf Mannschaften aus fünf Vereinen mit zusammen 29 Turnern waren in dieser Saison dabei. Meister wurde die SV Friedrichsort vor der TGSV Nord-Wanderup und dem TSV Bargteheide.",
+        "In der Landesliga war es richtig spannend. Der Altonaer TSV und die SV Friedrichsort kamen punktgleich zum letzten Wettkampf. Friedrichsort führte vor dem Reck noch mit 1,4 Punkten. Dann turnten die Hamburger aus Altona dort drei starke Übungen und holten sich den Titel.",
+        "In der Verbandsliga lagen im Kampf um Platz zwei am Ende nur 0,10 Punkte zwischen zwei Teams. So viel kostet ein einziger kleiner Fehler!"
+      ],
+      "quelle": "Schleswig-Holsteinischer Turnverband (shtv.de)"
     },
     {
       "id": "2026-12-13-trampolin-kadertest",
@@ -806,7 +807,7 @@
       "bis": "2027-01-09",
       "ebene": "national",
       "sparte": "Turnen",
-      "info": "Turn- und Akrobatik-Show ohne Wertung. 29. Dezember: zwei Shows in Konstanz, danach unter anderem Tübingen, Stuttgart und zum Schluss Freiburg."
+      "info": "Turn- und Akrobatik-Show ohne Wertung. 30. Dezember Tübingen, 1. Januar Aalen, 7. Januar Stuttgart, zum Schluss am 9. Januar Freiburg."
     },
     {
       "name": "European Club Cup Turner – Viertelfinale (online)",
@@ -1114,137 +1115,137 @@
   ],
   "quiz": [
     {
-      "rubrik": "DE",
-      "frage": "An welchem Gerät turnt Kilian in der Show „hope“, obwohl es im Wettkampf ein Frauengerät ist?",
+      "rubrik": "INT",
+      "frage": "In welcher Stadt finden die Olympischen Sommerspiele 2032 statt?",
       "antworten": [
-        "Schwebebalken",
+        "Sydney",
+        "Brisbane",
+        "Tokio",
+        "Paris"
+      ],
+      "richtig": 1,
+      "erklaerung": "Brisbane liegt in Australien. Vorher ist 2028 noch Los Angeles an der Reihe."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Welche Sportart muss noch um ihren Platz bei Olympia 2032 zittern?",
+      "antworten": [
+        "Gerätturnen",
+        "Trampolin",
+        "Rhythmische Sportgymnastik",
+        "Hockey"
+      ],
+      "richtig": 3,
+      "erklaerung": "Alle drei Turnsportarten stehen auf der ersten Vorschlagsliste. Endgültig entschieden wird im April 2027."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Wie viele Stunden trainierten die Turntalente beim Lehrgang in Kienbaum in sieben Tagen ungefähr?",
+      "antworten": [
+        "30",
+        "10",
+        "70",
+        "100"
+      ],
+      "richtig": 0,
+      "erklaerung": "Dabei ging es vor allem um neue Elemente. Am Ende führten die Turner vor, was sie gelernt hatten."
+    },
+    {
+      "rubrik": "DE",
+      "frage": "Wer sprang bei der Premiere der TurnGala für ein ausgefallenes Trio ein?",
+      "antworten": [
+        "Ein Zauberer mit Hund",
+        "Eine Kindergruppe",
+        "Zwei Schwestern aus der Ukraine",
+        "Drei Reckturner"
+      ],
+      "richtig": 2,
+      "erklaerung": "Daria und Oleksandra zeigten Akrobatik zu zweit."
+    },
+    {
+      "rubrik": "NW",
+      "frage": "Welcher Verein gewann 2026 die Schülerliga der Turner in Schleswig-Holstein?",
+      "antworten": [
+        "TSV Bargteheide",
+        "SV Friedrichsort",
+        "Altonaer TSV",
+        "TGSV Nord-Wanderup"
+      ],
+      "richtig": 1,
+      "erklaerung": "Friedrichsort ist ein Stadtteil von Kiel. Der Altonaer TSV gewann die Landesliga."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "An welchem Gerät turnt man das Element „Bretschneider“?",
+      "antworten": [
+        "Reck",
+        "Ringe",
         "Pauschenpferd",
-        "Stufenbarren",
-        "Ringe"
-      ],
-      "richtig": 2,
-      "erklaerung": "Männer turnen im Wettkampf am Barren und am Reck, aber nicht am Stufenbarren. In der Show ist das egal."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Wie viele Stufen haben die neuen Regeln für das Turnen mit Behinderung?",
-      "antworten": [
-        "Drei",
-        "Fünf",
-        "Acht",
-        "Zehn"
+        "Boden"
       ],
       "richtig": 0,
-      "erklaerung": "Man darf sogar an jedem Gerät eine andere Stufe turnen."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "In welcher Stadt findet 2027 das Bayerische Turnfest statt?",
-      "antworten": [
-        "Augsburg",
-        "Würzburg",
-        "Regensburg",
-        "Nürnberg"
-      ],
-      "richtig": 3,
-      "erklaerung": "Vom 27. bis 30. Mai 2027. Zum Start gibt es einen Festzug durch die Altstadt."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Was ist ein Russischer Barren?",
-      "antworten": [
-        "Ein Barren mit drei Holmen",
-        "Eine biegsame Stange, die zwei Menschen auf den Schultern halten",
-        "Ein besonders hoher Stufenbarren",
-        "Ein Barren aus Eis"
-      ],
-      "richtig": 1,
-      "erklaerung": "Eine dritte Person wird darauf hochgefedert und landet wieder auf der Stange. Zu sehen ist das bei der TurnGala."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "In welcher Stadt beginnt am 27. April 2027 die Turn-EM?",
-      "antworten": [
-        "Jerewan",
-        "Leipzig",
-        "Antalya",
-        "Zagreb"
-      ],
-      "richtig": 0,
-      "erklaerung": "Jerewan ist die Hauptstadt von Armenien. Dort turnen Frauen und Männer um EM-Medaillen."
+      "erklaerung": "Es ist ein sehr schweres Flugelement mit Doppelsalto und zwei Schrauben, benannt nach Andreas Bretschneider aus Deutschland."
     },
     {
       "rubrik": "Geschichte",
-      "frage": "Nach Mitch Gaylord ist ein Flugelement am Reck benannt. Mit welchem Land gewann er 1984 Olympia-Gold in der Mannschaft?",
+      "frage": "Wer gewann 2021 in Tokio Olympia-Gold im Mehrkampf der Frauen?",
       "antworten": [
-        "Kanada",
-        "Großbritannien",
-        "USA",
-        "Australien"
-      ],
-      "richtig": 2,
-      "erklaerung": "Das war in Los Angeles – also genau dort, wo auch 2028 die Olympischen Spiele stattfinden."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "An welchem Gerät zeigt man das Element „Seitz“?",
-      "antworten": [
-        "Boden",
-        "Stufenbarren",
-        "Schwebebalken",
-        "Sprung"
-      ],
-      "richtig": 1,
-      "erklaerung": "Es ist ein Flug vom unteren zum oberen Holm mit ganzer Drehung, benannt nach Elisabeth Seitz."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Was bedeutet es, eine Übung „gegengleich“ zu turnen?",
-      "antworten": [
-        "Zu zweit nebeneinander",
-        "Rückwärts vom Abgang bis zum Anfang",
-        "Ganz ohne Pause",
-        "Seitenverkehrt, also zum Beispiel mit Drehung nach rechts statt nach links"
+        "Simone Biles",
+        "Rebeca Andrade",
+        "Nadia Comăneci",
+        "Sunisa Lee"
       ],
       "richtig": 3,
-      "erklaerung": "Alle Pflichtübungen darfst du auch gegengleich turnen. Dafür gibt es keinen Abzug."
+      "erklaerung": "Sunisa Lee kommt aus den USA. Silber gewann Rebeca Andrade aus Brasilien."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Wohin zeigen die Beine beim Seitspagat?",
+      "frage": "Wie groß ist die Bodenfläche bei großen Wettkämpfen?",
       "antworten": [
-        "Eins nach links, eins nach rechts",
-        "Eins nach vorne, eins nach hinten",
-        "Beide nach vorne",
-        "Beide nach oben"
+        "8 × 8 Meter",
+        "10 × 10 Meter",
+        "12 × 12 Meter",
+        "15 × 15 Meter"
       ],
-      "richtig": 0,
-      "erklaerung": "Zeigt ein Bein nach vorne und eins nach hinten, ist es ein Querspagat."
+      "richtig": 2,
+      "erklaerung": "Wer über die Linie tritt, bekommt einen Abzug."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Was passiert bei einer Schwungdrehung am Barren?",
+      "antworten": [
+        "Du rollst über beide Holme",
+        "Du drehst dich beim Rückschwung um eine halbe Drehung in den Handstand",
+        "Du springst mit einem Salto ab",
+        "Du drehst dich im Sitzen"
+      ],
+      "richtig": 1,
+      "erklaerung": "In der Pflicht der AK 11/12 kommt sie im Teil 7 vor."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Wie hoch ist der Sprungtisch in der Pflicht der AK 11/12?",
+      "frage": "Wie viele Riesenfelgen turnst du in der erleichterten Reckübung der AK 11/12 im Teil 4 direkt hintereinander?",
       "antworten": [
-        "1,00 m",
-        "1,10 m",
-        "1,20 m",
-        "1,35 m"
+        "Eine",
+        "Zwei",
+        "Drei",
+        "Sechs"
       ],
       "richtig": 2,
-      "erklaerung": "Dahinter liegt ein Mattenaufbau, der 1,00 Meter hoch ist."
+      "erklaerung": "Zusammen sind sie 1,5 Punkte wert – also 0,5 Punkte pro Riesenfelge."
     }
   ],
   "kampfrichter": {
-    "titel": "Aus acht mach sechs?",
-    "situation": "Athletische Tests, AK 11/12: Beim Seitspreizen hebt ein Turner das gestreckte Bein links und rechts bis auf Schulterhöhe und hält es jeweils 10 Sekunden. Dafür gibt es 8 Punkte. Der Test gehört zu den Beweglichkeitstests 1 bis 6.",
-    "frage": "Wie viel bringen ihm diese 8 Punkte für seine Gesamtwertung?",
+    "titel": "Knie krumm – und nun?",
+    "situation": "Athletische Tests, AK 11/12: Ein Turner hält am Stützbarren den Spitzwinkelstütz. Nach 9 Sekunden beugt er die Knie. Er streckt sie gleich wieder und bleibt oben, bis 15 Sekunden vorbei sind.",
+    "frage": "Welche Zeit wird gewertet?",
     "antworten": [
-      "8 Punkte, sie zählen ganz normal",
-      "6 Punkte, denn Beweglichkeit zählt hier nur zu 75 Prozent",
-      "4 Punkte, denn Beweglichkeit zählt nur halb"
+      "15 Sekunden, denn er ist nicht heruntergefallen",
+      "14 Sekunden, für die krummen Knie wird eine Sekunde abgezogen",
+      "9 Sekunden, denn beim Beugen der Knie stoppt die Zeit"
     ],
-    "richtig": 1,
-    "erklaerung": "In der AK 11/12 zählen die Beweglichkeitstests 1 bis 6 nur zu 75 Prozent, also zu drei Vierteln. Drei Viertel von 8 sind 6 Punkte. Hebt er das Bein bis Kopfhöhe, gibt es 10 Punkte – davon zählen dann 7,5."
+    "richtig": 2,
+    "erklaerung": "Beim Spitzwinkelstütz stoppt die Zeit, sobald sich die Knie beugen. Was danach kommt, zählt in diesem Versuch nicht mehr. Für 10 Punkte müsste er 15 Sekunden mit gestreckten Knien halten. Gut zu wissen: Zwei Versuche sind erlaubt, der erste zählt am meisten."
   },
   "lexikon": [
     {
@@ -1738,9 +1739,35 @@
     {
       "begriff": "Festzug",
       "erklaerung": "Ein Umzug durch die Stadt, zum Beispiel zum Beginn eines Turnfests. Viele Vereine laufen mit ihren Fahnen mit."
+    },
+    {
+      "begriff": "Talentkader",
+      "erklaerung": "Eine Gruppe besonders talentierter junger Turner, die der Deutsche Turner-Bund fördert – zum Beispiel mit gemeinsamen Lehrgängen."
+    },
+    {
+      "begriff": "Lehrgang",
+      "erklaerung": "Mehrere Tage gemeinsames Training mit Turnern aus verschiedenen Vereinen oder Landesverbänden."
+    },
+    {
+      "begriff": "Schülerliga",
+      "erklaerung": "Eine Liga nur für junge Turner. In Schleswig-Holstein turnen dort Mannschaften mit Turnern zwischen zehn und 14 Jahren."
+    },
+    {
+      "begriff": "Disziplin",
+      "erklaerung": "Ein eigener Teil einer Sportart. Zum Turnen gehören bei Olympia drei: Gerätturnen, Rhythmische Sportgymnastik und Trampolin."
     }
   ],
   "quizGestellt": [
+    "Olympia 2032 Brisbane Stadt",
+    "Olympia 2032 Hockey muss zittern",
+    "Kienbaum Talentkader 30 Stunden",
+    "TurnGala Schwestern Ersatz für Trio",
+    "Schülerliga Schleswig-Holstein SV Friedrichsort",
+    "Bretschneider Reck",
+    "Sunisa Lee Olympia-Mehrkampf 2021 Tokio",
+    "Bodenfläche 12 x 12 m",
+    "Schwungdrehung Bedeutung",
+    "Reck erleichterte Übung drei Riesenfelgen AK 11/12",
     "Kilian Stufenbarren Show hope",
     "Disability Gymnastics drei Stufen",
     "Bayerisches Turnfest 2027 Nürnberg",
@@ -2030,19 +2057,10 @@
     "Endo Japan Namensgeber",
     "LAD Bedeutung",
     "Ristgriff Bedeutung",
-    "Boden 2b drei Überschläge AK 11/12",
-    "Dolci Kanada Topscorer Finale",
-    "Klessing letzte Übung Boden",
-    "Schönmaier 14 Scorepunkte drei Geräte",
-    "Vazzola Topscorer Nord 114",
-    "Team Berlin RSG Bronze 26:0",
-    "Weingärtner Reck 1896",
-    "Erste Junioren-WM 2019 Győr",
-    "Boden Frauen Musik 90 s",
-    "Kür Barren Weichmatte 10 cm Abgang AK 12",
-    "Ringe Abgang Salto rückwärts gestreckt AK 11/12"
+    "Boden 2b drei Überschläge AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Athletik Spitzwinkelstütz Knie beugen stoppt Zeit 8c AK 11/12",
     "Athletik Beweglichkeit zählt 75 Prozent Seitspreizen 8 wird 6 AK 11/12",
     "Erleichterte Übung 8,0 sauber schlägt normale Übung Barren 7,7 zu 7,5 AK 11/12",
     "Athletik Schweizer gebeugte Arme zählen nicht 16c AK 11/12",
