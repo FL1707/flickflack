@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-30T05:40:32+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-30",
-  "gruss": "Guten Morgen! Heute schauen wir weit nach vorne: Auch bei Olympia 2032 in Brisbane soll geturnt werden. Außerdem lest ihr, wie Deutschlands Turntalente in Kienbaum eine Woche lang neue Elemente geübt haben – und wer bei der TurnGala ganz kurzfristig eingesprungen ist.",
-  "quizId": "2026-12-30",
+  "aktualisiert": "2026-12-31T05:39:10+01:00",
+  "ausgabe": "Morgenausgabe 2026-12-31",
+  "gruss": "Guten Morgen und einen schönen Silvestertag! Kurz vor dem Jahreswechsel gibt es eine Überraschung: Andreas Toba turnt weiter in der Bundesliga, und zwar für einen neuen Verein. Außerdem schauen wir auf besondere Momente des Turnjahres 2026 zurück und verraten euch, was 2027 kommt.",
+  "quizId": "2026-12-31",
   "zahlDesTages": {
-    "zahl": "30",
-    "text": "Ungefähr so viele Stunden trainierten junge Turner beim Lehrgang des DTB-Talentkaders in Kienbaum – in nur sieben Tagen."
+    "zahl": "0,001",
+    "text": "Mit diesem winzigen Vorsprung wurde Illia Kovtun 2026 in Zagreb Europameister im Mehrkampf. Knapper geht es kaum!"
   },
   "turnerDerWoche": {
     "name": "Radomyr Stelmakh",
@@ -77,6 +77,51 @@
   },
   "news": [
     {
+      "id": "2026-12-30-toba-vinnhorst",
+      "rubrik": "DTL",
+      "motiv": "reck",
+      "datum": "2026-12-30",
+      "titel": "Überraschung: Andreas Toba turnt weiter – jetzt für Vinnhorst",
+      "teaser": "Der viermalige Olympia-Teilnehmer wechselt für die Saison 2027 den Verein.",
+      "text": [
+        "Eigentlich sah alles nach Abschied aus. 15 Jahre lang turnte Andreas Toba für den TV Schwäbisch Gmünd-Wetzgau, im November war dort Schluss. Doch jetzt meldet die Deutsche Turnliga: Der 36-Jährige macht weiter! In der Saison 2027 startet er für den TuS Vinnhorst aus Hannover.",
+        "Toba war bei vier Olympischen Spielen dabei. Bei seinem letzten großen internationalen Wettkampf, der EM 2025 in Leipzig, gewann er Silber am Reck. Auch 2026 war er noch stark: Bei den Deutschen Meisterschaften holte er Bronze im Mehrkampf und am Reck.",
+        "Weit fahren muss er zum Training nicht, denn er arbeitet in Hannover als Nachwuchstrainer. Mit ihm kommen vier jüngere Turner neu ins Team, darunter drei Jugendnationalturner. Alle fünf trainieren schon jetzt in Hannover.",
+        "In der letzten Saison wurde Vinnhorst nur Siebter. Jetzt will das Team mehr: „Ziel ist es, 2027 möglichst wieder vorn mitturnen zu können“, sagt Teammanager Steffen Rüter. Los geht es am 3. April gegen den Aufsteiger Exquisa Oberbayern."
+      ],
+      "quelle": "Deutsche Turnliga (deutsche-turnliga.de), de.wikipedia.org"
+    },
+    {
+      "id": "2026-12-31-jahresrueckblick-premieren",
+      "rubrik": "INT",
+      "motiv": "medaille",
+      "datum": "2026-12-31",
+      "titel": "Turnjahr 2026: Noch nie dagewesen!",
+      "teaser": "Eine erste Medaille für Norwegen, ein erster Titel für Taiwan und ein Sieg mit winzigem Vorsprung.",
+      "text": [
+        "Das Magazin International Gymnast hat das Turnjahr 2026 von A bis Z aufgeschrieben. Darin stecken einige Geschichten, die es vorher noch nie gab. Wir haben drei davon für euch ausgesucht.",
+        "Bei der WM in Rotterdam wurde Sebastian Sponevik Dritter am Sprung. Das war die allererste WM-Medaille für Norwegen im Gerätturnen. Am Reck siegte Tang Chia-Hung mit 14,966 Punkten. Er ist der erste Turn-Weltmeister aus Taiwan, das bei Wettkämpfen als Chinesisch Taipeh antritt.",
+        "Und dann war da noch die EM in Zagreb: Illia Kovtun, der für Kroatien turnt, gewann den Mehrkampf mit nur 0,001 Punkten Vorsprung. Das ist hundertmal weniger als ein kleiner Fehler kostet!",
+        "Lustig ist die Geschichte von Frederick Richard aus den USA. Der Weltmeister am Boden hatte sich eine Glaskugel gekauft. In dem Laden hörte er, er könne Gold gewinnen – aber nur, wenn er jeden Tag hart trainiert. Genau das hat er gemacht."
+      ],
+      "quelle": "International Gymnast (intlgymnast.com), NBC Sports (nbcsports.com), Taipei Times (taipeitimes.com)"
+    },
+    {
+      "id": "2026-12-31-ausblick-2027",
+      "rubrik": "DE",
+      "motiv": "kalender",
+      "datum": "2026-12-31",
+      "titel": "Darauf könnt ihr euch 2027 freuen",
+      "teaser": "Jubiläum in Cottbus, Finals in Stuttgart und eine WM, bei der es um Olympia geht.",
+      "text": [
+        "Morgen beginnt ein neues Turnjahr. Den ersten großen Termin habt ihr fast vor der Haustür: Vom 25. bis 28. Februar steigt in Cottbus das Turnier der Meister. Es ist schon die 50. Ausgabe. Zwei Wochen später treffen sich 25 Nationen beim DTB Pokal in Stuttgart.",
+        "Am 3. April startet die Bundesliga der Männer, Ende April folgt die EM in Jerewan in Armenien. Für die Jugend wird es im Juni ernst: Vom 18. bis 20. Juni sind in Heidelberg die Deutschen Jugendmeisterschaften der Turner geplant.",
+        "Im Sommer werden bei den Finals in Stuttgart 25 deutsche Titel im Gerätturnen, in der RSG und im Trampolin vergeben. Im Herbst geht es dann zur WM nach Chengdu in China. Dort werden bei Frauen und Männern jeweils neun Mannschaftsplätze für Olympia 2028 vergeben.",
+        "Alle Termine findet ihr im Tab „Upcoming“. Und welches Element wollt ihr 2027 lernen? Schreibt es euch heute auf – und schaut nächstes Silvester nach, ob es geklappt hat!"
+      ],
+      "quelle": "Deutscher Turner-Bund (dtb.de), Deutsche Turnliga (deutsche-turnliga.de), International Gymnast (intlgymnast.com)"
+    },
+    {
       "id": "2026-12-28-turngala-premiere-schwestern",
       "rubrik": "DE",
       "motiv": "team",
@@ -87,9 +132,9 @@
         "Die Halle war voll, um 18.30 Uhr ging der Vorhang auf: Am Montagabend feierte die TurnGala „LUMINA“ in Villingen-Schwenningen ihre Premiere. Zu sehen waren Übungen am Stufenbarren und am Reck, Trampolinsprünge und Rhythmische Sportgymnastik mit leuchtenden Bändern.",
         "Eine Nummer musste kurzfristig ausgetauscht werden: Ein Trio war krankheitsbedingt ausgefallen. Dafür kamen die Schwestern Daria und Oleksandra aus der Ukraine auf die Bühne. Sie zeigten Akrobatik zu zweit und waren dabei unglaublich beweglich.",
         "Auch Kinder hatten ihren großen Auftritt. Eine Gruppe vom TSV Dunningen turnte eine Choreografie, die sie extra für die Show einstudiert hatte.",
-        "Heute Abend ist Tübingen an der Reihe. Nach einem Tag Pause geht es an Neujahr in Aalen weiter, am 9. Januar ist in Freiburg Schluss."
+        "Der zweite Halt war für den 30. Dezember in Tübingen geplant. An Neujahr geht es in Aalen weiter, gleich mit zwei Vorstellungen um 14 und um 18.30 Uhr. Am 9. Januar ist in Freiburg Schluss."
       ],
-      "quelle": "TurnGala (turngala.de)"
+      "quelle": "TurnGala (turngala.de), Schwäbische Post (schwaebische-post.de)"
     },
     {
       "id": "2026-12-15-olympia-2032-turnen",
@@ -167,21 +212,6 @@
       "quelle": "International Gymnast (intlgymnast.com), en.wikipedia.org"
     },
     {
-      "id": "2026-12-23-klein-turnen-bob",
-      "rubrik": "DE",
-      "motiv": "salto",
-      "datum": "2026-12-23",
-      "titel": "Von der Turnhalle in den Eiskanal: Leona Klein fährt jetzt Bob",
-      "teaser": "Früher turnte sie für Eintracht Frankfurt, heute lenkt sie einen Bob mit Leopardenmuster.",
-      "text": [
-        "Was kann man mit Turnen alles werden? Zum Beispiel Bobpilotin! Leona Klein aus Frankfurt turnte, bis sie 21 war. Als Kind trainierte sie bei der TGS Walldorf, mit 14 Jahren wechselte sie zu Eintracht Frankfurt. Zweimal wurde sie Deutsche Juniorenmeisterin.",
-        "Dann nahm ein Freund sie mit zum Bobtraining. Dort fiel sofort auf, wie viel Schnellkraft sie hat. Zuerst schob sie den Bob an, ein Jahr später saß sie selbst am Steuer. Ende November startete die 25-Jährige in Altenberg zum ersten Mal im Weltcup.",
-        "Beim Lenken half ihr das Gefühl für den eigenen Körper: „Da war das Turnen davor wirklich eine extreme Hilfe“, sagte sie der hessenschau. Am 23. Dezember zeigte der Sender einen Film über ihren Weg.",
-        "Man erkennt sie übrigens leicht: Ihr Markenzeichen ist der Leopard. Das Muster hat sie oft selbst auf ihren Bob gemalt."
-      ],
-      "quelle": "hessenschau (hessenschau.de)"
-    },
-    {
       "id": "2026-12-24-varfolomeev-weihnachtspause",
       "rubrik": "RSG",
       "motiv": "rsg",
@@ -197,21 +227,6 @@
       "quelle": "Flashscore (flashscore.de), Deutscher Turner-Bund (dtb.de)"
     },
     {
-      "id": "2026-12-09-schuelerliga-kiel",
-      "rubrik": "NW",
-      "motiv": "pferd",
-      "datum": "2026-12-09",
-      "titel": "Schülerliga im Norden: So viele Teams wie noch nie",
-      "teaser": "In Kiel turnten Jungs ab zehn Jahren ihr Ligafinale – die SV Friedrichsort holte den Titel.",
-      "text": [
-        "Eine eigene Liga für Schüler? In Schleswig-Holstein gibt es das. In der Schülerliga starten Turner zwischen zehn und 14 Jahren. Jedes Team darf außerdem einen etwas älteren Turner melden.",
-        "Nach dem Saisonfinale im November in Kiel berichtete der Landesverband von einem Rekord: Fünf Mannschaften aus fünf Vereinen mit zusammen 29 Turnern waren in dieser Saison dabei. Meister wurde die SV Friedrichsort vor der TGSV Nord-Wanderup und dem TSV Bargteheide.",
-        "In der Landesliga war es richtig spannend. Der Altonaer TSV und die SV Friedrichsort kamen punktgleich zum letzten Wettkampf. Friedrichsort führte vor dem Reck noch mit 1,4 Punkten. Dann turnten die Hamburger aus Altona dort drei starke Übungen und holten sich den Titel.",
-        "In der Verbandsliga lagen im Kampf um Platz zwei am Ende nur 0,10 Punkte zwischen zwei Teams. So viel kostet ein einziger kleiner Fehler!"
-      ],
-      "quelle": "Schleswig-Holsteinischer Turnverband (shtv.de)"
-    },
-    {
       "id": "2026-12-13-trampolin-kadertest",
       "rubrik": "TRA",
       "motiv": "trampolin",
@@ -225,21 +240,6 @@
         "Schon Ende November gab es in Frankfurt den Test für den Bundeskader. Auch Kinder und Jugendliche aus Cottbus und Potsdam waren dabei. Der jüngste Junge im Feld war erst neun Jahre alt und schaffte alle Mindestanforderungen."
       ],
       "quelle": "Bayerischer Turnverband (btv-turnen.de), Märkischer Turnerbund (maerkischer-turnerbund.de)"
-    },
-    {
-      "id": "2026-12-22-quaas-podcast",
-      "rubrik": "DE",
-      "motiv": "balken",
-      "datum": "2026-12-22",
-      "titel": "Als Kind oft hinten, heute im Nationalteam: Lea Quaas erzählt",
-      "teaser": "Die beste deutsche Mehrkämpferin der WM 2026 spricht im Podcast über Nervosität, ihren Weg und ihr großes Ziel.",
-      "text": [
-        "Lea Quaas aus Chemnitz war bei der WM 2026 in Rotterdam die beste deutsche Mehrkämpferin. Das Mehrkampffinale verpasste sie nur um einen einzigen Platz. Jetzt ist sie zu Gast in „Von Staub zu Gold“, dem Podcast des Deutschen Turner-Bundes.",
-        "Dort erzählt sie, dass sie eher zufällig zum Turnen kam: über die Breitensportgruppe ihres Onkels. Als Kind landete sie oft hinten. Heute findet sie, dass ihr das am Ende sogar geholfen hat.",
-        "Ihr bisher größter Erfolg war die Silbermedaille mit der Mannschaft bei der Heim-EM 2025 in Leipzig. Im Podcast geht es auch darum, wie man lernt, mit Nervosität umzugehen – das kennen bestimmt viele von euch vor einem Wettkampf.",
-        "Für 2027 hat sie ein klares Ziel: Sie möchte sich mit dem deutschen Team für die Olympischen Spiele qualifizieren."
-      ],
-      "quelle": "Deutscher Turner-Bund (dtb.de)"
     },
     {
       "id": "2026-12-22-btfb-podcast-rueckblick",
@@ -585,7 +585,7 @@
   ],
   "liga": {
     "titel": "Deutsche Turnliga 2026 – die Meister",
-    "info": "Die Saison 2026 ist zu Ende. Deutsche Mannschaftsmeister: KTV Straubenhardt (Männer), MTV Stuttgart (Frauen) und TSV Schmiden (RSG). Beim Aufstiegsfinale am 5. Dezember in Oberhausen schaffte Exquisa Oberbayern den Sprung in die 1. Bundesliga. Die neue Saison der 1. Bundesliga Männer beginnt am 3. April 2027. Unten die Duelle vom Aufstiegsfinale und vom DTL-Finale sowie die Endstände.",
+    "info": "Die Saison 2026 ist zu Ende. Deutsche Mannschaftsmeister: KTV Straubenhardt (Männer), MTV Stuttgart (Frauen) und TSV Schmiden (RSG). Beim Aufstiegsfinale am 5. Dezember in Oberhausen schaffte Exquisa Oberbayern den Sprung in die 1. Bundesliga. Die neue Saison der 1. Bundesliga Männer beginnt am 3. April 2027. Andreas Toba turnt dann für den TuS Vinnhorst. Unten die Duelle vom Aufstiegsfinale und vom DTL-Finale sowie die Endstände.",
     "duelle": [
       {
         "liga": "Aufstieg 1. Bundesliga",
@@ -807,7 +807,7 @@
       "bis": "2027-01-09",
       "ebene": "national",
       "sparte": "Turnen",
-      "info": "Turn- und Akrobatik-Show ohne Wertung. 30. Dezember Tübingen, 1. Januar Aalen, 7. Januar Stuttgart, zum Schluss am 9. Januar Freiburg."
+      "info": "Turn- und Akrobatik-Show ohne Wertung. 1. Januar Aalen (14 und 18.30 Uhr), 7. Januar Stuttgart, zum Schluss am 9. Januar Freiburg."
     },
     {
       "name": "European Club Cup Turner – Viertelfinale (online)",
@@ -916,7 +916,7 @@
       "von": "2027-04-03",
       "ebene": "national",
       "sparte": "Turnen",
-      "info": "Laut Deutscher Turnliga: Aufsteiger Exquisa Oberbayern turnt zum Auftakt beim TuS Vinnhorst. Die 2. und 3. Bundesliga starten erst im September."
+      "info": "Laut Deutscher Turnliga: Aufsteiger Exquisa Oberbayern turnt zum Auftakt beim TuS Vinnhorst, für den jetzt Andreas Toba startet. Die 2. und 3. Bundesliga starten erst im September."
     },
     {
       "name": "Turn-Talentschul-Pokal Region Ost (Turner)",
@@ -1115,137 +1115,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "INT",
-      "frage": "In welcher Stadt finden die Olympischen Sommerspiele 2032 statt?",
+      "rubrik": "DTL",
+      "frage": "Für welchen Verein turnt Andreas Toba in der Saison 2027?",
       "antworten": [
-        "Sydney",
-        "Brisbane",
-        "Tokio",
-        "Paris"
-      ],
-      "richtig": 1,
-      "erklaerung": "Brisbane liegt in Australien. Vorher ist 2028 noch Los Angeles an der Reihe."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Welche Sportart muss noch um ihren Platz bei Olympia 2032 zittern?",
-      "antworten": [
-        "Gerätturnen",
-        "Trampolin",
-        "Rhythmische Sportgymnastik",
-        "Hockey"
-      ],
-      "richtig": 3,
-      "erklaerung": "Alle drei Turnsportarten stehen auf der ersten Vorschlagsliste. Endgültig entschieden wird im April 2027."
-    },
-    {
-      "rubrik": "NW",
-      "frage": "Wie viele Stunden trainierten die Turntalente beim Lehrgang in Kienbaum in sieben Tagen ungefähr?",
-      "antworten": [
-        "30",
-        "10",
-        "70",
-        "100"
-      ],
-      "richtig": 0,
-      "erklaerung": "Dabei ging es vor allem um neue Elemente. Am Ende führten die Turner vor, was sie gelernt hatten."
-    },
-    {
-      "rubrik": "DE",
-      "frage": "Wer sprang bei der Premiere der TurnGala für ein ausgefallenes Trio ein?",
-      "antworten": [
-        "Ein Zauberer mit Hund",
-        "Eine Kindergruppe",
-        "Zwei Schwestern aus der Ukraine",
-        "Drei Reckturner"
+        "KTV Straubenhardt",
+        "SC Cottbus",
+        "TuS Vinnhorst",
+        "TG Saar"
       ],
       "richtig": 2,
-      "erklaerung": "Daria und Oleksandra zeigten Akrobatik zu zweit."
+      "erklaerung": "Vinnhorst ist ein Stadtteil von Hannover. Dort arbeitet Toba auch als Nachwuchstrainer."
     },
     {
-      "rubrik": "NW",
-      "frage": "Welcher Verein gewann 2026 die Schülerliga der Turner in Schleswig-Holstein?",
+      "rubrik": "DTL",
+      "frage": "Bei wie vielen Olympischen Spielen war Andreas Toba dabei?",
       "antworten": [
-        "TSV Bargteheide",
-        "SV Friedrichsort",
-        "Altonaer TSV",
-        "TGSV Nord-Wanderup"
+        "Vier",
+        "Eins",
+        "Zwei",
+        "Sieben"
       ],
-      "richtig": 1,
-      "erklaerung": "Friedrichsort ist ein Stadtteil von Kiel. Der Altonaer TSV gewann die Landesliga."
+      "richtig": 0,
+      "erklaerung": "Er turnte 2012 in London, 2016 in Rio, 2021 in Tokio und 2024 in Paris."
     },
     {
-      "rubrik": "Geschichte",
-      "frage": "An welchem Gerät turnt man das Element „Bretschneider“?",
+      "rubrik": "INT",
+      "frage": "Mit wie viel Vorsprung gewann Illia Kovtun 2026 den EM-Mehrkampf in Zagreb?",
       "antworten": [
-        "Reck",
+        "1,5 Punkte",
+        "0,5 Punkte",
+        "0,1 Punkte",
+        "0,001 Punkte"
+      ],
+      "richtig": 3,
+      "erklaerung": "Schon ein einziger kleiner Fehler kostet 0,1 Punkte – hundertmal so viel."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "An welchem Gerät wurde Tang Chia-Hung 2026 Weltmeister?",
+      "antworten": [
         "Ringe",
-        "Pauschenpferd",
-        "Boden"
+        "Reck",
+        "Boden",
+        "Pauschenpferd"
+      ],
+      "richtig": 1,
+      "erklaerung": "Mit 14,966 Punkten wurde er der erste Turn-Weltmeister aus Taiwan."
+    },
+    {
+      "rubrik": "INT",
+      "frage": "Für welches Land gewann Sebastian Sponevik 2026 die allererste WM-Medaille im Gerätturnen?",
+      "antworten": [
+        "Norwegen",
+        "Dänemark",
+        "Island",
+        "Finnland"
       ],
       "richtig": 0,
-      "erklaerung": "Es ist ein sehr schweres Flugelement mit Doppelsalto und zwei Schrauben, benannt nach Andreas Bretschneider aus Deutschland."
+      "erklaerung": "Er holte in Rotterdam Bronze am Sprung."
     },
     {
       "rubrik": "Geschichte",
-      "frage": "Wer gewann 2021 in Tokio Olympia-Gold im Mehrkampf der Frauen?",
+      "frage": "Wer gewann 2016 in Rio Olympia-Gold am Schwebebalken?",
       "antworten": [
-        "Simone Biles",
-        "Rebeca Andrade",
+        "Pauline Schäfer",
         "Nadia Comăneci",
-        "Sunisa Lee"
-      ],
-      "richtig": 3,
-      "erklaerung": "Sunisa Lee kommt aus den USA. Silber gewann Rebeca Andrade aus Brasilien."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Wie groß ist die Bodenfläche bei großen Wettkämpfen?",
-      "antworten": [
-        "8 × 8 Meter",
-        "10 × 10 Meter",
-        "12 × 12 Meter",
-        "15 × 15 Meter"
+        "Sanne Wevers",
+        "Elisabeth Seitz"
       ],
       "richtig": 2,
-      "erklaerung": "Wer über die Linie tritt, bekommt einen Abzug."
+      "erklaerung": "Die Niederländerin beendete 2026 bei der WM in Rotterdam ihre Karriere – vor heimischem Publikum."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Wer gewann 2024 in Paris Olympia-Gold im Einzel der Rhythmischen Sportgymnastik?",
+      "antworten": [
+        "Helen Kevric",
+        "Darja Varfolomeev",
+        "Simone Biles",
+        "Margarita Kolosov"
+      ],
+      "richtig": 1,
+      "erklaerung": "Sie startet für den TSV Schmiden und wurde mit ihm auch 2026 Deutsche Mannschaftsmeisterin."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Was passiert bei einer Schwungdrehung am Barren?",
+      "frage": "An welchem Gerät turnen Männer den Kreuzhang?",
       "antworten": [
-        "Du rollst über beide Holme",
-        "Du drehst dich beim Rückschwung um eine halbe Drehung in den Handstand",
-        "Du springst mit einem Salto ab",
-        "Du drehst dich im Sitzen"
+        "Barren",
+        "Reck",
+        "Pauschenpferd",
+        "Ringe"
+      ],
+      "richtig": 3,
+      "erklaerung": "Der Turner hängt still mit seitlich ausgestreckten Armen – von vorn sieht das aus wie ein Kreuz."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Wie viele Turner stehen bei einer WM normalerweise in einem Gerätefinale?",
+      "antworten": [
+        "Drei",
+        "Acht",
+        "Zwölf",
+        "24"
       ],
       "richtig": 1,
-      "erklaerung": "In der Pflicht der AK 11/12 kommt sie im Teil 7 vor."
+      "erklaerung": "Die acht Besten aus der Qualifikation turnen um die Medaillen."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Wie viele Riesenfelgen turnst du in der erleichterten Reckübung der AK 11/12 im Teil 4 direkt hintereinander?",
+      "frage": "Mit welchem Abgang endet die Ringe-Pflicht der AK 11/12?",
       "antworten": [
-        "Eine",
-        "Zwei",
-        "Drei",
-        "Sechs"
+        "Salto rückwärts gestreckt",
+        "Doppelsalto gehockt",
+        "Salto vorwärts gehockt",
+        "Strecksprung"
       ],
-      "richtig": 2,
-      "erklaerung": "Zusammen sind sie 1,5 Punkte wert – also 0,5 Punkte pro Riesenfelge."
+      "richtig": 0,
+      "erklaerung": "Er ist 1,0 Punkte wert. Typische Fehler sind zu wenig Höhe und eine gebeugte Hüfte."
     }
   ],
   "kampfrichter": {
-    "titel": "Knie krumm – und nun?",
-    "situation": "Athletische Tests, AK 11/12: Ein Turner hält am Stützbarren den Spitzwinkelstütz. Nach 9 Sekunden beugt er die Knie. Er streckt sie gleich wieder und bleibt oben, bis 15 Sekunden vorbei sind.",
-    "frage": "Welche Zeit wird gewertet?",
+    "titel": "Leicht oder normal?",
+    "situation": "Wettkampf der AK 11/12, der nächste Turner ist am Reck dran. Er möchte heute lieber die erleichterte Übung mit 8,0 Punkten Ausgangswert zeigen.",
+    "frage": "Was muss vorher passieren?",
     "antworten": [
-      "15 Sekunden, denn er ist nicht heruntergefallen",
-      "14 Sekunden, für die krummen Knie wird eine Sekunde abgezogen",
-      "9 Sekunden, denn beim Beugen der Knie stoppt die Zeit"
+      "Nichts, die Kampfrichter erkennen das beim Zuschauen",
+      "Dem Kampfgericht muss vor der Übung gesagt werden, welche Übung er turnt",
+      "Er muss zuerst die normale Übung versuchen",
+      "Die anderen Turner müssen zustimmen"
     ],
-    "richtig": 2,
-    "erklaerung": "Beim Spitzwinkelstütz stoppt die Zeit, sobald sich die Knie beugen. Was danach kommt, zählt in diesem Versuch nicht mehr. Für 10 Punkte müsste er 15 Sekunden mit gestreckten Knien halten. Gut zu wissen: Zwei Versuche sind erlaubt, der erste zählt am meisten."
+    "richtig": 1,
+    "erklaerung": "Welche Übung geturnt wird, muss das Kampfgericht vorher wissen. Nur dann ist klar, ob es von 10,0 oder von 8,0 Punkten aus bewertet. Die erleichterte Übung gibt es an fast jedem Gerät, nur am Sprung nicht."
   },
   "lexikon": [
     {
@@ -1755,9 +1756,23 @@
     {
       "begriff": "Disziplin",
       "erklaerung": "Ein eigener Teil einer Sportart. Zum Turnen gehören bei Olympia drei: Gerätturnen, Rhythmische Sportgymnastik und Trampolin."
+    },
+    {
+      "begriff": "Transfer",
+      "erklaerung": "Ein anderes Wort für Vereinswechsel: Ein Sportler verlässt sein Team und startet in Zukunft für einen anderen Verein."
     }
   ],
   "quizGestellt": [
+    "Toba Vereinswechsel TuS Vinnhorst",
+    "Toba vier Olympische Spiele",
+    "Kovtun EM-Mehrkampf 0,001 Vorsprung",
+    "Tang Chia-Hung Reck-Weltmeister 2026",
+    "Sponevik Norwegen erste WM-Medaille",
+    "Sanne Wevers Balken-Gold 2016 Rio",
+    "Varfolomeev Olympia-Gold 2024 Paris",
+    "Kreuzhang Ringe",
+    "Gerätefinale acht Turner",
+    "Ringe Abgang Salto rückwärts gestreckt AK 11/12",
     "Olympia 2032 Brisbane Stadt",
     "Olympia 2032 Hockey muss zittern",
     "Kienbaum Talentkader 30 Stunden",
@@ -2047,19 +2062,10 @@
     "Gienger Olympia-Bronze 1976 Montreal",
     "Winkelstütz Bedeutung",
     "Strecksturzhang Bedeutung",
-    "Sprung Überschlag Teil 3 Sprungrolle AK 11/12",
-    "Pokalturnen Gretel-Bergmann-Sporthalle",
-    "Pokalturnen 4 aus 6",
-    "Ludwigsburg gegen Oberbayern Aufstiegsfinale",
-    "Schmiden fünf Titel in Folge",
-    "Klessing Junioren-EM 2016 Bern",
-    "Olympia 1896 Athen",
-    "Endo Japan Namensgeber",
-    "LAD Bedeutung",
-    "Ristgriff Bedeutung",
-    "Boden 2b drei Überschläge AK 11/12"
+    "Sprung Überschlag Teil 3 Sprungrolle AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Erleichterte Übung vorher dem Kampfgericht ansagen AK 11/12",
     "Athletik Spitzwinkelstütz Knie beugen stoppt Zeit 8c AK 11/12",
     "Athletik Beweglichkeit zählt 75 Prozent Seitspreizen 8 wird 6 AK 11/12",
     "Erleichterte Übung 8,0 sauber schlägt normale Übung Barren 7,7 zu 7,5 AK 11/12",
