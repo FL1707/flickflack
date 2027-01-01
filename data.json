@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-31T05:39:10+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-31",
-  "gruss": "Guten Morgen und einen schönen Silvestertag! Kurz vor dem Jahreswechsel gibt es eine Überraschung: Andreas Toba turnt weiter in der Bundesliga, und zwar für einen neuen Verein. Außerdem schauen wir auf besondere Momente des Turnjahres 2026 zurück und verraten euch, was 2027 kommt.",
-  "quizId": "2026-12-31",
+  "aktualisiert": "2027-01-01T05:39:26+01:00",
+  "ausgabe": "Morgenausgabe 2027-01-01",
+  "gruss": "Frohes neues Jahr! Mit dem 1. Januar gelten auch die neuen Bundeskader: 80 Gerätturner stehen auf der Liste für 2027. Außerdem erfahrt ihr, wann Berlins Schulen um die Wette turnen, und warum sogar Simone Biles einer Trampolinspringerin gratuliert.",
+  "quizId": "2027-01-01",
   "zahlDesTages": {
-    "zahl": "0,001",
-    "text": "Mit diesem winzigen Vorsprung wurde Illia Kovtun 2026 in Zagreb Europameister im Mehrkampf. Knapper geht es kaum!"
+    "zahl": "80",
+    "text": "So viele Gerätturner stehen auf der Kaderliste des Deutschen Turner-Bundes für 2027 – vom Talentkader bis zum Perspektivkader."
   },
   "turnerDerWoche": {
     "name": "Radomyr Stelmakh",
@@ -77,6 +77,36 @@
   },
   "news": [
     {
+      "id": "2027-01-01-neue-kader",
+      "rubrik": "DE",
+      "motiv": "ringe",
+      "datum": "2027-01-01",
+      "titel": "Neues Jahr, neue Liste: Diese Kader gelten ab heute",
+      "teaser": "80 Gerätturner gehören 2027 zu den Kadern des Deutschen Turner-Bundes.",
+      "text": [
+        "Am 1. Januar beginnt nicht nur ein neues Jahr. Heute starten auch die neuen Kader des Deutschen Turner-Bundes (DTB). Ein Kader ist eine Gruppe besonders starker Sportler, die extra gefördert werden. Der Platz gilt grundsätzlich für ein Jahr, also bis zum 31. Dezember 2027.",
+        "Bei den Gerätturnern stehen 80 Namen auf der Liste. 19 gehören zum Perspektivkader, zum Beispiel Lucas Kochan, Timo Eder, Nils Dunkel und der Deutsche Mehrkampfmeister Radomyr Stelmakh. Dahinter folgen 36 Plätze in den beiden Nachwuchskadern und 25 im Talentkader.",
+        "Wie kommt man in den Talentkader? Dafür gibt es einen Kadertest. Dort zählen die technischen Grundlagen 60 Prozent und der athletische Test 40 Prozent. Sauberes Turnen und Kraft gehören also zusammen.",
+        "Auch andere Sparten haben neue Listen. Beim Trampolin sind acht Springerinnen und Springer im Perspektivkader, darunter Fabian Vogel und Aileen Rösler. In der Rhythmischen Sportgymnastik stehen sechs Gymnastinnen sogar im Olympiakader, der höchsten Stufe."
+      ],
+      "quelle": "Deutscher Turner-Bund (dtb.de)"
+    },
+    {
+      "id": "2027-01-01-schulturnen-berlin",
+      "rubrik": "BER",
+      "motiv": "team",
+      "datum": "2027-01-01",
+      "titel": "Drei Tage Schulturnen: Turnt eure Schule mit?",
+      "teaser": "Vom 23. bis 25. Februar treffen sich Berlins Schulmannschaften in Schöneberg.",
+      "text": [
+        "Turnen könnt ihr nicht nur für euren Verein, sondern auch für eure Schule. Am 23. und 24. Februar sind in der Sporthalle Schöneberg die Turnwettkämpfe der Berliner Schulen. Am 25. Februar folgt dort „Jugend trainiert für Olympia und Paralympics“.",
+        "An den ersten beiden Tagen sind die Klassen 1 bis 6 dran. Geturnt wird ein Vierkampf: Boden, Sprung, Reck und dazu Barren für die Jungen oder Balken für die Mädchen. Fünf Kinder bilden eine Mannschaft, die besten vier Wertungen pro Gerät zählen.",
+        "Am dritten Tag gibt es auch einen Wettkampf für den Jahrgang 2014 und jünger, ab Klasse 5. Da ist einiges anders als im Verein: Ihr turnt Bahnen mit mehreren Geräten, rollt synchron im Team, klettert, springt weit aus dem Stand und lauft eine Staffel. Die Siegermannschaft darf zum Bundesfinale im Mai, und das ist auch in Berlin.",
+        "Anmelden muss euch die Schule, und zwar bis zum 10. Februar. Habt ihr Lust? Dann fragt nach den Ferien einfach eure Sportlehrerin oder euren Sportlehrer!"
+      ],
+      "quelle": "Berliner Turn- und Freizeitsport-Bund (btfb.de), Senatsverwaltung für Bildung, Jugend und Familie Berlin"
+    },
+    {
       "id": "2026-12-30-toba-vinnhorst",
       "rubrik": "DTL",
       "motiv": "reck",
@@ -90,6 +120,36 @@
         "In der letzten Saison wurde Vinnhorst nur Siebter. Jetzt will das Team mehr: „Ziel ist es, 2027 möglichst wieder vorn mitturnen zu können“, sagt Teammanager Steffen Rüter. Los geht es am 3. April gegen den Aufsteiger Exquisa Oberbayern."
       ],
       "quelle": "Deutsche Turnliga (deutsche-turnliga.de), de.wikipedia.org"
+    },
+    {
+      "id": "2026-12-30-yulo-asienspiele",
+      "rubrik": "INT",
+      "motiv": "boden",
+      "datum": "2026-12-30",
+      "titel": "Goldjunge Yulo: Zwei Siege in zwei Tagen",
+      "teaser": "Der Sender GMA blickt auf das Sportjahr der Philippinen zurück – und ein Turner steht ganz vorn.",
+      "text": [
+        "Auf den Philippinen ist Carlos Yulo ein Superstar. Der Sender GMA hat jetzt auf das Sportjahr 2026 zurückgeschaut. Dabei geht es gleich am Anfang um den Turner: Bei den Asienspielen im September in Japan gewann er Gold am Boden und am Sprung.",
+        "Zwei Goldmedaillen bei denselben Asienspielen – das hatte vor ihm noch kein Turner von den Philippinen geschafft. Zwischen den beiden Siegen lag nur ein Tag.",
+        "Am Boden war es richtig eng. Yulo bekam 14,666 Punkte: 5,7 für die Schwierigkeit und 8,966 für die Ausführung. Milad Karimi aus Kasachstan kam auf 14,600. Der Abstand war also kleiner als ein kleiner Fehler!",
+        "Am Sprung zählte der Mittelwert aus zwei Sprüngen, so wie in eurer Pflicht. Yulo kam auf 14,599 Punkte. Bei Olympia 2024 in Paris hatte er genau diese beiden Geräte auch schon gewonnen."
+      ],
+      "quelle": "GMA News (gmanetwork.com)"
+    },
+    {
+      "id": "2026-12-21-ahsinger-abschied",
+      "rubrik": "TRA",
+      "motiv": "trampolin",
+      "datum": "2026-12-21",
+      "titel": "Nach 25 Jahren auf dem Trampolin: Nicole Ahsinger hört auf",
+      "teaser": "Mit drei Jahren fing sie an, mit 28 macht die Amerikanerin Schluss.",
+      "text": [
+        "Nicole Ahsinger war drei Jahre alt, als sie mit dem Trampolinturnen anfing. Schon als kleines Mädchen erzählte sie ihrer Mutter, dass sie einmal zu Olympia will. Jetzt, 25 Jahre später, hat die Amerikanerin ihr Karriereende bekannt gegeben.",
+        "Ihr Traum ging gleich zweimal in Erfüllung. 2016 in Rio war sie mit 18 die jüngste Trampolinspringerin im Feld und wurde 15. Fünf Jahre später in Tokio schaffte sie es ins Finale und wurde Sechste. 2024 in Paris war sie als Ersatzspringerin dabei.",
+        "Was hat ihr geholfen, so viel besser zu werden? Ihr Trainer achtete darauf, dass sie ihre Übungen immer wieder wiederholte. So wurde sie sicherer.",
+        "Zum Abschied gratulierte ihr sogar Simone Biles. Ahsinger bedankte sich bei ihrem Trainer und bei ihren Freunden. Und sie versprach, die Springerinnen und Springer weiter zu unterstützen – jetzt eben als Fan."
+      ],
+      "quelle": "EssentiallySports (essentiallysports.com), en.wikipedia.org"
     },
     {
       "id": "2026-12-31-jahresrueckblick-premieren",
@@ -114,10 +174,10 @@
       "titel": "Darauf könnt ihr euch 2027 freuen",
       "teaser": "Jubiläum in Cottbus, Finals in Stuttgart und eine WM, bei der es um Olympia geht.",
       "text": [
-        "Morgen beginnt ein neues Turnjahr. Den ersten großen Termin habt ihr fast vor der Haustür: Vom 25. bis 28. Februar steigt in Cottbus das Turnier der Meister. Es ist schon die 50. Ausgabe. Zwei Wochen später treffen sich 25 Nationen beim DTB Pokal in Stuttgart.",
+        "Das neue Turnjahr hat begonnen. Den ersten großen Termin habt ihr fast vor der Haustür: Vom 25. bis 28. Februar steigt in Cottbus das Turnier der Meister. Es ist schon die 50. Ausgabe. Zwei Wochen später treffen sich 25 Nationen beim DTB Pokal in Stuttgart.",
         "Am 3. April startet die Bundesliga der Männer, Ende April folgt die EM in Jerewan in Armenien. Für die Jugend wird es im Juni ernst: Vom 18. bis 20. Juni sind in Heidelberg die Deutschen Jugendmeisterschaften der Turner geplant.",
         "Im Sommer werden bei den Finals in Stuttgart 25 deutsche Titel im Gerätturnen, in der RSG und im Trampolin vergeben. Im Herbst geht es dann zur WM nach Chengdu in China. Dort werden bei Frauen und Männern jeweils neun Mannschaftsplätze für Olympia 2028 vergeben.",
-        "Alle Termine findet ihr im Tab „Upcoming“. Und welches Element wollt ihr 2027 lernen? Schreibt es euch heute auf – und schaut nächstes Silvester nach, ob es geklappt hat!"
+        "Alle Termine findet ihr im Tab „Upcoming“. Und welches Element wollt ihr 2027 lernen? Schreibt es euch auf – und schaut an Silvester nach, ob es geklappt hat!"
       ],
       "quelle": "Deutscher Turner-Bund (dtb.de), Deutsche Turnliga (deutsche-turnliga.de), International Gymnast (intlgymnast.com)"
     },
@@ -132,24 +192,9 @@
         "Die Halle war voll, um 18.30 Uhr ging der Vorhang auf: Am Montagabend feierte die TurnGala „LUMINA“ in Villingen-Schwenningen ihre Premiere. Zu sehen waren Übungen am Stufenbarren und am Reck, Trampolinsprünge und Rhythmische Sportgymnastik mit leuchtenden Bändern.",
         "Eine Nummer musste kurzfristig ausgetauscht werden: Ein Trio war krankheitsbedingt ausgefallen. Dafür kamen die Schwestern Daria und Oleksandra aus der Ukraine auf die Bühne. Sie zeigten Akrobatik zu zweit und waren dabei unglaublich beweglich.",
         "Auch Kinder hatten ihren großen Auftritt. Eine Gruppe vom TSV Dunningen turnte eine Choreografie, die sie extra für die Show einstudiert hatte.",
-        "Der zweite Halt war für den 30. Dezember in Tübingen geplant. An Neujahr geht es in Aalen weiter, gleich mit zwei Vorstellungen um 14 und um 18.30 Uhr. Am 9. Januar ist in Freiburg Schluss."
+        "Der zweite Halt war für den 30. Dezember in Tübingen geplant. Heute, an Neujahr, geht es in Aalen weiter, gleich mit zwei Vorstellungen um 14 und um 18.30 Uhr. Am 9. Januar ist in Freiburg Schluss."
       ],
       "quelle": "TurnGala (turngala.de), Schwäbische Post (schwaebische-post.de)"
-    },
-    {
-      "id": "2026-12-15-olympia-2032-turnen",
-      "rubrik": "INT",
-      "motiv": "medaille",
-      "datum": "2026-12-15",
-      "titel": "Olympia 2032: Turnen, Trampolin und RSG sollen dabei sein",
-      "teaser": "Während andere Sportarten noch zittern, können sich Turnfans schon auf Brisbane freuen.",
-      "text": [
-        "Die übernächsten Olympischen Sommerspiele finden 2032 in Brisbane in Australien statt. Welche Sportarten dort gezeigt werden, wird gerade festgelegt. Mitte Dezember hat die Spitze des Internationalen Olympischen Komitees (IOC) eine erste Liste mit 38 Disziplinen vorgeschlagen.",
-        "Die gute Nachricht: Gerätturnen, Rhythmische Sportgymnastik und Trampolin gehören dazu. Andere müssen noch warten. Hockey, Wasserball und Golf zum Beispiel kämpfen mit 15 weiteren Disziplinen um neun freie Plätze.",
-        "Geprüft wurde unter anderem, wie beliebt eine Sportart auf der Welt ist und wie aufwendig ihre Wettkämpfe sind. Ganz fest ist das Programm noch nicht: Endgültig wird im April 2027 entschieden.",
-        "Vorher kommt natürlich noch Los Angeles 2028. Und jetzt rechnet mal: Wie alt seid ihr im Sommer 2032?"
-      ],
-      "quelle": "Internationales Olympisches Komitee (über worldofshowjumping.com), Turnsport Austria (turnsport-austria.at)"
     },
     {
       "id": "2026-12-28-feuerwerk-hope-tour",
@@ -182,21 +227,6 @@
       "quelle": "Deutscher Turner-Bund (dtb.de), ZDF (zdfheute.de)"
     },
     {
-      "id": "2026-11-28-talentkader-kienbaum",
-      "rubrik": "NW",
-      "motiv": "reck",
-      "datum": "2026-11-28",
-      "titel": "30 Stunden in sieben Tagen: Turntalente üben in Kienbaum",
-      "teaser": "Beim Lehrgang des DTB-Talentkaders ging es vor allem um eines: neue Elemente lernen.",
-      "text": [
-        "Eine ganze Woche turnen, zusammen mit den besten Nachwuchsturnern Deutschlands: Das gab es Ende November in Kienbaum. Das große Trainingszentrum liegt in Brandenburg, nicht weit von Berlin. Der Badische Turner-Bund hat davon erzählt.",
-        "In sieben Tagen kamen rund 30 Trainingsstunden zusammen. Im Mittelpunkt standen neue Elemente an den verschiedenen Geräten. Jeder arbeitete an dem, was für ihn gerade wichtig ist. Mit dabei war auch der Bundestrainer für den Nachwuchs, Robert Hirsch.",
-        "Aus Baden kamen neun Turner. Fünf gehören schon zum Talentkader. Vier sind im Landeskader und wollten zeigen, dass sie auch dorthin gehören.",
-        "Der Höhepunkt war das letzte Training: Da führten die Turner den Trainern und den anderen vor, was sie in dieser Woche Neues gelernt hatten. Das wäre doch auch eine schöne Idee für eure Halle!"
-      ],
-      "quelle": "Badischer Turner-Bund (badischer-turner-bund.de)"
-    },
-    {
       "id": "2026-12-27-moreno-viertes-olympia",
       "rubrik": "INT",
       "motiv": "sprung",
@@ -225,35 +255,6 @@
         "Habt ihr gerade auch trainingsfrei? Dann macht es wie Darja und genießt die freien Tage!"
       ],
       "quelle": "Flashscore (flashscore.de), Deutscher Turner-Bund (dtb.de)"
-    },
-    {
-      "id": "2026-12-13-trampolin-kadertest",
-      "rubrik": "TRA",
-      "motiv": "trampolin",
-      "datum": "2026-12-13",
-      "titel": "Springen, dehnen, Kraft zeigen: Trampolin-Talente im Kadertest",
-      "teaser": "Über 60 junge Springerinnen und Springer kämpften in München um Plätze im Bayern-Kader 2027.",
-      "text": [
-        "Nicht nur Gerätturner müssen zum Kadertest. Vom 11. bis 13. Dezember trafen sich über 60 Trampolin-Talente aus ganz Bayern in München. Sie zeigten ihr Können auf dem Trampolin und auf dem Doppel-Mini-Trampolin.",
-        "Schöne Sprünge allein reichten aber nicht. Geprüft wurden auch Beweglichkeit, Kraft und Kondition. Das kennt ihr bestimmt von euren eigenen Athletiktests!",
-        "Am Ende wurden beim Trampolin 34 Plätze in den verschiedenen Landeskadern vergeben. Auf dem Doppel-Mini-Trampolin kamen elf Talente direkt in den Kader für 2027.",
-        "Schon Ende November gab es in Frankfurt den Test für den Bundeskader. Auch Kinder und Jugendliche aus Cottbus und Potsdam waren dabei. Der jüngste Junge im Feld war erst neun Jahre alt und schaffte alle Mindestanforderungen."
-      ],
-      "quelle": "Bayerischer Turnverband (btv-turnen.de), Märkischer Turnerbund (maerkischer-turnerbund.de)"
-    },
-    {
-      "id": "2026-12-22-btfb-podcast-rueckblick",
-      "rubrik": "BER",
-      "motiv": "rsg",
-      "datum": "2026-12-22",
-      "titel": "Berlin blickt zurück: Ein Podcast über das Turnjahr 2026",
-      "teaser": "In der 17. Folge von „Der Sinn der Übung“ geht es um Berliner Erfolge und um das, was 2027 kommt.",
-      "text": [
-        "Der Berliner Turn- und Freizeitsport-Bund (BTFB) hat einen eigenen Podcast. Er heißt „Der Sinn der Übung“. In der neuen Folge schauen Sonja Schmeisser und Claudio Preil auf das Jahr 2026 zurück.",
-        "Ein großes Thema sind die Erfolge der Rhythmischen Sportgymnastik. Das Team Berlin holte zum Beispiel im November Bronze beim Finale der RSG-Bundesliga. Es geht auch um die vielen Menschen, die in den Vereinen ehrenamtlich helfen.",
-        "Danach blicken die beiden nach vorne: auf neue Ideen für den Schulsport und auf sportliche Höhepunkte im Jahr 2027. Was in Berlin schon geplant ist, findet ihr im Tab „Upcoming“ – zum Beispiel das Berlin Team Masters im Februar."
-      ],
-      "quelle": "Berliner Turn- und Freizeitsport-Bund (btfb.de)"
     }
   ],
   "wettkaempfe": [
@@ -858,6 +859,15 @@
       "info": "Vorführgruppen aus Vereinen des BTFB und des Märkischen Turnerbundes zeigen ihre Shows."
     },
     {
+      "name": "Turnwettkämpfe der Berliner Schulen",
+      "ort": "Berlin, Sporthalle Schöneberg",
+      "von": "2027-02-23",
+      "bis": "2027-02-24",
+      "ebene": "berlin",
+      "sparte": "Turnen",
+      "info": "Mannschaften der Klassen 1 bis 6, Vierkampf in den P-Stufen. Jungen turnen am 23. Februar. Anmeldung durch die Schule bis 10. Februar."
+    },
+    {
       "name": "Turnier der Meister (Weltcup)",
       "ort": "Cottbus, Lausitz-Arena",
       "von": "2027-02-25",
@@ -866,6 +876,14 @@
       "sparte": "Turnen",
       "info": "50. Ausgabe – Weltcup an den einzelnen Geräten, laut DTB mit besonderen Jubiläumsaktionen.",
       "highlight": true
+    },
+    {
+      "name": "Jugend trainiert für Olympia und Paralympics – Berliner Schulwettkampf Gerätturnen",
+      "ort": "Berlin, Sporthalle Schöneberg",
+      "von": "2027-02-25",
+      "ebene": "berlin",
+      "sparte": "Turnen",
+      "info": "Landessieger in den Wettkampfklassen III, Mixed und IV fahren zum Bundesfinale. Anmeldung durch die Schule bis 10. Februar."
     },
     {
       "name": "Deutsche Meisterschaften Doppel-Mini-Trampolin",
@@ -958,6 +976,15 @@
       "ebene": "international",
       "sparte": "RSG",
       "info": "Laut Wettkampfkalender des Europäischen Turnverbands. Das genaue Ende steht dort noch nicht."
+    },
+    {
+      "name": "Jugend trainiert für Olympia und Paralympics – Bundesfinale Gerätturnen",
+      "ort": "Berlin",
+      "von": "2027-05-12",
+      "bis": "2027-05-13",
+      "ebene": "national",
+      "sparte": "Turnen",
+      "info": "Die besten Schulmannschaften aus ganz Deutschland. Laut Ausschreibung des BTFB."
     },
     {
       "name": "Bayerisches Turnfest",
@@ -1115,138 +1142,138 @@
   ],
   "quiz": [
     {
-      "rubrik": "DTL",
-      "frage": "Für welchen Verein turnt Andreas Toba in der Saison 2027?",
+      "rubrik": "DE",
+      "frage": "Wie lange gilt ein Platz im Bundeskader grundsätzlich?",
       "antworten": [
-        "KTV Straubenhardt",
-        "SC Cottbus",
-        "TuS Vinnhorst",
-        "TG Saar"
+        "Einen Monat",
+        "Bis zu den nächsten Olympischen Spielen",
+        "Ein Jahr",
+        "Für immer"
       ],
       "richtig": 2,
-      "erklaerung": "Vinnhorst ist ein Stadtteil von Hannover. Dort arbeitet Toba auch als Nachwuchstrainer."
+      "erklaerung": "Die neuen Kader gelten vom 1. Januar bis zum 31. Dezember 2027. Danach wird neu entschieden."
     },
     {
-      "rubrik": "DTL",
-      "frage": "Bei wie vielen Olympischen Spielen war Andreas Toba dabei?",
+      "rubrik": "BER",
+      "frage": "Wo finden im Februar 2027 die Turnwettkämpfe der Berliner Schulen statt?",
       "antworten": [
-        "Vier",
-        "Eins",
-        "Zwei",
-        "Sieben"
+        "Sporthalle Schöneberg",
+        "Uber Arena",
+        "Kuppelsaal im Olympiapark",
+        "Horst-Korber-Sportzentrum"
       ],
       "richtig": 0,
-      "erklaerung": "Er turnte 2012 in London, 2016 in Rio, 2021 in Tokio und 2024 in Paris."
+      "erklaerung": "Dort wird drei Tage lang geturnt: am 23. und 24. Februar und bei „Jugend trainiert“ am 25. Februar."
     },
     {
-      "rubrik": "INT",
-      "frage": "Mit wie viel Vorsprung gewann Illia Kovtun 2026 den EM-Mehrkampf in Zagreb?",
+      "rubrik": "BER",
+      "frage": "Welche Aufgabe gehört beim Schulwettkampf U14 von „Jugend trainiert“ zum Turnwettkampf dazu?",
       "antworten": [
-        "1,5 Punkte",
-        "0,5 Punkte",
-        "0,1 Punkte",
-        "0,001 Punkte"
+        "Weitwurf",
+        "Schwimmen",
+        "Seilspringen",
+        "Klettern"
       ],
       "richtig": 3,
-      "erklaerung": "Schon ein einziger kleiner Fehler kostet 0,1 Punkte – hundertmal so viel."
+      "erklaerung": "Dazu kommen Standweitsprung und Staffellauf. Beim Bundesfinale wird an der Stange geklettert."
     },
     {
       "rubrik": "INT",
-      "frage": "An welchem Gerät wurde Tang Chia-Hung 2026 Weltmeister?",
+      "frage": "Für welches Land turnt Carlos Yulo?",
       "antworten": [
-        "Ringe",
-        "Reck",
-        "Boden",
-        "Pauschenpferd"
+        "Japan",
+        "Philippinen",
+        "Kasachstan",
+        "Mexiko"
       ],
       "richtig": 1,
-      "erklaerung": "Mit 14,966 Punkten wurde er der erste Turn-Weltmeister aus Taiwan."
+      "erklaerung": "Bei den Asienspielen 2026 gewann er Gold am Boden und am Sprung."
     },
     {
-      "rubrik": "INT",
-      "frage": "Für welches Land gewann Sebastian Sponevik 2026 die allererste WM-Medaille im Gerätturnen?",
+      "rubrik": "TRA",
+      "frage": "Welchen Platz erreichte Nicole Ahsinger im olympischen Trampolinfinale von Tokio?",
       "antworten": [
-        "Norwegen",
-        "Dänemark",
-        "Island",
-        "Finnland"
+        "Platz 1",
+        "Platz 3",
+        "Platz 6",
+        "Platz 15"
       ],
-      "richtig": 0,
-      "erklaerung": "Er holte in Rotterdam Bronze am Sprung."
+      "richtig": 2,
+      "erklaerung": "Bei ihren ersten Spielen 2016 in Rio war sie noch 15. geworden."
     },
     {
       "rubrik": "Geschichte",
-      "frage": "Wer gewann 2016 in Rio Olympia-Gold am Schwebebalken?",
+      "frage": "Welche deutsche Turnerin gewann 1972 in München Olympia-Gold am Sprung und am Stufenbarren?",
       "antworten": [
+        "Karin Janz",
+        "Elisabeth Seitz",
         "Pauline Schäfer",
-        "Nadia Comăneci",
-        "Sanne Wevers",
-        "Elisabeth Seitz"
+        "Helen Kevric"
       ],
-      "richtig": 2,
-      "erklaerung": "Die Niederländerin beendete 2026 bei der WM in Rotterdam ihre Karriere – vor heimischem Publikum."
+      "richtig": 0,
+      "erklaerung": "Karin Janz startete damals für die DDR."
     },
     {
       "rubrik": "Geschichte",
-      "frage": "Wer gewann 2024 in Paris Olympia-Gold im Einzel der Rhythmischen Sportgymnastik?",
+      "frage": "Rosie MacLennan gewann 2012 und 2016 Olympia-Gold im Trampolin. Für welches Land sprang sie?",
       "antworten": [
-        "Helen Kevric",
-        "Darja Varfolomeev",
-        "Simone Biles",
-        "Margarita Kolosov"
-      ],
-      "richtig": 1,
-      "erklaerung": "Sie startet für den TSV Schmiden und wurde mit ihm auch 2026 Deutsche Mannschaftsmeisterin."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "An welchem Gerät turnen Männer den Kreuzhang?",
-      "antworten": [
-        "Barren",
-        "Reck",
-        "Pauschenpferd",
-        "Ringe"
+        "Australien",
+        "Großbritannien",
+        "USA",
+        "Kanada"
       ],
       "richtig": 3,
-      "erklaerung": "Der Turner hängt still mit seitlich ausgestreckten Armen – von vorn sieht das aus wie ein Kreuz."
+      "erklaerung": "Sie war die Erste, die im Trampolinturnen zweimal hintereinander Olympia-Gold im Einzel gewann."
     },
     {
       "rubrik": "Regeln",
-      "frage": "Wie viele Turner stehen bei einer WM normalerweise in einem Gerätefinale?",
+      "frage": "Wie greifst du beim Ristgriff an die Reckstange?",
       "antworten": [
-        "Drei",
-        "Acht",
-        "Zwölf",
-        "24"
+        "Von unten, die Handflächen zeigen zu dir",
+        "Von oben, die Handrücken zeigen zu dir",
+        "Mit gekreuzten Armen",
+        "Nur mit einer Hand"
       ],
       "richtig": 1,
-      "erklaerung": "Die acht Besten aus der Qualifikation turnen um die Medaillen."
+      "erklaerung": "Der Ristgriff ist der ganz normale Griff von oben."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Wofür steht die Abkürzung LAD?",
+      "antworten": [
+        "Längsachsendrehung",
+        "Landung auf dem Boden",
+        "Leichter Abgang mit Drehung",
+        "Linker Arm dreht"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das ist eine Drehung um die eigene Körperachse, also eine Schraube. 1/1 LAD ist eine ganze Drehung."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Mit welchem Abgang endet die Ringe-Pflicht der AK 11/12?",
+      "frage": "Welcher Salto ist in der Boden-Pflicht der AK 11/12 das Bonusteil 1b?",
       "antworten": [
-        "Salto rückwärts gestreckt",
-        "Doppelsalto gehockt",
         "Salto vorwärts gehockt",
-        "Strecksprung"
+        "Salto rückwärts gebückt",
+        "Salto rückwärts gestreckt mit ganzer Drehung",
+        "Doppelsalto rückwärts"
       ],
-      "richtig": 0,
-      "erklaerung": "Er ist 1,0 Punkte wert. Typische Fehler sind zu wenig Höhe und eine gebeugte Hüfte."
+      "richtig": 2,
+      "erklaerung": "Er ist 1,9 Punkte wert. Der gebückte Salto in Teil 1a bringt 1,4 Punkte."
     }
   ],
   "kampfrichter": {
-    "titel": "Leicht oder normal?",
-    "situation": "Wettkampf der AK 11/12, der nächste Turner ist am Reck dran. Er möchte heute lieber die erleichterte Übung mit 8,0 Punkten Ausgangswert zeigen.",
-    "frage": "Was muss vorher passieren?",
+    "titel": "Sturz beim Schulwettkampf",
+    "situation": "Du bist Kampfrichter beim Schulwettkampf U14 von „Jugend trainiert“. Am Reck rutscht ein Turner beim Hüft-Umschwung ab und stürzt. Danach turnt er seine Übung fertig und lässt nichts aus.",
+    "frage": "Wie viel ziehst du nur für den Sturz ab?",
     "antworten": [
-      "Nichts, die Kampfrichter erkennen das beim Zuschauen",
-      "Dem Kampfgericht muss vor der Übung gesagt werden, welche Übung er turnt",
-      "Er muss zuerst die normale Übung versuchen",
-      "Die anderen Turner müssen zustimmen"
+      "0,1 Punkte",
+      "0,3 Punkte",
+      "1,0 Punkte",
+      "0,5 Punkte"
     ],
-    "richtig": 1,
-    "erklaerung": "Welche Übung geturnt wird, muss das Kampfgericht vorher wissen. Nur dann ist klar, ob es von 10,0 oder von 8,0 Punkten aus bewertet. Die erleichterte Übung gibt es an fast jedem Gerät, nur am Sprung nicht."
+    "richtig": 3,
+    "erklaerung": "Im Schulwettkampf U14 kostet ein Sturz 0,5 Punkte. Dort gibt es pro Station höchstens 6 Punkte. In eurer DTB-Pflicht ist es strenger: Da kostet ein Sturz vom Gerät 1,0 Punkte. Jeder Wettkampf hat eben seine eigenen Regeln!"
   },
   "lexikon": [
     {
@@ -1760,9 +1787,31 @@
     {
       "begriff": "Transfer",
       "erklaerung": "Ein anderes Wort für Vereinswechsel: Ein Sportler verlässt sein Team und startet in Zukunft für einen anderen Verein."
+    },
+    {
+      "begriff": "Jugend trainiert für Olympia und Paralympics",
+      "erklaerung": "Der große Schulsport-Wettbewerb in Deutschland. Schulmannschaften treten erst in ihrem Bundesland an, die besten kommen zum Bundesfinale."
+    },
+    {
+      "begriff": "Asienspiele",
+      "erklaerung": "Ein großes Sportfest für die Länder Asiens mit vielen Sportarten, auch Turnen. Es findet normalerweise alle vier Jahre statt."
+    },
+    {
+      "begriff": "Vierkampf",
+      "erklaerung": "Ein Mehrkampf an vier Geräten. Die Wertungen werden zusammengezählt."
     }
   ],
   "quizGestellt": [
+    "Kader gilt ein Jahr 2027",
+    "Berliner Schulturnen Sporthalle Schöneberg",
+    "Jugend trainiert U14 Klettern",
+    "Yulo Land Philippinen",
+    "Ahsinger Trampolin Tokio Platz sechs",
+    "Janz Gold 1972 Sprung Stufenbarren",
+    "MacLennan Trampolin-Gold 2012 2016 Kanada",
+    "Ristgriff Bedeutung",
+    "LAD Bedeutung",
+    "Boden Teil 1b Salto gestreckt ganze Drehung AK 11/12",
     "Toba Vereinswechsel TuS Vinnhorst",
     "Toba vier Olympische Spiele",
     "Kovtun EM-Mehrkampf 0,001 Vorsprung",
@@ -2052,19 +2101,10 @@
     "Andrianow 15 Olympia-Medaillen",
     "Ellgriff Bedeutung",
     "Oberarmhang Bedeutung",
-    "Reck Bückumschwung 1,5 AK 11/12",
-    "Hambüchen Hall of Fame 2026",
-    "RSG-Nachwuchspokal Schwaben Premiere",
-    "DTL Wander-Ehrenpreis Zinnteller",
-    "European Club Cup sechs Länder",
-    "Rosenkranz Stimme der DTL Moderator",
-    "Schwarzmann Reck-Silber 1952 Helsinki",
-    "Gienger Olympia-Bronze 1976 Montreal",
-    "Winkelstütz Bedeutung",
-    "Strecksturzhang Bedeutung",
-    "Sprung Überschlag Teil 3 Sprungrolle AK 11/12"
+    "Reck Bückumschwung 1,5 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Schulwettkampf U14 Sturz 0,5",
     "Erleichterte Übung vorher dem Kampfgericht ansagen AK 11/12",
     "Athletik Spitzwinkelstütz Knie beugen stoppt Zeit 8c AK 11/12",
     "Athletik Beweglichkeit zählt 75 Prozent Seitspreizen 8 wird 6 AK 11/12",
