@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2027-01-01T05:39:26+01:00",
-  "ausgabe": "Morgenausgabe 2027-01-01",
-  "gruss": "Frohes neues Jahr! Mit dem 1. Januar gelten auch die neuen Bundeskader: 80 Gerätturner stehen auf der Liste für 2027. Außerdem erfahrt ihr, wann Berlins Schulen um die Wette turnen, und warum sogar Simone Biles einer Trampolinspringerin gratuliert.",
-  "quizId": "2027-01-01",
+  "aktualisiert": "2027-01-02T05:39:36+01:00",
+  "ausgabe": "Morgenausgabe 2027-01-02",
+  "gruss": "Guten Morgen! Gestern haben bei der TurnGala in Aalen mehr als 2000 Menschen gestaunt – und ein Kind feierte auf der Bühne Geburtstag. Außerdem: wo es 2027 im Trampolin schon um Olympia geht, und warum zwölf Gymnastinnen für nur sechs Plätze trainieren.",
+  "quizId": "2027-01-02",
   "zahlDesTages": {
-    "zahl": "80",
-    "text": "So viele Gerätturner stehen auf der Kaderliste des Deutschen Turner-Bundes für 2027 – vom Talentkader bis zum Perspektivkader."
+    "zahl": "22",
+    "text": "So viele Sportlerinnen von 6 bis 16 Jahren zeigten gestern als Akrobatik-Gruppe ihr Können bei der TurnGala in Aalen."
   },
   "turnerDerWoche": {
     "name": "Radomyr Stelmakh",
@@ -77,14 +77,44 @@
   },
   "news": [
     {
+      "id": "2027-01-02-trampolin-weltcups-olympia",
+      "rubrik": "TRA",
+      "motiv": "trampolin",
+      "datum": "2027-01-02",
+      "titel": "Trampolin: Hier geht es 2027 schon um Olympia",
+      "teaser": "Drei Weltcups im neuen Kalender tragen den Zusatz „Olympia-Qualifikation“.",
+      "text": [
+        "Die Olympischen Spiele in Los Angeles sind erst im Juli 2028. Für die Trampolinspringer beginnt der Weg dorthin aber schon in diesem Jahr. Das zeigt der Kalender des Weltturnverbands.",
+        "Drei Weltcups sind dort als Olympia-Qualifikation markiert. Der erste ist vom 28. bis 30. Mai in Baku in Aserbaidschan. Zwei Wochen später, vom 11. bis 13. Juni, geht es nach Metz in Frankreich. Der dritte folgt vom 1. bis 3. Oktober in Riccione in Italien.",
+        "Auch in Deutschland wird gesprungen: Vom 8. bis 10. Oktober ist Weltcup in Cottbus. Er hat im Kalender keinen Olympia-Zusatz, ist aber ein guter Test vor der WM. Die beginnt am 10. November in Sofia in Bulgarien.",
+        "Trampolin ist übrigens noch eine junge Sportart bei Olympia: Erst seit dem Jahr 2000 sind die Springerinnen und Springer dabei. Turner gab es schon 1896 bei den ersten Spielen."
+      ],
+      "quelle": "World Gymnastics (gymnastics.sport), Deutscher Turner-Bund (dtb.de)"
+    },
+    {
+      "id": "2027-01-01-turngala-aalen",
+      "rubrik": "DE",
+      "motiv": "team",
+      "datum": "2027-01-01",
+      "titel": "Geburtstag auf der großen Bühne: So war die TurnGala in Aalen",
+      "teaser": "Mehr als 2000 Menschen sahen an Neujahr zwei Shows – und die Jüngste wurde an diesem Tag sechs.",
+      "text": [
+        "Was für ein Start ins neue Jahr! Die TurnGala „LUMINA“ war gestern in Aalen zu Gast. Zu den beiden Shows kamen zusammen mehr als 2000 Zuschauer.",
+        "Den Anfang machten Gruppen aus dem Ort: eine Kinderturngruppe und eine Gruppe für Showakrobatik mit 22 Sportlerinnen von 6 bis 16 Jahren. Die Jüngste feierte genau an diesem Tag ihren sechsten Geburtstag. „Wir waren aufgeregt“, gaben die Sportlerinnen danach zu. Für den Auftritt hatten sie extra neue Kostüme bekommen, manche Teile waren selbst gebastelt.",
+        "Danach kamen die Großen. Helge Liebrich, Carlo Hörr und Arne Halbisch turnten am Reck. Am Stufenbarren waren frühere National- und Bundesligaturnerinnen zu sehen, darunter Lisa-Katharina Hill. Drei Trampolinspringer und ein Trio am Russischen Barren flogen hoch durch die Halle.",
+        "Die Tour geht jeden Tag weiter: Heute ist Ravensburg dran, morgen Ludwigsburg. Am 9. Januar ist in Freiburg Schluss."
+      ],
+      "quelle": "Schwäbische Zeitung (schwaebische.de), insideBW (insidebw.de)"
+    },
+    {
       "id": "2027-01-01-neue-kader",
       "rubrik": "DE",
       "motiv": "ringe",
       "datum": "2027-01-01",
-      "titel": "Neues Jahr, neue Liste: Diese Kader gelten ab heute",
+      "titel": "Neues Jahr, neue Liste: Diese Kader gelten jetzt",
       "teaser": "80 Gerätturner gehören 2027 zu den Kadern des Deutschen Turner-Bundes.",
       "text": [
-        "Am 1. Januar beginnt nicht nur ein neues Jahr. Heute starten auch die neuen Kader des Deutschen Turner-Bundes (DTB). Ein Kader ist eine Gruppe besonders starker Sportler, die extra gefördert werden. Der Platz gilt grundsätzlich für ein Jahr, also bis zum 31. Dezember 2027.",
+        "Am 1. Januar hat nicht nur ein neues Jahr begonnen. Seitdem gelten auch die neuen Kader des Deutschen Turner-Bundes (DTB). Ein Kader ist eine Gruppe besonders starker Sportler, die extra gefördert werden. Der Platz gilt grundsätzlich für ein Jahr, also bis zum 31. Dezember 2027.",
         "Bei den Gerätturnern stehen 80 Namen auf der Liste. 19 gehören zum Perspektivkader, zum Beispiel Lucas Kochan, Timo Eder, Nils Dunkel und der Deutsche Mehrkampfmeister Radomyr Stelmakh. Dahinter folgen 36 Plätze in den beiden Nachwuchskadern und 25 im Talentkader.",
         "Wie kommt man in den Talentkader? Dafür gibt es einen Kadertest. Dort zählen die technischen Grundlagen 60 Prozent und der athletische Test 40 Prozent. Sauberes Turnen und Kraft gehören also zusammen.",
         "Auch andere Sparten haben neue Listen. Beim Trampolin sind acht Springerinnen und Springer im Perspektivkader, darunter Fabian Vogel und Aileen Rösler. In der Rhythmischen Sportgymnastik stehen sechs Gymnastinnen sogar im Olympiakader, der höchsten Stufe."
@@ -107,49 +137,19 @@
       "quelle": "Berliner Turn- und Freizeitsport-Bund (btfb.de), Senatsverwaltung für Bildung, Jugend und Familie Berlin"
     },
     {
-      "id": "2026-12-30-toba-vinnhorst",
-      "rubrik": "DTL",
-      "motiv": "reck",
-      "datum": "2026-12-30",
-      "titel": "Überraschung: Andreas Toba turnt weiter – jetzt für Vinnhorst",
-      "teaser": "Der viermalige Olympia-Teilnehmer wechselt für die Saison 2027 den Verein.",
-      "text": [
-        "Eigentlich sah alles nach Abschied aus. 15 Jahre lang turnte Andreas Toba für den TV Schwäbisch Gmünd-Wetzgau, im November war dort Schluss. Doch jetzt meldet die Deutsche Turnliga: Der 36-Jährige macht weiter! In der Saison 2027 startet er für den TuS Vinnhorst aus Hannover.",
-        "Toba war bei vier Olympischen Spielen dabei. Bei seinem letzten großen internationalen Wettkampf, der EM 2025 in Leipzig, gewann er Silber am Reck. Auch 2026 war er noch stark: Bei den Deutschen Meisterschaften holte er Bronze im Mehrkampf und am Reck.",
-        "Weit fahren muss er zum Training nicht, denn er arbeitet in Hannover als Nachwuchstrainer. Mit ihm kommen vier jüngere Turner neu ins Team, darunter drei Jugendnationalturner. Alle fünf trainieren schon jetzt in Hannover.",
-        "In der letzten Saison wurde Vinnhorst nur Siebter. Jetzt will das Team mehr: „Ziel ist es, 2027 möglichst wieder vorn mitturnen zu können“, sagt Teammanager Steffen Rüter. Los geht es am 3. April gegen den Aufsteiger Exquisa Oberbayern."
-      ],
-      "quelle": "Deutsche Turnliga (deutsche-turnliga.de), de.wikipedia.org"
-    },
-    {
-      "id": "2026-12-30-yulo-asienspiele",
+      "id": "2026-12-31-johnson-pausenjahr",
       "rubrik": "INT",
       "motiv": "boden",
-      "datum": "2026-12-30",
-      "titel": "Goldjunge Yulo: Zwei Siege in zwei Tagen",
-      "teaser": "Der Sender GMA blickt auf das Sportjahr der Philippinen zurück – und ein Turner steht ganz vorn.",
+      "datum": "2026-12-31",
+      "titel": "Ein Jahr ohne Wettkampf: Warum Kyrstin Johnson Pause macht",
+      "teaser": "Ihre Bodenübung wurde im Internet berühmt. Jetzt will die Amerikanerin in Ruhe trainieren.",
       "text": [
-        "Auf den Philippinen ist Carlos Yulo ein Superstar. Der Sender GMA hat jetzt auf das Sportjahr 2026 zurückgeschaut. Dabei geht es gleich am Anfang um den Turner: Bei den Asienspielen im September in Japan gewann er Gold am Boden und am Sprung.",
-        "Zwei Goldmedaillen bei denselben Asienspielen – das hatte vor ihm noch kein Turner von den Philippinen geschafft. Zwischen den beiden Siegen lag nur ein Tag.",
-        "Am Boden war es richtig eng. Yulo bekam 14,666 Punkte: 5,7 für die Schwierigkeit und 8,966 für die Ausführung. Milad Karimi aus Kasachstan kam auf 14,600. Der Abstand war also kleiner als ein kleiner Fehler!",
-        "Am Sprung zählte der Mittelwert aus zwei Sprüngen, so wie in eurer Pflicht. Yulo kam auf 14,599 Punkte. Bei Olympia 2024 in Paris hatte er genau diese beiden Geräte auch schon gewonnen."
+        "Kyrstin Johnson turnt in den USA für Universitäten. 2024 gewann sie bei einer Meisterschaft der Studentinnen den Titel am Sprung. Noch bekannter wurde sie durch eine Bodenübung zu Musik von Kendrick Lamar: Das Video verbreitete sich rasend schnell im Internet.",
+        "Jetzt hat sie dem Magazin Gymnastics Now erzählt, dass sie 2027 keine Wettkämpfe turnt. Aufhören will sie aber nicht. Sie möchte ohne Eile trainieren und danach stärker zurückkommen. Für die Uni lernt sie weiter.",
+        "Dass ihre Übung so berühmt wird, hatte sie gar nicht geplant. Sie wollte einfach turnen und dabei zeigen, wer sie ist. Genau das hat den Leuten gefallen, glaubt sie.",
+        "Sie spricht auch darüber, was ihr bei Druck hilft: weniger Zeit in sozialen Medien, vor allem rund um Wettkämpfe, und Menschen, denen sie vertraut. Ein guter Tipp – nicht nur für Stars!"
       ],
-      "quelle": "GMA News (gmanetwork.com)"
-    },
-    {
-      "id": "2026-12-21-ahsinger-abschied",
-      "rubrik": "TRA",
-      "motiv": "trampolin",
-      "datum": "2026-12-21",
-      "titel": "Nach 25 Jahren auf dem Trampolin: Nicole Ahsinger hört auf",
-      "teaser": "Mit drei Jahren fing sie an, mit 28 macht die Amerikanerin Schluss.",
-      "text": [
-        "Nicole Ahsinger war drei Jahre alt, als sie mit dem Trampolinturnen anfing. Schon als kleines Mädchen erzählte sie ihrer Mutter, dass sie einmal zu Olympia will. Jetzt, 25 Jahre später, hat die Amerikanerin ihr Karriereende bekannt gegeben.",
-        "Ihr Traum ging gleich zweimal in Erfüllung. 2016 in Rio war sie mit 18 die jüngste Trampolinspringerin im Feld und wurde 15. Fünf Jahre später in Tokio schaffte sie es ins Finale und wurde Sechste. 2024 in Paris war sie als Ersatzspringerin dabei.",
-        "Was hat ihr geholfen, so viel besser zu werden? Ihr Trainer achtete darauf, dass sie ihre Übungen immer wieder wiederholte. So wurde sie sicherer.",
-        "Zum Abschied gratulierte ihr sogar Simone Biles. Ahsinger bedankte sich bei ihrem Trainer und bei ihren Freunden. Und sie versprach, die Springerinnen und Springer weiter zu unterstützen – jetzt eben als Fan."
-      ],
-      "quelle": "EssentiallySports (essentiallysports.com), en.wikipedia.org"
+      "quelle": "Gymnastics Now (gymnastics-now.com)"
     },
     {
       "id": "2026-12-31-jahresrueckblick-premieren",
@@ -182,19 +182,34 @@
       "quelle": "Deutscher Turner-Bund (dtb.de), Deutsche Turnliga (deutsche-turnliga.de), International Gymnast (intlgymnast.com)"
     },
     {
-      "id": "2026-12-28-turngala-premiere-schwestern",
-      "rubrik": "DE",
-      "motiv": "team",
-      "datum": "2026-12-28",
-      "titel": "TurnGala gestartet: Zwei Schwestern retten eine Nummer",
-      "teaser": "Bei der ausverkauften Premiere fiel ein Trio krank aus – da sprangen Daria und Oleksandra ein.",
+      "id": "2026-12-30-toba-vinnhorst",
+      "rubrik": "DTL",
+      "motiv": "reck",
+      "datum": "2026-12-30",
+      "titel": "Überraschung: Andreas Toba turnt weiter – jetzt für Vinnhorst",
+      "teaser": "Der viermalige Olympia-Teilnehmer wechselt für die Saison 2027 den Verein.",
       "text": [
-        "Die Halle war voll, um 18.30 Uhr ging der Vorhang auf: Am Montagabend feierte die TurnGala „LUMINA“ in Villingen-Schwenningen ihre Premiere. Zu sehen waren Übungen am Stufenbarren und am Reck, Trampolinsprünge und Rhythmische Sportgymnastik mit leuchtenden Bändern.",
-        "Eine Nummer musste kurzfristig ausgetauscht werden: Ein Trio war krankheitsbedingt ausgefallen. Dafür kamen die Schwestern Daria und Oleksandra aus der Ukraine auf die Bühne. Sie zeigten Akrobatik zu zweit und waren dabei unglaublich beweglich.",
-        "Auch Kinder hatten ihren großen Auftritt. Eine Gruppe vom TSV Dunningen turnte eine Choreografie, die sie extra für die Show einstudiert hatte.",
-        "Der zweite Halt war für den 30. Dezember in Tübingen geplant. Heute, an Neujahr, geht es in Aalen weiter, gleich mit zwei Vorstellungen um 14 und um 18.30 Uhr. Am 9. Januar ist in Freiburg Schluss."
+        "Eigentlich sah alles nach Abschied aus. 15 Jahre lang turnte Andreas Toba für den TV Schwäbisch Gmünd-Wetzgau, im November war dort Schluss. Doch jetzt meldet die Deutsche Turnliga: Der 36-Jährige macht weiter! In der Saison 2027 startet er für den TuS Vinnhorst aus Hannover.",
+        "Toba war bei vier Olympischen Spielen dabei. Bei seinem letzten großen internationalen Wettkampf, der EM 2025 in Leipzig, gewann er Silber am Reck. Auch 2026 war er noch stark: Bei den Deutschen Meisterschaften holte er Bronze im Mehrkampf und am Reck.",
+        "Weit fahren muss er zum Training nicht, denn er arbeitet in Hannover als Nachwuchstrainer. Mit ihm kommen vier jüngere Turner neu ins Team, darunter drei Jugendnationalturner. Alle fünf trainieren schon jetzt in Hannover.",
+        "In der letzten Saison wurde Vinnhorst nur Siebter. Jetzt will das Team mehr: „Ziel ist es, 2027 möglichst wieder vorn mitturnen zu können“, sagt Teammanager Steffen Rüter. Los geht es am 3. April gegen den Aufsteiger Exquisa Oberbayern."
       ],
-      "quelle": "TurnGala (turngala.de), Schwäbische Post (schwaebische-post.de)"
+      "quelle": "Deutsche Turnliga (deutsche-turnliga.de), de.wikipedia.org"
+    },
+    {
+      "id": "2026-12-30-yulo-asienspiele",
+      "rubrik": "INT",
+      "motiv": "boden",
+      "datum": "2026-12-30",
+      "titel": "Goldjunge Yulo: Zwei Siege in zwei Tagen",
+      "teaser": "Der Sender GMA blickt auf das Sportjahr der Philippinen zurück – und ein Turner steht ganz vorn.",
+      "text": [
+        "Auf den Philippinen ist Carlos Yulo ein Superstar. Der Sender GMA hat jetzt auf das Sportjahr 2026 zurückgeschaut. Dabei geht es gleich am Anfang um den Turner: Bei den Asienspielen im September in Japan gewann er Gold am Boden und am Sprung.",
+        "Zwei Goldmedaillen bei denselben Asienspielen – das hatte vor ihm noch kein Turner von den Philippinen geschafft. Zwischen den beiden Siegen lag nur ein Tag.",
+        "Am Boden war es richtig eng. Yulo bekam 14,666 Punkte: 5,7 für die Schwierigkeit und 8,966 für die Ausführung. Milad Karimi aus Kasachstan kam auf 14,600. Der Abstand war also kleiner als ein kleiner Fehler!",
+        "Am Sprung zählte der Mittelwert aus zwei Sprüngen, so wie in eurer Pflicht. Yulo kam auf 14,599 Punkte. Bei Olympia 2024 in Paris hatte er genau diese beiden Geräte auch schon gewonnen."
+      ],
+      "quelle": "GMA News (gmanetwork.com)"
     },
     {
       "id": "2026-12-28-feuerwerk-hope-tour",
@@ -227,34 +242,19 @@
       "quelle": "Deutscher Turner-Bund (dtb.de), ZDF (zdfheute.de)"
     },
     {
-      "id": "2026-12-27-moreno-viertes-olympia",
-      "rubrik": "INT",
-      "motiv": "sprung",
-      "datum": "2026-12-27",
-      "titel": "Mit 32 noch einmal los: Alexa Moreno will zu ihren vierten Spielen",
-      "teaser": "Die Mexikanerin trainiert für Olympia 2028 in Los Angeles – und spricht offen über ihre Fehler.",
-      "text": [
-        "Alexa Moreno aus Mexiko war schon dreimal bei Olympia: 2016 in Rio, 2021 in Tokio und 2024 in Paris. Jetzt trainiert die 32-Jährige für ein viertes Mal. Das hat sie dem Magazin International Gymnast erzählt.",
-        "Ihr bestes Gerät ist der Sprung. 2018 gewann sie dort WM-Bronze und war damit die erste Turnerin aus Mexiko mit einer WM-Medaille. In Tokio wurde sie am Sprung Vierte. Zum Podest fehlte weniger als ein Zehntel.",
-        "War immer alles leicht? Nein, sagt sie. Es gab viele Fehler und viele Stürze, aber aus jedem hat sie etwas gelernt. Als die Hallen in der Corona-Zeit geschlossen waren, lief sie im Park und machte Kraftübungen im Wohnzimmer.",
-        "Auf Los Angeles freut sie sich besonders. Sie kennt die Stadt gut, und viele aus ihrer Familie könnten zuschauen. Trotzdem will sie nichts überstürzen: Welche Wettkämpfe sie 2027 turnt, weiß sie noch nicht."
-      ],
-      "quelle": "International Gymnast (intlgymnast.com), en.wikipedia.org"
-    },
-    {
-      "id": "2026-12-24-varfolomeev-weihnachtspause",
+      "id": "2026-11-25-usa-rsg-gruppe",
       "rubrik": "RSG",
       "motiv": "rsg",
-      "datum": "2026-12-24",
-      "titel": "Sechs Tage nichts tun: So feiert Darja Varfolomeev Weihnachten",
-      "teaser": "Die dreimalige Weltmeisterin von 2026 freut sich auf Ruhe, Familie und schöne Worte.",
+      "datum": "2026-11-25",
+      "titel": "Zwölf trainieren, sechs dürfen hin: Der Kampf um die Olympia-Gruppe",
+      "teaser": "Die USA suchen ihre RSG-Gruppe für die Heimspiele 2028 – und üben dafür auch Ballett.",
       "text": [
-        "Auch die besten Sportlerinnen der Welt brauchen einmal Pause. Darja Varfolomeev aus der Rhythmischen Sportgymnastik hat über Weihnachten frei. „Sechs Tage Pause, da kann ich einfach mal nichts tun. Das fehlt sonst im Jahr“, sagt sie.",
-        "Worauf freut sie sich am meisten? Auf ganz einfache Dinge: „Einander schöne Worte sagen, Geschenke schenken und einfach nur genießen.“",
-        "Die Pause hat sie sich verdient. Bei der Heim-WM im August in Frankfurt gewann sie dreimal Gold. Und am 20. Dezember wurde sie bei der Wahl zur Sportlerin des Jahres Zweite.",
-        "Habt ihr gerade auch trainingsfrei? Dann macht es wie Darja und genießt die freien Tage!"
+        "Den Startplatz haben sie schon: Die RSG-Gruppe der USA darf 2028 bei den Olympischen Spielen in Los Angeles starten, also im eigenen Land. Aber wer gehört dann zur Gruppe? Das ist noch offen.",
+        "Im November hat der Verband zwölf Gymnastinnen ausgewählt, dazu zwei für die Reserve. Die zwölf trainieren zusammen und starten 2027 und 2028 in wechselnder Besetzung. Am Ende bleiben sechs für Olympia übrig.",
+        "Zweimal im Jahr trifft sich das ganze Nationalteam zum Trainingslager. Im Herbst ging es nach Lake Placid, wo 1980 Olympische Winterspiele waren. Die erste Stunde dort war Ballett! Viele Elemente der Rhythmischen Sportgymnastik kommen nämlich aus dem Tanz.",
+        "Das zweite Camp ist im Januar. Dort zeigen die Gymnastinnen ihre neuen Übungen und bekommen Tipps, bevor die Wettkämpfe losgehen."
       ],
-      "quelle": "Flashscore (flashscore.de), Deutscher Turner-Bund (dtb.de)"
+      "quelle": "USA Gymnastics (usagym.org)"
     }
   ],
   "wettkaempfe": [
@@ -808,7 +808,7 @@
       "bis": "2027-01-09",
       "ebene": "national",
       "sparte": "Turnen",
-      "info": "Turn- und Akrobatik-Show ohne Wertung. 1. Januar Aalen (14 und 18.30 Uhr), 7. Januar Stuttgart, zum Schluss am 9. Januar Freiburg."
+      "info": "Turn- und Akrobatik-Show ohne Wertung. 2. Januar Ravensburg, 3. Januar Ludwigsburg, 7. Januar Stuttgart, zum Schluss am 9. Januar Freiburg."
     },
     {
       "name": "European Club Cup Turner – Viertelfinale (online)",
@@ -945,6 +945,15 @@
       "info": "Laut vorläufigem Terminplan des DTB (Stand Dezember 2026). Die Regionen Süd und Nord turnen in Frankfurt und Heidelberg, Datum noch offen."
     },
     {
+      "name": "RSG-Weltcup in Taschkent",
+      "ort": "Taschkent (Usbekistan)",
+      "von": "2027-04-09",
+      "bis": "2027-04-11",
+      "ebene": "international",
+      "sparte": "RSG",
+      "info": "Laut Wettkampfkalender des Weltturnverbands. Als Olympia-Qualifikation markiert, ebenso Baku (23.–25. April), Mailand (28.–30. Mai) und Sofia (11.–13. Juni)."
+    },
+    {
       "name": "It’s Showtime, Tuju-Stars und Rendezvous der Besten (Landesfinale)",
       "ort": "Berlin, Kuppelsaal im Olympiapark",
       "von": "2027-04-11",
@@ -994,6 +1003,33 @@
       "ebene": "national",
       "sparte": "Turnen",
       "info": "Großes Turnfest des Bayerischen Turnverbands. Start am 27. Mai mit Festzug durch die Altstadt und Eröffnungsfeier."
+    },
+    {
+      "name": "Weltcup Sportakrobatik in Aalen",
+      "ort": "Aalen",
+      "von": "2027-05-27",
+      "bis": "2027-05-29",
+      "ebene": "international",
+      "sparte": "Turnen",
+      "info": "Laut Wettkampfkalender des Weltturnverbands. Akrobatik mit Partnern in Deutschland."
+    },
+    {
+      "name": "Trampolin-Weltcup in Baku",
+      "ort": "Baku (Aserbaidschan)",
+      "von": "2027-05-28",
+      "bis": "2027-05-30",
+      "ebene": "international",
+      "sparte": "Trampolin",
+      "info": "Laut Wettkampfkalender des Weltturnverbands. Als Olympia-Qualifikation markiert. Trampolinturnen und Tumbling."
+    },
+    {
+      "name": "Trampolin-Weltcup in Metz",
+      "ort": "Metz (Frankreich)",
+      "von": "2027-06-11",
+      "bis": "2027-06-13",
+      "ebene": "international",
+      "sparte": "Trampolin",
+      "info": "Laut Wettkampfkalender des Weltturnverbands. Als Olympia-Qualifikation markiert. Trampolinturnen und Tumbling."
     },
     {
       "name": "Deutschland-Cup Gerätturnen",
@@ -1087,6 +1123,15 @@
       "highlight": true
     },
     {
+      "name": "Trampolin-Weltcup in Riccione",
+      "ort": "Riccione (Italien)",
+      "von": "2027-10-01",
+      "bis": "2027-10-03",
+      "ebene": "international",
+      "sparte": "Trampolin",
+      "info": "Laut Wettkampfkalender des Weltturnverbands. Als Olympia-Qualifikation markiert. Trampolinturnen und Tumbling."
+    },
+    {
       "name": "Trampolin-Weltcup in Cottbus",
       "ort": "Cottbus",
       "von": "2027-10-08",
@@ -1143,137 +1188,137 @@
   "quiz": [
     {
       "rubrik": "DE",
-      "frage": "Wie lange gilt ein Platz im Bundeskader grundsätzlich?",
+      "frage": "Was feierte die jüngste Akrobatin an Neujahr bei der TurnGala in Aalen?",
       "antworten": [
-        "Einen Monat",
-        "Bis zu den nächsten Olympischen Spielen",
-        "Ein Jahr",
-        "Für immer"
-      ],
-      "richtig": 2,
-      "erklaerung": "Die neuen Kader gelten vom 1. Januar bis zum 31. Dezember 2027. Danach wird neu entschieden."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Wo finden im Februar 2027 die Turnwettkämpfe der Berliner Schulen statt?",
-      "antworten": [
-        "Sporthalle Schöneberg",
-        "Uber Arena",
-        "Kuppelsaal im Olympiapark",
-        "Horst-Korber-Sportzentrum"
-      ],
-      "richtig": 0,
-      "erklaerung": "Dort wird drei Tage lang geturnt: am 23. und 24. Februar und bei „Jugend trainiert“ am 25. Februar."
-    },
-    {
-      "rubrik": "BER",
-      "frage": "Welche Aufgabe gehört beim Schulwettkampf U14 von „Jugend trainiert“ zum Turnwettkampf dazu?",
-      "antworten": [
-        "Weitwurf",
-        "Schwimmen",
-        "Seilspringen",
-        "Klettern"
-      ],
-      "richtig": 3,
-      "erklaerung": "Dazu kommen Standweitsprung und Staffellauf. Beim Bundesfinale wird an der Stange geklettert."
-    },
-    {
-      "rubrik": "INT",
-      "frage": "Für welches Land turnt Carlos Yulo?",
-      "antworten": [
-        "Japan",
-        "Philippinen",
-        "Kasachstan",
-        "Mexiko"
+        "Ihren ersten Salto",
+        "Ihren sechsten Geburtstag",
+        "Ihre Einschulung",
+        "Einen Meistertitel"
       ],
       "richtig": 1,
-      "erklaerung": "Bei den Asienspielen 2026 gewann er Gold am Boden und am Sprung."
+      "erklaerung": "Sie gehört zu einer Gruppe mit 22 Sportlerinnen von 6 bis 16 Jahren."
     },
     {
       "rubrik": "TRA",
-      "frage": "Welchen Platz erreichte Nicole Ahsinger im olympischen Trampolinfinale von Tokio?",
+      "frage": "In welchem Land liegt Metz, wo 2027 ein Trampolin-Weltcup zur Olympia-Qualifikation stattfindet?",
       "antworten": [
-        "Platz 1",
-        "Platz 3",
-        "Platz 6",
-        "Platz 15"
-      ],
-      "richtig": 2,
-      "erklaerung": "Bei ihren ersten Spielen 2016 in Rio war sie noch 15. geworden."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Welche deutsche Turnerin gewann 1972 in München Olympia-Gold am Sprung und am Stufenbarren?",
-      "antworten": [
-        "Karin Janz",
-        "Elisabeth Seitz",
-        "Pauline Schäfer",
-        "Helen Kevric"
-      ],
-      "richtig": 0,
-      "erklaerung": "Karin Janz startete damals für die DDR."
-    },
-    {
-      "rubrik": "Geschichte",
-      "frage": "Rosie MacLennan gewann 2012 und 2016 Olympia-Gold im Trampolin. Für welches Land sprang sie?",
-      "antworten": [
-        "Australien",
-        "Großbritannien",
-        "USA",
-        "Kanada"
+        "Italien",
+        "Spanien",
+        "Belgien",
+        "Frankreich"
       ],
       "richtig": 3,
-      "erklaerung": "Sie war die Erste, die im Trampolinturnen zweimal hintereinander Olympia-Gold im Einzel gewann."
+      "erklaerung": "Dort wird vom 11. bis 13. Juni gesprungen. Die anderen beiden Qualifikations-Weltcups 2027 sind in Baku und Riccione."
     },
     {
-      "rubrik": "Regeln",
-      "frage": "Wie greifst du beim Ristgriff an die Reckstange?",
+      "rubrik": "RSG",
+      "frage": "Wie viele Gymnastinnen wählen die USA am Ende für ihre Olympia-Gruppe 2028 aus?",
       "antworten": [
-        "Von unten, die Handflächen zeigen zu dir",
-        "Von oben, die Handrücken zeigen zu dir",
-        "Mit gekreuzten Armen",
-        "Nur mit einer Hand"
-      ],
-      "richtig": 1,
-      "erklaerung": "Der Ristgriff ist der ganz normale Griff von oben."
-    },
-    {
-      "rubrik": "Regeln",
-      "frage": "Wofür steht die Abkürzung LAD?",
-      "antworten": [
-        "Längsachsendrehung",
-        "Landung auf dem Boden",
-        "Leichter Abgang mit Drehung",
-        "Linker Arm dreht"
+        "Sechs",
+        "Drei",
+        "Zwölf",
+        "Zwanzig"
       ],
       "richtig": 0,
-      "erklaerung": "Das ist eine Drehung um die eigene Körperachse, also eine Schraube. 1/1 LAD ist eine ganze Drehung."
+      "erklaerung": "Zwölf trainieren zusammen, sechs bleiben für die Spiele in Los Angeles übrig."
+    },
+    {
+      "rubrik": "RSG",
+      "frage": "Womit begann das Trainingslager der RSG-Nationalmannschaft der USA in Lake Placid?",
+      "antworten": [
+        "Mit Schwimmen",
+        "Mit einem Waldlauf",
+        "Mit Ballett",
+        "Mit einem Wettkampf"
+      ],
+      "richtig": 2,
+      "erklaerung": "Viele Elemente der Rhythmischen Sportgymnastik kommen aus dem Tanz."
+    },
+    {
+      "rubrik": "BER",
+      "frage": "Eine Berliner Schulmannschaft hat fünf Kinder. Wie viele Wertungen zählen pro Gerät?",
+      "antworten": [
+        "Alle fünf",
+        "Die besten vier",
+        "Die besten zwei",
+        "Nur die beste"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die schwächste Wertung fällt weg. So kann ein Patzer ausgeglichen werden."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "Welcher deutsche Turner wurde 1974 Weltmeister am Reck und gab einem Salto seinen Namen?",
+      "antworten": [
+        "Eberhard Gienger",
+        "Marcel Nguyen",
+        "Lukas Dauser",
+        "Andreas Wecker"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beim Gienger-Salto fliegst du mit halber Drehung über die Stange und fasst sie wieder."
+    },
+    {
+      "rubrik": "Geschichte",
+      "frage": "In welchem Land wurde das Trampolin erfunden?",
+      "antworten": [
+        "Deutschland",
+        "China",
+        "Schweiz",
+        "USA"
+      ],
+      "richtig": 3,
+      "erklaerung": "Zu den Erfindern gehörte George Nissen. 1955 kam das erste Trampolin nach Europa, in die Schweiz."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Dein Körper sieht im Stütz aus wie ein L. Wie heißt dieses Halteteil?",
+      "antworten": [
+        "Strecksturzhang",
+        "Kreuzhang",
+        "Winkelstütz",
+        "Oberarmhang"
+      ],
+      "richtig": 2,
+      "erklaerung": "Beim Winkelstütz hältst du die gestreckten Beine waagerecht nach vorne."
+    },
+    {
+      "rubrik": "Regeln",
+      "frage": "Wie hängst du beim Strecksturzhang an den Ringen?",
+      "antworten": [
+        "Kopfüber und ganz gestreckt",
+        "Mit angehockten Beinen",
+        "An nur einem Arm",
+        "Mit den Füßen in den Ringen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Körper ist dabei gerade wie ein Strich. In der Ringe-Pflicht senkst du dich in Teil 4 in diese Position."
     },
     {
       "rubrik": "Pflicht",
-      "frage": "Welcher Salto ist in der Boden-Pflicht der AK 11/12 das Bonusteil 1b?",
+      "frage": "Was bedeutet K9 in der Pilz-Pflicht der AK 11/12?",
       "antworten": [
-        "Salto vorwärts gehockt",
-        "Salto rückwärts gebückt",
-        "Salto rückwärts gestreckt mit ganzer Drehung",
-        "Doppelsalto rückwärts"
+        "Neun Kreis-Flanken",
+        "Eine Kehre um 90 Grad",
+        "Neun Sekunden Pause",
+        "Kammgriff mit neun Fingern"
       ],
-      "richtig": 2,
-      "erklaerung": "Er ist 1,9 Punkte wert. Der gebückte Salto in Teil 1a bringt 1,4 Punkte."
+      "richtig": 1,
+      "erklaerung": "K9 ist Teil 5 und 1,0 Punkte wert. Danach folgt C9, der Tschechisch um 90 Grad."
     }
   ],
   "kampfrichter": {
-    "titel": "Sturz beim Schulwettkampf",
-    "situation": "Du bist Kampfrichter beim Schulwettkampf U14 von „Jugend trainiert“. Am Reck rutscht ein Turner beim Hüft-Umschwung ab und stürzt. Danach turnt er seine Übung fertig und lässt nichts aus.",
-    "frage": "Wie viel ziehst du nur für den Sturz ab?",
+    "titel": "Rechnen an den Ringen",
+    "situation": "Ein Turner der AK 11/12 turnt an den Ringen das Bonusteil 3b, den Schweizer, ohne großen Fehler. Beim Felgumschwung wählt er die normale Form 6a. Du ziehst für Haltung und Technik zusammen 1,3 Punkte ab. Seinen Abgang steht er sicher: Füße geschlossen, Oberkörper aufrecht.",
+    "frage": "Welche Endnote bekommt er?",
     "antworten": [
-      "0,1 Punkte",
-      "0,3 Punkte",
-      "1,0 Punkte",
-      "0,5 Punkte"
+      "8,7 Punkte",
+      "8,9 Punkte",
+      "9,4 Punkte",
+      "9,9 Punkte"
     ],
-    "richtig": 3,
-    "erklaerung": "Im Schulwettkampf U14 kostet ein Sturz 0,5 Punkte. Dort gibt es pro Station höchstens 6 Punkte. In eurer DTB-Pflicht ist es strenger: Da kostet ein Sturz vom Gerät 1,0 Punkte. Jeder Wettkampf hat eben seine eigenen Regeln!"
+    "richtig": 2,
+    "erklaerung": "Die normale Übung ist 10,0 Punkte wert. Der Schweizer bringt 2,5 statt 2,0 Punkte, also 0,5 mehr: Das macht 10,5. Davon gehen 1,3 ab, es bleiben 9,2. Dazu kommt der Standbonus von 0,2 – macht 9,4!"
   },
   "lexikon": [
     {
@@ -1799,9 +1844,27 @@
     {
       "begriff": "Vierkampf",
       "erklaerung": "Ein Mehrkampf an vier Geräten. Die Wertungen werden zusammengezählt."
+    },
+    {
+      "begriff": "Showakrobatik",
+      "erklaerung": "Akrobatik für die Bühne: Gruppen bauen Figuren und Pyramiden zu Musik. Es gibt Applaus statt Noten."
+    },
+    {
+      "begriff": "Besetzung",
+      "erklaerung": "Die Sportler, die bei einem Wettkampf für eine Mannschaft oder Gruppe starten. Sie kann von Mal zu Mal wechseln."
     }
   ],
   "quizGestellt": [
+    "TurnGala Aalen Jüngste sechster Geburtstag",
+    "Trampolin-Weltcup Metz Frankreich Olympia-Quali",
+    "USA RSG-Gruppe 2028 sechs aus zwölf",
+    "Lake Placid RSG-Camp Ballett",
+    "Berliner Schulturnen beste vier von fünf",
+    "Gienger Reck-Weltmeister 1974",
+    "Trampolin erfunden USA Nissen",
+    "Winkelstütz Bedeutung",
+    "Strecksturzhang Bedeutung",
+    "Pilz Teil 5 K9 Kehre 90° AK 11/12",
     "Kader gilt ein Jahr 2027",
     "Berliner Schulturnen Sporthalle Schöneberg",
     "Jugend trainiert U14 Klettern",
@@ -2091,19 +2154,10 @@
     "Olympia München 1972 Korbut",
     "Tschechenkehre Bedeutung",
     "Grätschwinkelstütz Bedeutung",
-    "Pferd Teil 7 Wende Abgang 0,6 AK 11/12",
-    "Minkus 25 Jahre Fotograf",
-    "Varfolomeev Raffaello Motto Italien",
-    "Varfolomeev neun Scorepunkte Topscorerin",
-    "P-Stufen weiblich Online 23. Januar",
-    "Turnier der Meister 2027 Cottbus",
-    "Kato acht Olympia-Gold",
-    "Andrianow 15 Olympia-Medaillen",
-    "Ellgriff Bedeutung",
-    "Oberarmhang Bedeutung",
-    "Reck Bückumschwung 1,5 AK 11/12"
+    "Pferd Teil 7 Wende Abgang 0,6 AK 11/12"
   ],
   "kampfrichterGestellt": [
+    "Ringe Endnote rechnen Schweizer plus Standbonus 9,4 AK 11/12",
     "Schulwettkampf U14 Sturz 0,5",
     "Erleichterte Übung vorher dem Kampfgericht ansagen AK 11/12",
     "Athletik Spitzwinkelstütz Knie beugen stoppt Zeit 8c AK 11/12",
